@@ -1,0 +1,10 @@
+# Large binaries: trained LoRA adapters are attached to the GitHub Release instead
+*.safetensors
+phase3_peft/rank_*/adapter/tokenizer.json
+# Policy pages are re-downloaded by the notebook at run time
+data/raw_docs/
+# Python / notebook clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip

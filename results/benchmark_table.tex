@@ -1,0 +1,39 @@
+\begin{table*}[t]
+\centering
+\caption{End-to-end benchmark on 39 questions (29 in-scope, 10 out-of-scope). Recall@k uses k=4. Best value per row in bold.}
+\label{tab:benchmark}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Metric & \textbf{Zero-shot} & \textbf{Base+RAG} & \textbf{r4+RAG} & \textbf{r8+RAG} & \textbf{r16+RAG} & \textbf{r16-attn+RAG} \\
+\midrule
+\multicolumn{7}{l}{\textit{Retrieval}} \\
+\quad Recall@1 (\%) $\uparrow$ & -- & 79.3 & 79.3 & 79.3 & 79.3 & 79.3 \\
+\quad Recall@k (\%) $\uparrow$ & -- & 93.1 & 93.1 & 93.1 & 93.1 & 93.1 \\
+\quad MRR $\uparrow$ & -- & 0.86 & 0.86 & 0.86 & 0.86 & 0.86 \\
+\midrule
+\multicolumn{7}{l}{\textit{Generation \& grounding}} \\
+\quad JSON validity (LLM outputs) (\%) $\uparrow$ & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 & 100.0 \\
+\quad Schema compliance (LLM outputs) (\%) $\uparrow$ & 41.0 & 63.0 & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} \\
+\quad Eligibility accuracy (in-scope) (\%) $\uparrow$ & 3.4 & 20.7 & 44.8 & \textbf{55.2} & \textbf{55.2} & 51.7 \\
+\quad Exact clause citation precision (\%) $\uparrow$ & -- & 56.9 & 80.0 & \textbf{80.8} & 80.0 & 80.0 \\
+\quad Citation hit rate (gold clause cited) (\%) $\uparrow$ & 0.0 & 41.4 & 69.0 & \textbf{72.4} & 69.0 & 69.0 \\
+\quad Hallucinated citation rate (\%) $\downarrow$ & \textbf{0.0} & 18.5 & \textbf{0.0} & \textbf{0.0} & 3.7 & \textbf{0.0} \\
+\quad Missed policy exceptions (of Conditional) (\%) $\downarrow$ & 85.7 & 100.0 & 85.7 & \textbf{57.1} & \textbf{57.1} & 71.4 \\
+\quad Refusal accuracy (out-of-scope) (\%) $\uparrow$ & 0.0 & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} & \textbf{100.0} \\
+\quad False refusal rate (in-scope) (\%) $\downarrow$ & 89.7 & 51.7 & 13.8 & \textbf{10.3} & \textbf{10.3} & 13.8 \\
+\quad Faithfulness to gold clause (NLI) (\%) $\uparrow$ & -- & \textbf{50.0} & 38.0 & 32.7 & 38.5 & 38.0 \\
+\quad Claim support ratio (NLI) (\%) $\uparrow$ & -- & 43.8 & \textbf{50.0} & 44.2 & 48.0 & \textbf{50.0} \\
+\quad ROUGE-L F1 (in-scope answered) (\%) $\uparrow$ & 7.9 & 33.2 & 40.6 & 41.4 & \textbf{42.4} & 39.8 \\
+\quad BERTScore F1 (in-scope answered) (\%) $\uparrow$ & 84.3 & 91.2 & 91.4 & 91.6 & \textbf{91.9} & 91.4 \\
+\quad LLM-judge faithfulness (1-5) $\uparrow$ & -- & 4.69 & \textbf{4.85} & \textbf{4.85} & 4.77 & \textbf{4.85} \\
+\midrule
+\multicolumn{7}{l}{\textit{Efficiency}} \\
+\quad Latency mean (ms/query, bs=1) $\downarrow$ & \textbf{3{,}131} & 3{,}379 & 9{,}134 & 8{,}594 & 9{,}135 & 7{,}333 \\
+\quad Latency p95 (ms/query, bs=1) $\downarrow$ & \textbf{4{,}352} & 6{,}427 & 14{,}373 & 14{,}898 & 13{,}124 & 11{,}533 \\
+\quad Throughput (ms/query, bs=8) $\downarrow$ & \textbf{847} & 1{,}036 & 1{,}732 & 1{,}744 & 1{,}633 & 1{,}454 \\
+\quad Peak inference VRAM (MB) $\downarrow$ & \textbf{2{,}064} & 3{,}096 & 3{,}802 & 3{,}802 & 3{,}802 & 3{,}096 \\
+\quad Weights footprint (MB) $\downarrow$ & \textbf{1{,}070} & \textbf{1{,}070} & 1{,}088 & 1{,}105 & 1{,}140 & 1{,}087 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

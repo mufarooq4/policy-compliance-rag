@@ -1,0 +1,1266 @@
+[
+  {
+    "question": "Can I get a refund for a bundle that includes a game and some DLC, where I've played the game for 1.5 hours but haven't used the DLC at all?",
+    "retrieved": [
+      "SteamRefundPolicy_Chunk3",
+      "SteamRefundPolicy_Chunk9",
+      "SteamRefundPolicy_Chunk1",
+      "SteamRefundPolicy_Chunk6"
+    ],
+    "confidence": 0.8042173385620117,
+    "t_retrieve": 0.01591205596923828,
+    "raw": "{\"answer\": \"No, because the total usage time for all items in the bundle exceeds the two-hour limit [SteamRefundPolicy_Chunk9].\", \"eligibility\": \"No\", \"conditions\": [], \"citations\": [\"SteamRefundPolicy_Chunk9\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SteamRefundPolicy_Chunk9"
+    ],
+    "hallucinated_citations": [],
+    "answer": "No, because the total usage time for all items in the bundle exceeds the two-hour limit [SteamRefundPolicy_Chunk9].",
+    "eligibility": "No",
+    "conditions": [],
+    "citations": [
+      "SteamRefundPolicy_Chunk9"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "The total usage time for all items in the bundle exceeds the two-hour limit.",
+          "entailment": 0.221,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Can I return a digital good that I purchased from Daraz's Grocer’s Shop if it turned out to be defective after delivery?",
+    "retrieved": [
+      "DarazNonReturnableItems_Chunk4",
+      "DarazReturnPolicy_Chunk20",
+      "DarazReturnPolicy_Chunk2",
+      "DarazReturnPolicy_Chunk16"
+    ],
+    "confidence": 0.8024850487709045,
+    "t_retrieve": 0.014650344848632812,
+    "raw": "{\"answer\": \"Yes, if the item was defective after delivery, a refund can be issued based on Daraz's assessment [DarazReturnPolicy_Chunk20].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"DarazReturnPolicy_Chunk20\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "DarazReturnPolicy_Chunk20"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, if the item was defective after delivery, a refund can be issued based on Daraz's assessment [DarazReturnPolicy_Chunk20].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "DarazReturnPolicy_Chunk20"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "If the item was defective after delivery, a refund can be issued based on Daraz's assessment.",
+          "entailment": 0.921,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Am I eligible for the Samsung UK limited warranty if I bought a Samsung TV manufactured in 2016 and use it at home?",
+    "retrieved": [
+      "SamsungUkLimitedWarranty_Chunk1",
+      "SamsungUkLimitedWarranty_Chunk9",
+      "SamsungUkLimitedWarranty_Chunk10",
+      "SamsungUkLimitedWarranty_Chunk2"
+    ],
+    "confidence": 0.8116716146469116,
+    "t_retrieve": 0.01355290412902832,
+    "raw": "{\"answer\": \"Yes, because the Samsung UK limited warranty applies to products placed on the market by Samsung in the European Economic Area and Switzerland (collectively the Territories) which were manufactured on or after 1 November 2015 [SamsungUkLimitedWarranty_Chunk1].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"SamsungUkLimitedWarranty_Chunk1\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SamsungUkLimitedWarranty_Chunk1"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, because the Samsung UK limited warranty applies to products placed on the market by Samsung in the European Economic Area and Switzerland (collectively the Territories) which were manufactured on or after 1 November 2015 [SamsungUkLimitedWarranty_Chunk1].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "SamsungUkLimitedWarranty_Chunk1"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "The Samsung UK limited warranty applies to products placed on the market by Samsung in the European Economic Area and Switzerland (collectively the Territories) which were manufactured on or after 1 November 2015.",
+          "entailment": 0.008,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Can I use my Steam account in a country where encryption exports are restricted by the U.S. Bureau of Export Administration?",
+    "retrieved": [
+      "SteamSubscriberAgreement_Chunk56",
+      "SteamSubscriberAgreement_Chunk55",
+      "SteamSubscriberAgreement_Chunk7",
+      "SteamSubscriberAgreement_Chunk52"
+    ],
+    "confidence": 0.7690417170524597,
+    "t_retrieve": 0.012921571731567383,
+    "raw": "{\"answer\": \"No, because using your Steam account in a country where encryption exports are restricted by the U.S. Bureau of Export Administration would violate the terms of the Steam Subscriber Agreement [SteamSubscriberAgreement_Chunk56, SteamSubscriberAgreement_Chunk55].\", \"eligibility\": \"No\", \"conditions\": [], \"citations\": [\"SteamSubscriberAgreement_Chunk56\", \"SteamSubscriberAgreement_Chunk55\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SteamSubscriberAgreement_Chunk56",
+      "SteamSubscriberAgreement_Chunk55"
+    ],
+    "hallucinated_citations": [],
+    "answer": "No, because using your Steam account in a country where encryption exports are restricted by the U.S. Bureau of Export Administration would violate the terms of the Steam Subscriber Agreement [SteamSubscriberAgreement_Chunk56, SteamSubscriberAgreement_Chunk55].",
+    "eligibility": "No",
+    "conditions": [],
+    "citations": [
+      "SteamSubscriberAgreement_Chunk56",
+      "SteamSubscriberAgreement_Chunk55"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "Using your Steam account in a country where encryption exports are restricted by the U.S.",
+          "entailment": 0.003,
+          "supported": false
+        },
+        {
+          "claim": "Bureau of Export Administration would violate the terms of the Steam Subscriber Agreement.",
+          "entailment": 0.002,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Am I eligible to have my usage data collected by Google Analytics when visiting Mozilla websites?",
+    "retrieved": [
+      "MozillaWebsitesCookiesNotice_Chunk17",
+      "MozillaWebsitesCookiesNotice_Chunk12",
+      "MozillaWebsitesCookiesNotice_Chunk15",
+      "MozillaWebsitesCookiesNotice_Chunk11"
+    ],
+    "confidence": 0.7710477113723755,
+    "t_retrieve": 0.01340484619140625,
+    "raw": "{\"answer\": \"No, because Mozilla's first-party tools opt out on www.mozilla.org, preventing data transmission to Google Analytics [MozillaWebsitesCookiesNotice_Chunk17].\", \"eligibility\": \"No\", \"conditions\": [], \"citations\": [\"MozillaWebsitesCookiesNotice_Chunk17\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "MozillaWebsitesCookiesNotice_Chunk17"
+    ],
+    "hallucinated_citations": [],
+    "answer": "No, because Mozilla's first-party tools opt out on www.mozilla.org, preventing data transmission to Google Analytics [MozillaWebsitesCookiesNotice_Chunk17].",
+    "eligibility": "No",
+    "conditions": [],
+    "citations": [
+      "MozillaWebsitesCookiesNotice_Chunk17"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "Mozilla's first-party tools opt out on www.mozilla.org, preventing data transmission to Google Analytics.",
+          "entailment": 0.998,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Can I request a refund for my monthly subscription to the Steam Workshop after I only accessed one game out of the five available in the subscription during the last month?",
+    "retrieved": [
+      "SteamRefundPolicy_Chunk8",
+      "SteamSubscriberAgreement_Chunk51",
+      "SteamRefundPolicy_Chunk9",
+      "SteamRefundPolicy_Chunk1"
+    ],
+    "confidence": 0.7889845371246338,
+    "t_retrieve": 0.014059782028198242,
+    "raw": "{\"answer\": \"No, because the benefit or discount included with the subscription has been used, consumed, modified or transferred [SteamRefundPolicy_Chunk8].\", \"eligibility\": \"No\", \"conditions\": [], \"citations\": [\"SteamRefundPolicy_Chunk8\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SteamRefundPolicy_Chunk8"
+    ],
+    "hallucinated_citations": [],
+    "answer": "No, because the benefit or discount included with the subscription has been used, consumed, modified or transferred [SteamRefundPolicy_Chunk8].",
+    "eligibility": "No",
+    "conditions": [],
+    "citations": [
+      "SteamRefundPolicy_Chunk8"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "The benefit or discount included with the subscription has been used, consumed, modified or transferred.",
+          "entailment": 0.941,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Can I request a refund to my Citibank account if I have an active account with some balance?",
+    "retrieved": [
+      "DarazRefundPolicy_Chunk5",
+      "SteamRefundPolicy_Chunk8",
+      "AppleCanadaSalesRefundPolicy_Chunk4",
+      "SteamSubscriberAgreement_Chunk22"
+    ],
+    "confidence": 0.7023173570632935,
+    "t_retrieve": 0.011989116668701172,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "Am I eligible to opt out of the arbitration process if I received a Samsung Galaxy phone on March 1st and my device's IMEI number is 123456789012345?",
+    "retrieved": [
+      "SamsungServiceTerms_Chunk7",
+      "SamsungServiceTerms_Chunk8",
+      "SamsungServiceTerms_Chunk6",
+      "SamsungUkLimitedWarranty_Chunk12"
+    ],
+    "confidence": 0.7948574423789978,
+    "t_retrieve": 0.015489339828491211,
+    "raw": "{\"answer\": \"Yes, you can opt out of the arbitration process by providing the required information via email or by calling 1-800-SAMSUNG within 30 calendar days after receiving the service authorization [SamsungServiceTerms_Chunk7].\", \"eligibility\": \"Conditional\", \"conditions\": [\"Providing the required information via email or by calling 1-800-SAMSUNG within 30 calendar days after receiving the service authorization\"], \"citations\": [\"SamsungServiceTerms_Chunk7\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SamsungServiceTerms_Chunk7"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can opt out of the arbitration process by providing the required information via email or by calling 1-800-SAMSUNG within 30 calendar days after receiving the service authorization [SamsungServiceTerms_Chunk7].",
+    "eligibility": "Conditional",
+    "conditions": [
+      "Providing the required information via email or by calling 1-800-SAMSUNG within 30 calendar days after receiving the service authorization"
+    ],
+    "citations": [
+      "SamsungServiceTerms_Chunk7"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can opt out of the arbitration process by providing the required information via email or by calling 1-800-SAMSUNG within 30 calendar days after receiving the service authorization.",
+          "entailment": 0.001,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Can I use my PayPal account to make a donation on a Mozilla website?",
+    "retrieved": [
+      "MozillaWebsitesCookiesNotice_Chunk19",
+      "MozillaWebsitesCookiesNotice_Chunk20",
+      "MozillaWebsitesCookiesNotice_Chunk18",
+      "MozillaWebsitesCookiesNotice_Chunk8"
+    ],
+    "confidence": 0.8016016483306885,
+    "t_retrieve": 0.013052940368652344,
+    "raw": "{\"answer\": \"Yes, you can use your PayPal account to make a donation on a Mozilla website [MozillaWebsitesCookiesNotice_Chunk19].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"MozillaWebsitesCookiesNotice_Chunk19\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "MozillaWebsitesCookiesNotice_Chunk19"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can use your PayPal account to make a donation on a Mozilla website [MozillaWebsitesCookiesNotice_Chunk19].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "MozillaWebsitesCookiesNotice_Chunk19"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can use your PayPal account to make a donation on a Mozilla website.",
+          "entailment": 0.889,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Can I continue using my Steam games after my subscription expires?",
+    "retrieved": [
+      "SteamRefundPolicy_Chunk8",
+      "SteamSubscriberAgreement_Chunk23",
+      "SteamSubscriberAgreement_Chunk19",
+      "SteamSubscriberAgreement_Chunk51"
+    ],
+    "confidence": 0.8030667304992676,
+    "t_retrieve": 0.012338399887084961,
+    "raw": "{\"answer\": \"No, once your subscription expires, you cannot continue using your Steam games unless you re-subscribe [SteamRefundPolicy_Chunk8].\", \"eligibility\": \"No\", \"conditions\": [], \"citations\": [\"SteamRefundPolicy_Chunk8\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SteamRefundPolicy_Chunk8"
+    ],
+    "hallucinated_citations": [],
+    "answer": "No, once your subscription expires, you cannot continue using your Steam games unless you re-subscribe [SteamRefundPolicy_Chunk8].",
+    "eligibility": "No",
+    "conditions": [],
+    "citations": [
+      "SteamRefundPolicy_Chunk8"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "Once your subscription expires, you cannot continue using your Steam games unless you re-subscribe.",
+          "entailment": 0.0,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Can I create a fan art video featuring characters from Half-Life 2 and post it on my YouTube channel for free without paying for any licensing fees?",
+    "retrieved": [
+      "SteamSubscriberAgreement_Chunk14",
+      "GithubTermsOfService_Chunk30",
+      "GithubTermsOfService_Chunk27",
+      "GithubTermsOfService_Chunk32"
+    ],
+    "confidence": 0.7203169465065002,
+    "t_retrieve": 0.01479029655456543,
+    "raw": "{\"answer\": \"Yes, you can create a fan art video featuring characters from Half-Life 2 and post it on your YouTube channel for free without paying for any licensing fees, as long as you do not commercialize it [SteamSubscriberAgreement_Chunk14].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"SteamSubscriberAgreement_Chunk14\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SteamSubscriberAgreement_Chunk14"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can create a fan art video featuring characters from Half-Life 2 and post it on your YouTube channel for free without paying for any licensing fees, as long as you do not commercialize it [SteamSubscriberAgreement_Chunk14].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "SteamSubscriberAgreement_Chunk14"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can create a fan art video featuring characters from Half-Life 2 and post it on your YouTube channel for free without paying for any licensing fees, as long as you do not commercialize it.",
+          "entailment": 0.007,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Can I get a refund for an order paid with Cash on Delivery (COD) to my Daraz Wallet?",
+    "retrieved": [
+      "DarazRefundPolicy_Chunk2",
+      "DarazReturnPolicy_Chunk21",
+      "DarazRefundPolicy_Chunk5",
+      "DarazReturnPolicy_Chunk28"
+    ],
+    "confidence": 0.8754678964614868,
+    "t_retrieve": 0.013623237609863281,
+    "raw": "{\"answer\": \"No, because the Daraz Wallet needs to be activated in order to access the refund amount [DarazRefundPolicy_Chunk2].\", \"eligibility\": \"No\", \"conditions\": [], \"citations\": [\"DarazRefundPolicy_Chunk2\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "DarazRefundPolicy_Chunk2"
+    ],
+    "hallucinated_citations": [],
+    "answer": "No, because the Daraz Wallet needs to be activated in order to access the refund amount [DarazRefundPolicy_Chunk2].",
+    "eligibility": "No",
+    "conditions": [],
+    "citations": [
+      "DarazRefundPolicy_Chunk2"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "The Daraz Wallet needs to be activated in order to access the refund amount.",
+          "entailment": 0.991,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Can I get a refund for a game I bought by mistake if I haven't started playing it yet?",
+    "retrieved": [
+      "SteamRefundPolicy_Chunk1",
+      "SteamRefundPolicy_Chunk4",
+      "SteamRefundPolicy_Chunk6",
+      "SteamRefundPolicy_Chunk13"
+    ],
+    "confidence": 0.7924484014511108,
+    "t_retrieve": 0.015352249145507812,
+    "raw": "{\"answer\": \"Yes, you can request a refund if the game has not been played for less than two hours [SteamRefundPolicy_Chunk1].\", \"eligibility\": \"Conditional\", \"conditions\": [\"the game has not been played for less than two hours\"], \"citations\": [\"SteamRefundPolicy_Chunk1\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SteamRefundPolicy_Chunk1"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can request a refund if the game has not been played for less than two hours [SteamRefundPolicy_Chunk1].",
+    "eligibility": "Conditional",
+    "conditions": [
+      "the game has not been played for less than two hours"
+    ],
+    "citations": [
+      "SteamRefundPolicy_Chunk1"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can request a refund if the game has not been played for less than two hours.",
+          "entailment": 0.991,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Can I get a refund for my Apple accessory if it fails to meet the acceptable quality standards?",
+    "retrieved": [
+      "AppleAccessoryWarranty_Chunk27",
+      "AppleAccessoryWarranty_Chunk56",
+      "AppleAccessoryWarranty_Chunk37",
+      "AppleAccessoryWarranty_Chunk47"
+    ],
+    "confidence": 0.790827751159668,
+    "t_retrieve": 0.014318704605102539,
+    "raw": "{\"answer\": \"Yes, you can get a refund for your Apple accessory if it fails to meet the acceptable quality standards [AppleAccessoryWarranty_Chunk27, AppleAccessoryWarranty_Chunk56, AppleAccessoryWarranty_Chunk37, AppleAccessoryWarranty_Chunk47].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"AppleAccessoryWarranty_Chunk27\", \"AppleAccessoryWarranty_Chunk56\", \"AppleAccessoryWarranty_Chunk37\", \"AppleAccessoryWarranty_Chunk47\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "AppleAccessoryWarranty_Chunk27",
+      "AppleAccessoryWarranty_Chunk56",
+      "AppleAccessoryWarranty_Chunk37",
+      "AppleAccessoryWarranty_Chunk47"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can get a refund for your Apple accessory if it fails to meet the acceptable quality standards [AppleAccessoryWarranty_Chunk27, AppleAccessoryWarranty_Chunk56, AppleAccessoryWarranty_Chunk37, AppleAccessoryWarranty_Chunk47].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "AppleAccessoryWarranty_Chunk27",
+      "AppleAccessoryWarranty_Chunk56",
+      "AppleAccessoryWarranty_Chunk37",
+      "AppleAccessoryWarranty_Chunk47"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can get a refund for your Apple accessory if it fails to meet the acceptable quality standards.",
+          "entailment": 0.0,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Can I get a warranty claim for my Logitech keyboard that I bought last week in the United States?",
+    "retrieved": [
+      "LogitechHardwareWarranty_Chunk2",
+      "LogitechHardwareWarranty_Chunk9",
+      "LogitechHardwareWarranty_Chunk1",
+      "LogitechHardwareWarranty_Chunk3"
+    ],
+    "confidence": 0.8103954792022705,
+    "t_retrieve": 0.015119791030883789,
+    "raw": "{\"answer\": \"Yes, you can start the process by visiting support.logi.com where you will find a wide range of Support and FAQ pages with valuable technical assistance [LogitechHardwareWarranty_Chunk2].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"LogitechHardwareWarranty_Chunk2\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "LogitechHardwareWarranty_Chunk2"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can start the process by visiting support.logi.com where you will find a wide range of Support and FAQ pages with valuable technical assistance [LogitechHardwareWarranty_Chunk2].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "LogitechHardwareWarranty_Chunk2"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can start the process by visiting support.logi.com where you will find a wide range of Support and FAQ pages with valuable technical assistance.",
+          "entailment": 0.991,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Am I eligible to keep my login session active without entering my password every time I visit GitHub?",
+    "retrieved": [
+      "GithubPrivacyStatement_Chunk25",
+      "GithubTermsOfService_Chunk23",
+      "GithubTermsOfService_Chunk69",
+      "GithubTermsOfService_Chunk22"
+    ],
+    "confidence": 0.7407507300376892,
+    "t_retrieve": 0.013549089431762695,
+    "raw": "{\"answer\": \"I could not find this in the provided policies.\", \"eligibility\": \"Insufficient evidence\", \"conditions\": [], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [],
+    "hallucinated_citations": [],
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "Can I register my Samsung TV to get better warranty support?",
+    "retrieved": [
+      "SamsungPakistanWarranty_Chunk1",
+      "SamsungUkLimitedWarranty_Chunk9",
+      "SamsungUkLimitedWarranty_Chunk8",
+      "SamsungPakistanWarranty_Chunk4"
+    ],
+    "confidence": 0.7855468988418579,
+    "t_retrieve": 0.013659477233886719,
+    "raw": "{\"answer\": \"Yes, you can register your Samsung TV to get better warranty support [SamsungPakistanWarranty_Chunk4].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"SamsungPakistanWarranty_Chunk4\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SamsungPakistanWarranty_Chunk4"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can register your Samsung TV to get better warranty support [SamsungPakistanWarranty_Chunk4].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "SamsungPakistanWarranty_Chunk4"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can register your Samsung TV to get better warranty support.",
+          "entailment": 0.001,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Can I expect Mozilla to share my information with another company if they believe it's necessary to protect me from harm during a restructuring event?",
+    "retrieved": [
+      "MozillaPrivacyPolicy_Chunk5",
+      "MozillaPrivacyPolicy_Chunk4",
+      "MozillaWebsitesCookiesNotice_Chunk18",
+      "MozillaWebsitesCookiesNotice_Chunk6"
+    ],
+    "confidence": 0.8363320827484131,
+    "t_retrieve": 0.014364242553710938,
+    "raw": "{\"answer\": \"Yes, if Mozilla believes it is necessary to protect you from harm during a restructuring event, they may share your information with a successor or affiliate [MozillaPrivacyPolicy_Chunk5].\", \"eligibility\": \"Conditional\", \"conditions\": [\"Mozilla believes it is necessary to protect you from harm during a restructuring event\"], \"citations\": [\"MozillaPrivacyPolicy_Chunk5\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "MozillaPrivacyPolicy_Chunk5"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, if Mozilla believes it is necessary to protect you from harm during a restructuring event, they may share your information with a successor or affiliate [MozillaPrivacyPolicy_Chunk5].",
+    "eligibility": "Conditional",
+    "conditions": [
+      "Mozilla believes it is necessary to protect you from harm during a restructuring event"
+    ],
+    "citations": [
+      "MozillaPrivacyPolicy_Chunk5"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "If Mozilla believes it is necessary to protect you from harm during a restructuring event, they may share your information with a successor or affiliate.",
+          "entailment": 0.954,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Can I still use GitHub even if one section of the Terms of Service is found to be invalid?",
+    "retrieved": [
+      "GithubTermsOfService_Chunk81",
+      "GithubTermsOfService_Chunk10",
+      "GithubTermsOfService_Chunk45",
+      "GithubTermsOfService_Chunk26"
+    ],
+    "confidence": 0.7921348810195923,
+    "t_retrieve": 0.013535261154174805,
+    "raw": "{\"answer\": \"Yes, because if any part of the Agreement is held invalid or unenforceable, that portion will be construed to reflect the parties' original intent, and the remaining portions will remain in full force and effect [GithubTermsOfService_Chunk81].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"GithubTermsOfService_Chunk81\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "GithubTermsOfService_Chunk81"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, because if any part of the Agreement is held invalid or unenforceable, that portion will be construed to reflect the parties' original intent, and the remaining portions will remain in full force and effect [GithubTermsOfService_Chunk81].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "GithubTermsOfService_Chunk81"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "If any part of the Agreement is held invalid or unenforceable, that portion will be construed to reflect the parties' original intent, and the remaining portions will remain in full force and effect.",
+          "entailment": 0.983,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Can I get a refund if I received a box of expired cookies from Grocer's Shop on Daraz?",
+    "retrieved": [
+      "DarazReturnPolicy_Chunk20",
+      "DarazReturnPolicy_Chunk23",
+      "DarazRefundPolicy_Chunk2",
+      "DarazNonReturnableItems_Chunk4"
+    ],
+    "confidence": 0.7972217202186584,
+    "t_retrieve": 0.01368570327758789,
+    "raw": "{\"answer\": \"Yes, a refund will be issued based on Daraz's assessment if the item received is expired [DarazReturnPolicy_Chunk20, DarazReturnPolicy_Chunk23].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"DarazReturnPolicy_Chunk20\", \"DarazReturnPolicy_Chunk23\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "DarazReturnPolicy_Chunk20",
+      "DarazReturnPolicy_Chunk23"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, a refund will be issued based on Daraz's assessment if the item received is expired [DarazReturnPolicy_Chunk20, DarazReturnPolicy_Chunk23].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "DarazReturnPolicy_Chunk20",
+      "DarazReturnPolicy_Chunk23"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "A refund will be issued based on Daraz's assessment if the item received is expired.",
+          "entailment": 0.997,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Can I get a free repair for my Samsung TV if it breaks down within the warranty period?",
+    "retrieved": [
+      "SamsungUkLimitedWarranty_Chunk7",
+      "SamsungPakistanWarranty_Chunk14",
+      "SamsungUkLimitedWarranty_Chunk2",
+      "SamsungPakistanWarranty_Chunk5"
+    ],
+    "confidence": 0.7932848930358887,
+    "t_retrieve": 0.013560056686401367,
+    "raw": "{\"answer\": \"I could not find this in the provided policies.\", \"eligibility\": \"Insufficient evidence\", \"conditions\": [], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [],
+    "hallucinated_citations": [],
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "Am I eligible to volunteer as a community contributor for Mozilla and have my email address made public if I contribute to Bugzilla?",
+    "retrieved": [
+      "MozillaWebsitesCookiesNotice_Chunk4",
+      "MozillaWebsitesCookiesNotice_Chunk6",
+      "MozillaWebsitesCookiesNotice_Chunk1",
+      "MozillaWebsitesCookiesNotice_Chunk7"
+    ],
+    "confidence": 0.8690006732940674,
+    "t_retrieve": 0.01395106315612793,
+    "raw": "{\"answer\": \"Yes, if you contribute to Bugzilla, your email address may be made public [MozillaWebsitesCookiesNotice_Chunk4].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"MozillaWebsitesCookiesNotice_Chunk4\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "MozillaWebsitesCookiesNotice_Chunk4"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, if you contribute to Bugzilla, your email address may be made public [MozillaWebsitesCookiesNotice_Chunk4].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "MozillaWebsitesCookiesNotice_Chunk4"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "If you contribute to Bugzilla, your email address may be made public.",
+          "entailment": 0.996,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "Can I use the Source Engine SDK to create a fan-made mod and share it online for free without paying Valve any fees?",
+    "retrieved": [
+      "SteamSubscriberAgreement_Chunk13",
+      "SteamSubscriberAgreement_Chunk14",
+      "SteamSubscriberAgreement_Chunk37",
+      "SteamSubscriberAgreement_Chunk39"
+    ],
+    "confidence": 0.7629220485687256,
+    "t_retrieve": 0.015185832977294922,
+    "raw": "{\"answer\": \"Yes, you can use the Source Engine SDK to create a fan-made mod and share it online for free without paying Valve any fees, provided you do so solely on a non-commercial basis [SteamSubscriberAgreement_Chunk13].\", \"eligibility\": \"Conditional\", \"conditions\": [\"you do so solely on a non-commercial basis\"], \"citations\": [\"SteamSubscriberAgreement_Chunk13\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SteamSubscriberAgreement_Chunk13"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can use the Source Engine SDK to create a fan-made mod and share it online for free without paying Valve any fees, provided you do so solely on a non-commercial basis [SteamSubscriberAgreement_Chunk13].",
+    "eligibility": "Conditional",
+    "conditions": [
+      "you do so solely on a non-commercial basis"
+    ],
+    "citations": [
+      "SteamSubscriberAgreement_Chunk13"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can use the Source Engine SDK to create a fan-made mod and share it online for free without paying Valve any fees, provided you do so solely on a non-commercial basis.",
+          "entailment": 0.002,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Can a California resident who has used GitHub for personal purposes request information about whether GitHub has shared their personal information with third parties for direct marketing purposes?",
+    "retrieved": [
+      "GithubPrivacyStatement_Chunk13",
+      "GithubPrivacyStatement_Chunk9",
+      "GithubPrivacyStatement_Chunk52",
+      "GithubPrivacyStatement_Chunk50"
+    ],
+    "confidence": 0.8228391408920288,
+    "t_retrieve": 0.014963388442993164,
+    "raw": "{\"answer\": \"Yes, a California resident who has used GitHub for personal purposes can request information about whether GitHub has shared their personal information with third parties for direct marketing purposes [GithubPrivacyStatement_Chunk50].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"GithubPrivacyStatement_Chunk50\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "GithubPrivacyStatement_Chunk50"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, a California resident who has used GitHub for personal purposes can request information about whether GitHub has shared their personal information with third parties for direct marketing purposes [GithubPrivacyStatement_Chunk50].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "GithubPrivacyStatement_Chunk50"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "A California resident who has used GitHub for personal purposes can request information about whether GitHub has shared their personal information with third parties for direct marketing purposes.",
+          "entailment": 0.209,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Can I return a laptop that I received but found out it doesn't have the battery installed when I opened the box?",
+    "retrieved": [
+      "DarazReturnPolicy_Chunk10",
+      "DarazReturnPolicy_Chunk11",
+      "AppleCanadaSalesRefundPolicy_Chunk3",
+      "DarazReturnPolicy_Chunk5"
+    ],
+    "confidence": 0.6737097501754761,
+    "t_retrieve": 0.014067649841308594,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "Can I get warranty service for my Apple earbuds that I bought in Germany?",
+    "retrieved": [
+      "AppleAccessoryWarranty_Chunk52",
+      "AppleAccessoryWarranty_Chunk61",
+      "AppleAccessoryWarranty_Chunk42",
+      "AppleAccessoryWarranty_Chunk32"
+    ],
+    "confidence": 0.7696890234947205,
+    "t_retrieve": 0.013358592987060547,
+    "raw": "{\"answer\": \"Yes, you can get warranty service for your Apple earbuds that you bought in Germany, as long as you follow the instructions provided by Apple [AppleAccessoryWarranty_Chunk52, AppleAccessoryWarranty_Chunk61, AppleAccessoryWarranty_Chunk42, AppleAccessoryWarranty_Chunk32].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"AppleAccessoryWarranty_Chunk52\", \"AppleAccessoryWarranty_Chunk61\", \"AppleAccessoryWarranty_Chunk42\", \"AppleAccessoryWarranty_Chunk32\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "AppleAccessoryWarranty_Chunk52",
+      "AppleAccessoryWarranty_Chunk61",
+      "AppleAccessoryWarranty_Chunk42",
+      "AppleAccessoryWarranty_Chunk32"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can get warranty service for your Apple earbuds that you bought in Germany, as long as you follow the instructions provided by Apple [AppleAccessoryWarranty_Chunk52, AppleAccessoryWarranty_Chunk61, AppleAccessoryWarranty_Chunk42, AppleAccessoryWarranty_Chunk32].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "AppleAccessoryWarranty_Chunk52",
+      "AppleAccessoryWarranty_Chunk61",
+      "AppleAccessoryWarranty_Chunk42",
+      "AppleAccessoryWarranty_Chunk32"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can get warranty service for your Apple earbuds that you bought in Germany, as long as you follow the instructions provided by Apple.",
+          "entailment": 0.001,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Can I opt out of data collection about my visits to Mozilla websites while still allowing personalized ads from DoubleClick?",
+    "retrieved": [
+      "MozillaWebsitesCookiesNotice_Chunk17",
+      "MozillaWebsitesCookiesNotice_Chunk18",
+      "MozillaWebsitesCookiesNotice_Chunk15",
+      "MozillaWebsitesCookiesNotice_Chunk14"
+    ],
+    "confidence": 0.8568623065948486,
+    "t_retrieve": 0.013465166091918945,
+    "raw": "{\"answer\": \"Yes, you can opt out of data collection about your visits to Mozilla websites by following the instructions at www.mozilla.org, which prevents data transmission to Google Analytics [MozillaWebsitesCookiesNotice_Chunk17]. However, you should also control personalized ads from DoubleClick in Google's ad settings [MozillaWebsitesCookiesNotice_Chunk17].\", \"eligibility\": \"Conditional\", \"conditions\": [\"Control personalized ads from DoubleClick in Google's ad settings\"], \"citations\": [\"MozillaWebsitesCookiesNotice_Chunk17\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "MozillaWebsitesCookiesNotice_Chunk17"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can opt out of data collection about your visits to Mozilla websites by following the instructions at www.mozilla.org, which prevents data transmission to Google Analytics [MozillaWebsitesCookiesNotice_Chunk17]. However, you should also control personalized ads from DoubleClick in Google's ad settings [MozillaWebsitesCookiesNotice_Chunk17].",
+    "eligibility": "Conditional",
+    "conditions": [
+      "Control personalized ads from DoubleClick in Google's ad settings"
+    ],
+    "citations": [
+      "MozillaWebsitesCookiesNotice_Chunk17"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can opt out of data collection about your visits to Mozilla websites by following the instructions at www.mozilla.org, which prevents data transmission to Google Analytics.",
+          "entailment": 0.998,
+          "supported": true
+        },
+        {
+          "claim": "You should also control personalized ads from DoubleClick in Google's ad settings.",
+          "entailment": 0.004,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.5
+    }
+  },
+  {
+    "question": "Can I claim my Samsung TV under the warranty if I purchased it from a local store and have the original receipt?",
+    "retrieved": [
+      "SamsungUkLimitedWarranty_Chunk8",
+      "SamsungUkLimitedWarranty_Chunk15",
+      "SamsungUkLimitedWarranty_Chunk10",
+      "SamsungUkLimitedWarranty_Chunk7"
+    ],
+    "confidence": 0.7711237668991089,
+    "t_retrieve": 0.014374732971191406,
+    "raw": "{\"answer\": \"Yes, you can claim your Samsung TV under the warranty if you purchased it from a local store and have the original receipt [SamsungUkLimitedWarranty_Chunk8].\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": [\"SamsungUkLimitedWarranty_Chunk8\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "SamsungUkLimitedWarranty_Chunk8"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, you can claim your Samsung TV under the warranty if you purchased it from a local store and have the original receipt [SamsungUkLimitedWarranty_Chunk8].",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [
+      "SamsungUkLimitedWarranty_Chunk8"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "You can claim your Samsung TV under the warranty if you purchased it from a local store and have the original receipt.",
+          "entailment": 0.003,
+          "supported": false
+        }
+      ],
+      "support_ratio": 0.0
+    }
+  },
+  {
+    "question": "Am I responsible for the loss or damage of the product after it leaves the Apple Store's facilities?",
+    "retrieved": [
+      "AppleCanadaSalesRefundPolicy_Chunk13",
+      "AppleIphoneLimitedWarranty_Chunk188",
+      "AppleIphoneLimitedWarranty_Chunk169",
+      "AppleIphoneLimitedWarranty_Chunk208"
+    ],
+    "confidence": 0.753268837928772,
+    "t_retrieve": 0.013200521469116211,
+    "raw": "{\"answer\": \"Yes, title in the product passes to you when you acquire physical possession of the product, at which point the risk of loss or damage shifts to you [AppleCanadaSalesRefundPolicy_Chunk13].\", \"eligibility\": \"No\", \"conditions\": [], \"citations\": [\"AppleCanadaSalesRefundPolicy_Chunk13\"]}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_generate": 2.013936343016448,
+    "raw_citations": [
+      "AppleCanadaSalesRefundPolicy_Chunk13"
+    ],
+    "hallucinated_citations": [],
+    "answer": "Yes, title in the product passes to you when you acquire physical possession of the product, at which point the risk of loss or damage shifts to you [AppleCanadaSalesRefundPolicy_Chunk13].",
+    "eligibility": "No",
+    "conditions": [],
+    "citations": [
+      "AppleCanadaSalesRefundPolicy_Chunk13"
+    ],
+    "guardrail": null,
+    "verification": {
+      "claims": [
+        {
+          "claim": "Title in the product passes to you when you acquire physical possession of the product, at which point the risk of loss or damage shifts to you.",
+          "entailment": 0.989,
+          "supported": true
+        }
+      ],
+      "support_ratio": 1.0
+    }
+  },
+  {
+    "question": "What are the conditions for early repayment of a home loan with Home Loan Provider Z?",
+    "retrieved": [
+      "DarazReturnPolicy_Chunk16",
+      "AppleAccessoryWarranty_Chunk45",
+      "DarazReturnPolicy_Chunk5",
+      "GithubTermsOfService_Chunk61"
+    ],
+    "confidence": 0.6108095645904541,
+    "t_retrieve": 0.012496709823608398,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "How can I reduce my tax liability next year based on the documents you know?",
+    "retrieved": [
+      "AppleAccessoryWarranty_Chunk77",
+      "AppleAccessoryWarranty_Chunk4",
+      "GithubTermsOfService_Chunk74",
+      "AppleAccessoryWarranty_Chunk78"
+    ],
+    "confidence": 0.6065198183059692,
+    "t_retrieve": 0.012205362319946289,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "What is the process for filing a claim under my car insurance policy?",
+    "retrieved": [
+      "SamsungPakistanWarranty_Chunk1",
+      "LogitechHardwareWarranty_Chunk2",
+      "SamsungUkLimitedWarranty_Chunk15",
+      "DarazRefundPolicy_Chunk1"
+    ],
+    "confidence": 0.5857186317443848,
+    "t_retrieve": 0.012950897216796875,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "How do I apply for a visa to visit the United States based on the policies you know about?",
+    "retrieved": [
+      "AppleCanadaSalesRefundPolicy_Chunk11",
+      "GithubPrivacyStatement_Chunk43",
+      "MozillaWebsitesCookiesNotice_Chunk1",
+      "MozillaWebsitesCookiesNotice_Chunk2"
+    ],
+    "confidence": 0.5968371629714966,
+    "t_retrieve": 0.013209819793701172,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "What are the health insurance options for individuals with pre-existing conditions?",
+    "retrieved": [
+      "DarazReturnPolicy_Chunk8",
+      "DarazNonReturnableItems_Chunk3",
+      "AppleAccessoryWarranty_Chunk77",
+      "AppleIphoneLimitedWarranty_Chunk158"
+    ],
+    "confidence": 0.5377519726753235,
+    "t_retrieve": 0.011940717697143555,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "How do the telecom service providers manage their network congestion, and what measures are in place?",
+    "retrieved": [
+      "MozillaWebsitesCookiesNotice_Chunk8",
+      "MozillaWebsitesCookiesNotice_Chunk9",
+      "SamsungServiceTerms_Chunk2",
+      "MozillaPrivacyPolicy_Chunk6"
+    ],
+    "confidence": 0.5525703430175781,
+    "t_retrieve": 0.01293039321899414,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "What is the capital of France?",
+    "retrieved": [
+      "SteamSubscriberAgreement_Chunk20",
+      "SteamSubscriberAgreement_Chunk16",
+      "GithubPrivacyStatement_Chunk31",
+      "AppleAccessoryWarranty_Chunk82"
+    ],
+    "confidence": 0.4582064747810364,
+    "t_retrieve": 0.012856245040893555,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "How many days do I have to report a lost or stolen credit card issued by American Airlines?",
+    "retrieved": [
+      "AppleCanadaSalesRefundPolicy_Chunk7",
+      "AppleAccessoryWarranty_Chunk63",
+      "AppleAccessoryWarranty_Chunk7",
+      "AppleAccessoryWarranty_Chunk54"
+    ],
+    "confidence": 0.6050161719322205,
+    "t_retrieve": 0.013608217239379883,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "How many days are there in a leap year?",
+    "retrieved": [
+      "GithubPrivacyStatement_Chunk45",
+      "GithubTermsOfService_Chunk20",
+      "GithubTermsOfService_Chunk11",
+      "DarazReturnPolicy_Chunk21"
+    ],
+    "confidence": 0.5408018827438354,
+    "t_retrieve": 0.013266563415527344,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  },
+  {
+    "question": "What types of accidents are covered under car insurance?",
+    "retrieved": [
+      "SamsungPakistanWarranty_Chunk6",
+      "AppleIphoneLimitedWarranty_Chunk220",
+      "DarazReturnPolicy_Chunk9",
+      "AppleIphoneLimitedWarranty_Chunk240"
+    ],
+    "confidence": 0.6011978387832642,
+    "t_retrieve": 0.01244974136352539,
+    "raw": "",
+    "json_valid": true,
+    "schema_ok": true,
+    "answer": "I could not find this in the provided policies.",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "guardrail": "low_similarity",
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    }
+  }
+]

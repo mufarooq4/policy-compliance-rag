@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\caption{LoRA rank ablation (QLoRA, 4-bit NF4 base, T4 GPU). alpha = 2r.}
+\label{tab:rank}
+\footnotesize
+\begin{tabular}{lcccccccccc}
+\toprule
+Run & $r$ & $\alpha$ & Targets & Params (M) & Train.\ \% & Adapter MB & Peak VRAM MB & min/epoch & Train loss & Val loss \\
+\midrule
+r16-attn & 16 & 32 & attn & 4.36 & 0.282 & 17 & 2114 & 9.12 & 0.204 & 0.138 \\
+r4 & 4 & 8 & attn+MLP & 4.62 & 0.298 & 18 & 2117 & 10.03 & 0.206 & 0.140 \\
+r8 & 8 & 16 & attn+MLP & 9.23 & 0.595 & 35 & 2162 & 10.54 & 0.180 & 0.137 \\
+r16 & 16 & 32 & attn+MLP & 18.46 & 1.182 & 70 & 2226 & 9.99 & 0.146 & 0.134 \\
+\bottomrule
+\end{tabular}
+\end{table*}

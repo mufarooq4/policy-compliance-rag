@@ -1,0 +1,15 @@
+,Zero-shot (no RAG),Base + RAG,QLoRA r4 + RAG,QLoRA r8 + RAG,QLoRA r16 + RAG,QLoRA r16_attn + RAG
+citation_error (wrong clause),0,3,2,2,1,2
+false_refusal: LLM ignored relevant context,0,2,1,0,0,1
+false_refusal: similarity threshold,0,2,2,2,2,2
+format_error,0,10,0,0,0,0
+hallucinated_citation,0,1,0,0,1,0
+missed_exception,0,3,6,4,4,5
+no_retrieval: parametric answer wrong,28,0,0,0,0,0
+ok,0,11,15,17,17,17
+ok (answered from another clause),0,0,1,1,1,1
+ok (no retrieval),1,0,0,0,0,0
+oos_answered (hallucination risk),10,0,0,0,0,0
+retrieval_miss,0,1,1,1,1,1
+unsupported_claims,0,1,5,6,6,5
+wrong_eligibility (reasoning),0,5,6,6,6,5

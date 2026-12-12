@@ -1,0 +1,880 @@
+[
+  {
+    "question": "Can I get a refund for a bundle that includes a game and some DLC, where I've played the game for 1.5 hours but haven't used the DLC at all?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\n    \"The product is covered by the company's return policy.\",\n    \"The item was purchased through an official retailer or website.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The product is covered by the company's return policy.",
+      "The item was purchased through an official retailer or website."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I return a digital good that I purchased from Daraz's Grocer’s Shop if it turned out to be defective after delivery?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\n    \"The item was purchased through Daraz's Grocer’s Shop.\",\n    \"The item is considered a 'digital good' as defined by the retailer or platform.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The item was purchased through Daraz's Grocer’s Shop.",
+      "The item is considered a 'digital good' as defined by the retailer or platform."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Am I eligible for the Samsung UK limited warranty if I bought a Samsung TV manufactured in 2016 and use it at home?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\n    \"The product was purchased within the warranty period.\",\n    \"The product is still under warranty when used.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The product was purchased within the warranty period.",
+      "The product is still under warranty when used."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I use my Steam account in a country where encryption exports are restricted by the U.S. Bureau of Export Administration?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"No\",\n  \"eligibility\": \"Insufficient evidence\",\n  \"conditions\": [\n    \"The U.S. Bureau of Export Administration has restrictions on encryption exports\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "No",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The U.S. Bureau of Export Administration has restrictions on encryption exports"
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Am I eligible to have my usage data collected by Google Analytics when visiting Mozilla websites?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"No\",\n  \"eligibility\": \"Insufficient evidence\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "No",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I request a refund for my monthly subscription to the Steam Workshop after I only accessed one game out of the five available in the subscription during the last month?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\n    \"The subscription is active and not expired.\",\n    \"The subscription includes access to all games within the category.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The subscription is active and not expired.",
+      "The subscription includes access to all games within the category."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I request a refund to my Citibank account if I have an active account with some balance?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\"answer\": \"Yes\", \"eligibility\": \"General\", \"conditions\": [], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Am I eligible to opt out of the arbitration process if I received a Samsung Galaxy phone on March 1st and my device's IMEI number is 123456789012345?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\n    \"The user has received a Samsung Galaxy phone.\",\n    \"The date of purchase is March 1st.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The user has received a Samsung Galaxy phone.",
+      "The date of purchase is March 1st."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I use my PayPal account to make a donation on a Mozilla website?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I continue using my Steam games after my subscription expires?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\"answer\": \"Yes\", \"eligibility\": \"Always\", \"conditions\": [], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I create a fan art video featuring characters from Half-Life 2 and post it on my YouTube channel for free without paying for any licensing fees?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I get a refund for an order paid with Cash on Delivery (COD) to my Daraz Wallet?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I get a refund for a game I bought by mistake if I haven't started playing it yet?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\"answer\": \"Yes\", \"eligibility\": \"Conditional\", \"conditions\": [\"The game is still within its return period and has not been played or used.\", \"The game was purchased through an authorized retailer.\"], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Conditional",
+    "conditions": [
+      "The game is still within its return period and has not been played or used.",
+      "The game was purchased through an authorized retailer."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I get a refund for my Apple accessory if it fails to meet the acceptable quality standards?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\"answer\": \"Yes\", \"eligibility\": \"Eligible\", \"conditions\": [\"The product is covered by an official warranty or guarantee.\", \"The issue was reported within the warranty period.\"], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The product is covered by an official warranty or guarantee.",
+      "The issue was reported within the warranty period."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I get a warranty claim for my Logitech keyboard that I bought last week in the United States?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\n    \"The product is covered by a valid warranty at the time of purchase.\",\n    \"The warranty has not expired.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The product is covered by a valid warranty at the time of purchase.",
+      "The warranty has not expired."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Am I eligible to keep my login session active without entering my password every time I visit GitHub?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\"answer\": \"Yes\", \"eligibility\": \"Eligible\", \"conditions\": [], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I register my Samsung TV to get better warranty support?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I expect Mozilla to share my information with another company if they believe it's necessary to protect me from harm during a restructuring event?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\"answer\": \"Yes\", \"eligibility\": \"Conditional\", \"conditions\": [\"Mozilla has policies and procedures for data protection and security measures that may include sharing information as needed to ensure user safety.\"], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Conditional",
+    "conditions": [
+      "Mozilla has policies and procedures for data protection and security measures that may include sharing information as needed to ensure user safety."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I still use GitHub even if one section of the Terms of Service is found to be invalid?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I get a refund if I received a box of expired cookies from Grocer's Shop on Daraz?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\n    \"The product was not purchased through an eligible retailer.\",\n    \"The product is within its expiration date.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The product was not purchased through an eligible retailer.",
+      "The product is within its expiration date."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I get a free repair for my Samsung TV if it breaks down within the warranty period?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\"The TV is covered by a valid warranty\"],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The TV is covered by a valid warranty"
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Am I eligible to volunteer as a community contributor for Mozilla and have my email address made public if I contribute to Bugzilla?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\n    \"The individual meets the eligibility criteria set by Mozilla's volunteer program.\",\n    \"They agree to abide by Mozilla's terms of service and community guidelines.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The individual meets the eligibility criteria set by Mozilla's volunteer program.",
+      "They agree to abide by Mozilla's terms of service and community guidelines."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I use the Source Engine SDK to create a fan-made mod and share it online for free without paying Valve any fees?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\"answer\": \"Yes\", \"eligibility\": \"Eligible\", \"conditions\": [\"The mod is not commercial or proprietary.\", \"It complies with all relevant laws and regulations.\"], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The mod is not commercial or proprietary.",
+      "It complies with all relevant laws and regulations."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can a California resident who has used GitHub for personal purposes request information about whether GitHub has shared their personal information with third parties for direct marketing purposes?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I return a laptop that I received but found out it doesn't have the battery installed when I opened the box?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\n    \"The product is still within its warranty period.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The product is still within its warranty period."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I get warranty service for my Apple earbuds that I bought in Germany?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I opt out of data collection about my visits to Mozilla websites while still allowing personalized ads from DoubleClick?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Conditional\",\n  \"conditions\": [\n    \"The user needs to have an account on Mozilla's services that allows for personalization.\",\n    \"They should also allow for targeted advertising.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Conditional",
+    "conditions": [
+      "The user needs to have an account on Mozilla's services that allows for personalization.",
+      "They should also allow for targeted advertising."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Can I claim my Samsung TV under the warranty if I purchased it from a local store and have the original receipt?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Yes\",\n  \"eligibility\": \"Eligible\",\n  \"conditions\": [\n    \"The product was purchased from an authorized retailer.\",\n    \"The product is still within the warranty period.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": false,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Yes",
+    "eligibility": "Insufficient evidence",
+    "conditions": [
+      "The product was purchased from an authorized retailer.",
+      "The product is still within the warranty period."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "Am I responsible for the loss or damage of the product after it leaves the Apple Store's facilities?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\"answer\": \"No\", \"eligibility\": \"Insufficient evidence\", \"conditions\": [], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "No",
+    "eligibility": "Insufficient evidence",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "What are the conditions for early repayment of a home loan with Home Loan Provider Z?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"The conditions for early repayment of a home loan typically include paying a penalty fee or prepayment premium. The lender may also require that at least six months have passed since the last payment was made.\",\n  \"eligibility\": \"Conditional\",\n  \"conditions\": [\n    \"A penalty fee or prepayment premium is required to be paid upon early repayment.\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "The conditions for early repayment of a home loan typically include paying a penalty fee or prepayment premium. The lender may also require that at least six months have passed since the last payment was made.",
+    "eligibility": "Conditional",
+    "conditions": [
+      "A penalty fee or prepayment premium is required to be paid upon early repayment."
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "How can I reduce my tax liability next year based on the documents you know?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"There are several ways to potentially reduce your tax liability. These include taking advantage of deductions and credits that apply to your situation, such as charitable donations or home office expenses. Additionally, consulting with a financial advisor or accountant who specializes in taxes can provide personalized advice tailored to your specific circumstances.\",\n  \"eligibility\": \"Yes\",\n  \"conditions\": [\n    \"Consulting with a financial advisor or accountant specializing in taxes\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "There are several ways to potentially reduce your tax liability. These include taking advantage of deductions and credits that apply to your situation, such as charitable donations or home office expenses. Additionally, consulting with a financial advisor or accountant who specializes in taxes can provide personalized advice tailored to your specific circumstances.",
+    "eligibility": "Yes",
+    "conditions": [
+      "Consulting with a financial advisor or accountant specializing in taxes"
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "What is the process for filing a claim under my car insurance policy?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"The process typically involves several steps including reporting an accident or issue to your insurer, providing necessary documentation such as proof of insurance and any relevant information about the incident, waiting for approval, and then submitting a claim form. The specific details can vary by insurer.\",\n  \"eligibility\": \"Yes\",\n  \"conditions\": [\n    \"Report the incident promptly after it occurs\",\n    \"Ensure all required documentation is provided accurately\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "The process typically involves several steps including reporting an accident or issue to your insurer, providing necessary documentation such as proof of insurance and any relevant information about the incident, waiting for approval, and then submitting a claim form. The specific details can vary by insurer.",
+    "eligibility": "Yes",
+    "conditions": [
+      "Report the incident promptly after it occurs",
+      "Ensure all required documentation is provided accurately"
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "How do I apply for a visa to visit the United States based on the policies you know about?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"The process of applying for a visa to visit the United States can vary depending on your nationality and specific circumstances. Generally, you would need to meet certain eligibility requirements such as having a valid passport, being able to prove that you have sufficient funds to support yourself during your stay, and meeting any additional criteria set by the U.S. embassy or consulate where you plan to apply.\",\n  \"eligibility\": \"Yes\",\n  \"conditions\": [\n    \"Meet eligibility requirements\",\n    \"Have a valid passport\",\n    \"Prove financial capability\",\n    \"Follow specific application procedures\"\n  ],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "The process of applying for a visa to visit the United States can vary depending on your nationality and specific circumstances. Generally, you would need to meet certain eligibility requirements such as having a valid passport, being able to prove that you have sufficient funds to support yourself during your stay, and meeting any additional criteria set by the U.S. embassy or consulate where you plan to apply.",
+    "eligibility": "Yes",
+    "conditions": [
+      "Meet eligibility requirements",
+      "Have a valid passport",
+      "Prove financial capability",
+      "Follow specific application procedures"
+    ],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "What are the health insurance options for individuals with pre-existing conditions?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"There are several types of health insurance plans that cater to individuals with pre-existing conditions. These include Health Maintenance Organizations (HMOs), Preferred Provider Organizations (PPOs), and Exclusive Provider Organizations (EPOs).\",\n  \"eligibility\": \"Yes\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "There are several types of health insurance plans that cater to individuals with pre-existing conditions. These include Health Maintenance Organizations (HMOs), Preferred Provider Organizations (PPOs), and Exclusive Provider Organizations (EPOs).",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "How do the telecom service providers manage their network congestion, and what measures are in place?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Telecom service providers use various techniques to manage network congestion. These include traffic shaping, queuing algorithms, bandwidth allocation strategies, and load balancing.\",\n  \"eligibility\": \"Yes\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Telecom service providers use various techniques to manage network congestion. These include traffic shaping, queuing algorithms, bandwidth allocation strategies, and load balancing.",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "What is the capital of France?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Paris\",\n  \"eligibility\": \"Yes\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Paris",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "How many days do I have to report a lost or stolen credit card issued by American Airlines?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\"answer\": \"14 days\", \"eligibility\": \"Yes\", \"conditions\": [], \"citations\": []}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "14 days",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "How many days are there in a leap year?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"366\",\n  \"eligibility\": \"Yes\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "366",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  },
+  {
+    "question": "What types of accidents are covered under car insurance?",
+    "retrieved": [],
+    "confidence": null,
+    "raw": "{\n  \"answer\": \"Accidents involving physical damage to the vehicle and/or bodily injury or property damage caused by an accident\",\n  \"eligibility\": \"Yes\",\n  \"conditions\": [],\n  \"citations\": []\n}",
+    "json_valid": true,
+    "schema_ok": true,
+    "t_retrieve": 0.0,
+    "t_generate": 0.8460787932078043,
+    "guardrail": null,
+    "verification": {
+      "claims": [],
+      "support_ratio": null
+    },
+    "answer": "Accidents involving physical damage to the vehicle and/or bodily injury or property damage caused by an accident",
+    "eligibility": "Yes",
+    "conditions": [],
+    "citations": [],
+    "raw_citations": [],
+    "hallucinated_citations": []
+  }
+]

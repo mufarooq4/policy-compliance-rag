@@ -1,0 +1,2638 @@
+[
+  {
+    "text": "Charge broke after first use, return needed.",
+    "label": "Refund"
+  },
+  {
+    "text": "Laptop battery isn't holding charge. Exchange please.",
+    "label": "Refund"
+  },
+  {
+    "text": "Got wrong color tablet. Can I switch?",
+    "label": "Refund"
+  },
+  {
+    "text": "Camera lens came damaged. Return for new one.",
+    "label": "Refund"
+  },
+  {
+    "text": "Didn't like charger design. Change available?",
+    "label": "Refund"
+  },
+  {
+    "text": "Tablet shipped wrong model. Can cancel?",
+    "label": "Refund"
+  },
+  {
+    "text": "Refund on laptop, no longer want it.",
+    "label": "Refund"
+  },
+  {
+    "text": "Wanted different tablet size. Can exchange?",
+    "label": "Refund"
+  },
+  {
+    "text": "Laptop not as described. Cancel order?",
+    "label": "Refund"
+  },
+  {
+    "text": "Change my phone charger to wireless.",
+    "label": "Refund"
+  },
+  {
+    "text": "Need full refund for non-working camera.",
+    "label": "Refund"
+  },
+  {
+    "text": "Want to return my old laptop. When?",
+    "label": "Refund"
+  },
+  {
+    "text": "Refund requested for defective tablet.",
+    "label": "Refund"
+  },
+  {
+    "text": "Tablet broke after two days. Refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "Went with wrong laptop. Change order?",
+    "label": "Refund"
+  },
+  {
+    "text": "Can exchange my charger for new one?",
+    "label": "Refund"
+  },
+  {
+    "text": "Refund on this charger, not useful.",
+    "label": "Refund"
+  },
+  {
+    "text": "Wrong camera model sent. Cancel order?",
+    "label": "Refund"
+  },
+  {
+    "text": "Didn't like tablet. Want money back.",
+    "label": "Refund"
+  },
+  {
+    "text": "Ordered a book last week but realized I already own it. Can I get a refund or exchange? It’s a real disappointment.",
+    "label": "Refund"
+  },
+  {
+    "text": "Just received my phone case, but the color is wrong. Should I ship it back at my expense or wait for you to pick it up?",
+    "label": "Refund"
+  },
+  {
+    "text": "Got an air fryer yesterday, but my order was canceled. How long does the refund process usually take?",
+    "label": "Refund"
+  },
+  {
+    "text": "Received a charger that doesn’t fit my phone model. Is there a way to return this without incurring shipping fees?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered a book that was supposed to be shipped in a month, but got it today. Will you charge me the difference?",
+    "label": "Refund"
+  },
+  {
+    "text": "Made a purchase last night but changed my mind this morning. Can you help with a cancellation and a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "Just purchased a phone case, but noticed the item was defective when I opened the box. How can I get a full refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "Was really excited about my new air fryer, but the product description misled me. Can I cancel and get a full refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "Got a book that had a significant error on the first page. How do I go about getting a replacement or a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "Received my charger a day late. Can you still process a refund since the item was delivered past the expected date?",
+    "label": "Refund"
+  },
+  {
+    "text": "The air fryer arrived damaged. Will you cover the shipping cost for returning the faulty item or just a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "Ordered a book that I thought would arrive sooner. Can you expedite the shipping or issue a partial refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered a phone case but didn’t receive it. How long will the refund process take once I report the missing item?",
+    "label": "Refund"
+  },
+  {
+    "text": "Received the wrong book – completely different from what I ordered. How do I proceed with a full refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "The charger I ordered seems to be incorrect model. How can I exchange it and avoid the shipping cost for the return?",
+    "label": "Refund"
+  },
+  {
+    "text": "Ordered an air fryer, but the color did not match the picture. Can I return it and get a full refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "Got a book that wasn’t as good as expected, so I want to return it. When will the refund be processed?",
+    "label": "Refund"
+  },
+  {
+    "text": "The phone case I bought is the wrong size, and the product details were misleading. Can I exchange it for free?",
+    "label": "Refund"
+  },
+  {
+    "text": "Just ordered an air fryer but don’t think it’s worth the price. Is there a 14-day satisfaction guarantee for returns?",
+    "label": "Refund"
+  },
+  {
+    "text": "Why have you not processed my return request for the broken phone case yet? It’s been over a week!",
+    "label": "Refund"
+  },
+  {
+    "text": "I've had this gaming console for less than 3 days and it’s not even working! What kind of refunds are we talking about here?",
+    "label": "Refund"
+  },
+  {
+    "text": "I want my money back for this defective TV! It’s been on for just a few hours and it already has a bad pixel.",
+    "label": "Refund"
+  },
+  {
+    "text": "My order was cancelled but I didn’t receive a refund for the canceled items. What gives?",
+    "label": "Refund"
+  },
+  {
+    "text": "I'm so disappointed with the customer service. My book was wrong and you won’t even give me a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "When is the refund going to come through for the defective phone case? This has been dragging on for ages!",
+    "label": "Refund"
+  },
+  {
+    "text": "Why am I still waiting for my money back after returning the non-functional gaming console? This is ridiculous.",
+    "label": "Refund"
+  },
+  {
+    "text": "My book wasn’t what I ordered, can you at least provide a refund since there’s no way I can return it now?",
+    "label": "Refund"
+  },
+  {
+    "text": "The TV I bought keeps shutting off randomly. I’ve waited long enough for a response on my refund request.",
+    "label": "Refund"
+  },
+  {
+    "text": "You guys promised a full refund within a day but it’s been three days and nothing. This phone case isn’t worth it.",
+    "label": "Refund"
+  },
+  {
+    "text": "Why haven’t I received a refund for the TV with a dead pixel? I’ve been asking for over two weeks!",
+    "label": "Refund"
+  },
+  {
+    "text": "It’s been over a month since I returned the gaming console, where’s my money supposed to go in the meantime?",
+    "label": "Refund"
+  },
+  {
+    "text": "My book is clearly a different edition than what I ordered and you’re taking forever to process my refund.",
+    "label": "Refund"
+  },
+  {
+    "text": "My phone case was faulty and I want a proper refund or at least a replacement because this is unacceptable.",
+    "label": "Refund"
+  },
+  {
+    "text": "The refund for the non-functional gaming console should have been given last week. Can someone please take care of this?",
+    "label": "Refund"
+  },
+  {
+    "text": "I don’t understand why I’m still waiting for a refund for the damaged TV. It’s been a month and counting.",
+    "label": "Refund"
+  },
+  {
+    "text": "My book arrived damaged and I haven’t received any compensation or refund despite multiple follow-ups.",
+    "label": "Refund"
+  },
+  {
+    "text": "The refund for the defective gaming console should be processed immediately. Why are you making me wait?",
+    "label": "Refund"
+  },
+  {
+    "text": "I've sent multiple emails for a refund for the TV with a screen issue, but no response. What’s the hold up?",
+    "label": "Refund"
+  },
+  {
+    "text": "I recently purchased a dress but it doesn't fit as expected. Could you please guide me on how to return it for an exchange or a refund? Thank you.",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered a new air fryer last week but haven't received it yet. Is there an estimated timeline for delivery or should I expect a refund instead?",
+    "label": "Refund"
+  },
+  {
+    "text": "I've changed my mind about the washing machine I bought. Can you inform me about the process to cancel the order and get a full refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I've had a pair of shoes from your store for just two days and they're not comfortable at all. How can I proceed with returning them for a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I placed an order for a dress on Friday, and today is Tuesday. The dress has arrived, and it seems to be of poor quality. What steps should I take for a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered a washing machine, but now I need an air fryer. Could you provide details on how to cancel the washing machine order and place a new one for an air fryer?",
+    "label": "Refund"
+  },
+  {
+    "text": "I received a dress yesterday and regret purchasing it. Could you tell me what the return policy allows and how to get a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "My new washing machine has arrived, but I'm unsatisfied with its features. What procedure should I follow for a return or cancellation and refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered a dress, but it’s slightly too big. Can you guide me through the process to exchange it for another size or ask for a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered a shoe from you last week, but I’m concerned about its fit. Could you explain the steps to return it for a refund or exchange?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered an air fryer but am no longer interested in it. Can you please instruct me on how to cancel the order and receive a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I bought a dress last week, but it’s too small. Please help me understand the process to return it for an exchange or a refund.",
+    "label": "Refund"
+  },
+  {
+    "text": "I received a washing machine, but it seems to have some issues. How can I request a refund or exchange it through your customer service?",
+    "label": "Refund"
+  },
+  {
+    "text": "I’m not satisfied with the shoes I purchased. Could you assist me with the steps to return them for a refund or an exchange?",
+    "label": "Refund"
+  },
+  {
+    "text": "I bought a dress last week, and although I love it, I’ve decided to change my mind and want a refund. What are the next steps?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered an air fryer, but now I’ve changed my mind about purchasing it. Could you give me guidance on how to get a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "The washing machine I bought has some issues, and I would prefer a refund rather than trying to return it. Could you assist with this?",
+    "label": "Refund"
+  },
+  {
+    "text": "I recently purchased a dress, but after wearing it, I don’t think it suits me well. Can you guide me on the process for a return or refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered shoes last week, but they’re not a good fit. How can I return them for a refund or exchange?",
+    "label": "Refund"
+  },
+  {
+    "text": "Hey! I want to cancel my order of washing machine. Can you help me with that?",
+    "label": "Refund"
+  },
+  {
+    "text": "I got a tablet but it doesn't work. I want my money back",
+    "label": "Refund"
+  },
+  {
+    "text": "Please exchange this dress. It doesn't fit me well",
+    "label": "Refund"
+  },
+  {
+    "text": "How long does it take to get refund for cancelled subscription?",
+    "label": "Refund"
+  },
+  {
+    "text": "I changed my mind. Can I get a refund for this washing machine?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered wrong size of dress. How do I return it?",
+    "label": "Refund"
+  },
+  {
+    "text": "My new subscription doesn't work. When will I get refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I want my money back. Can you process my cancellation now?",
+    "label": "Refund"
+  },
+  {
+    "text": "I need to exchange my tablet. Can you help?",
+    "label": "Refund"
+  },
+  {
+    "text": "I received wrong item. What is the procedure for refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I want to return this dress. When can I get refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I'm not happy with the washing machine. Can I cancel and get my money back?",
+    "label": "Refund"
+  },
+  {
+    "text": "Can you refund my subscription? It's not what I expected",
+    "label": "Refund"
+  },
+  {
+    "text": "I want to exchange this tablet for another one. Is it possible?",
+    "label": "Refund"
+  },
+  {
+    "text": "I got a refund for my washing machine. Can I get this back?",
+    "label": "Refund"
+  },
+  {
+    "text": "I changed my mind. Can you give me a refund for this dress?",
+    "label": "Refund"
+  },
+  {
+    "text": "The washing machine didn't work when I got it. Can you help me?",
+    "label": "Refund"
+  },
+  {
+    "text": "I want to cancel my order and get money back for tablet",
+    "label": "Refund"
+  },
+  {
+    "text": "I bought a dress but it’s too big. Can I return it and get a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered wrong type of washing machine. Can I exchange or cancel?",
+    "label": "Refund"
+  },
+  {
+    "text": "I'm trying to exchange my air fryer because it broke within days. Do you have a return label for me? I also just heard they’re selling these on TV now.",
+    "label": "Refund"
+  },
+  {
+    "text": "Could you help me with a refund on these shoes? They don't fit and I've only worn them twice. Oh, and did you guys get those new headphones out yet?",
+    "label": "Refund"
+  },
+  {
+    "text": "Just got my new headphones but one earbud isn’t working. Can you send a replacement or issue a full refund? I was really excited for these, though.",
+    "label": "Refund"
+  },
+  {
+    "text": "The perfume arrived and I can't smell anything from it. Should I be concerned? Also, what's the process for getting a refund on it?",
+    "label": "Refund"
+  },
+  {
+    "text": "I accidentally ordered the wrong size shoes and need to cancel. Is there a restocking fee? By the way, I heard your store has some amazing deals coming up soon.",
+    "label": "Refund"
+  },
+  {
+    "text": "I want to return my air fryer and get a full refund. It doesn’t work as advertised. Have you released any new models lately?",
+    "label": "Refund"
+  },
+  {
+    "text": "Can I get a refund on my new air fryer since it’s making weird noises? I’ve been thinking about getting a vacuum cleaner too, actually.",
+    "label": "Refund"
+  },
+  {
+    "text": "Need to exchange these headphones. One side stopped working. Did you release a new line of headphones yet?",
+    "label": "Refund"
+  },
+  {
+    "text": "I need a refund for the shoes I ordered. They don't fit right. Did you release any vegan leather options for shoes?",
+    "label": "Refund"
+  },
+  {
+    "text": "The air fryer isn't working properly. Can I get a full refund or exchange? Also, when will you have a sale on your products?",
+    "label": "Refund"
+  },
+  {
+    "text": "Ordered a pair of shoes but they're too big. Can I exchange them for a smaller size? Also, do you carry any sports gear?",
+    "label": "Refund"
+  },
+  {
+    "text": "The headphones I bought aren’t working well. I might need a refund or exchange. Are you planning any discounts soon?",
+    "label": "Refund"
+  },
+  {
+    "text": "The perfume arrived late and is slightly damaged. Can I get a refund or exchange? Also, how are the sales going for your upcoming collection?",
+    "label": "Refund"
+  },
+  {
+    "text": "I’m looking to return the air fryer but it’s not working. Do I qualify for a refund or exchange? When will you have a sale on kitchen gadgets?",
+    "label": "Refund"
+  },
+  {
+    "text": "Got the shoes but realized they don’t match my outfit. Need to exchange them. Also, are you going to have any summer sales?",
+    "label": "Refund"
+  },
+  {
+    "text": "The headphones are malfunctioning and need a refund or exchange. Also, could you tell me more about your latest perfume line?",
+    "label": "Refund"
+  },
+  {
+    "text": "The air fryer didn’t work as expected so I’d like to return it. Is there a restocking fee? Also, when will you have a sale on electronics?",
+    "label": "Refund"
+  },
+  {
+    "text": "Ordered the perfume but found it too strong. Want to return it and exchange for a different scent. Also, do you have any discounts coming up?",
+    "label": "Refund"
+  },
+  {
+    "text": "Got the wrong size shoes so I need to return them. Any chance for a full refund? Also, will you have any new product launches?",
+    "label": "Refund"
+  },
+  {
+    "text": "Sir, can I return my newly bought phone case since it doesn't fit my phone model? It was a wrong choice and I got it in cash on delivery.",
+    "label": "Refund"
+  },
+  {
+    "text": "Wanted to know the timeline for returning my gaming console if I change my mind within 3 days of purchase. Is it possible?",
+    "label": "Refund"
+  },
+  {
+    "text": "I placed an order for a pair of shoes but received the wrong size. Can you help with an exchange?",
+    "label": "Refund"
+  },
+  {
+    "text": "Got a notification that my phone case subscription is due. Can I cancel this before it gets charged again?",
+    "label": "Refund"
+  },
+  {
+    "text": "Received the wrong gaming console model in my order. Can you guide me through the return process please?",
+    "label": "Refund"
+  },
+  {
+    "text": "I've decided against my purchase of a phone case from Karachi. When can I expect the refund to be credited into my account?",
+    "label": "Refund"
+  },
+  {
+    "text": "Ordered a subscription but now I don’t want to continue. Is there a way to stop these charges and get a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "Got the wrong size of shoes. Can I exchange them or will I have to return them and then place another order?",
+    "label": "Refund"
+  },
+  {
+    "text": "Just received my phone case order, but I'm in Lahore and can't find time to go out. Can you help with a return?",
+    "label": "Refund"
+  },
+  {
+    "text": "I want to return the shoes I ordered from Islamabad. How much time does it take for the refund to reflect in my bank statement?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered a gaming console last week but haven't received it yet. Is it still possible to cancel the order?",
+    "label": "Refund"
+  },
+  {
+    "text": "My subscription for the gaming console seems to be active despite cancelling it. How do I get that stopped?",
+    "label": "Refund"
+  },
+  {
+    "text": "Can I get a refund for the shoes I bought via cash on delivery? I didn't like them after trying them on.",
+    "label": "Refund"
+  },
+  {
+    "text": "Order placed for a phone case but got the wrong color. Can I change the order instead of getting a return?",
+    "label": "Refund"
+  },
+  {
+    "text": "I'm in Karachi and got my phone case but realized it’s not what I wanted. What’s the procedure for a return?",
+    "label": "Refund"
+  },
+  {
+    "text": "Got a subscription for the phone case and it’s too expensive. Can I cancel and get my money back?",
+    "label": "Refund"
+  },
+  {
+    "text": "Ordered a pair of shoes but the size doesn’t fit. Can I exchange them and get the original amount refunded?",
+    "label": "Refund"
+  },
+  {
+    "text": "Received the gaming console but not in the condition as shown on the website. How can I request a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "Placed an order for a phone case in Islamabad and now I don't want it anymore. Can you help with the cancellation?",
+    "label": "Refund"
+  },
+  {
+    "text": "I bought a new phone case last week but realized my phone has changed its color since then. Is there a way to return it or exchange it for a different color?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered a TV last month, but now I'm thinking of getting a different brand. Can I cancel this order without any penalty?",
+    "label": "Refund"
+  },
+  {
+    "text": "I received a camera but I don’t think it matches my requirements anymore. Could you help me with the return process?",
+    "label": "Refund"
+  },
+  {
+    "text": "My order for a phone case arrived damaged. When can I get a replacement sent out?",
+    "label": "Refund"
+  },
+  {
+    "text": "I noticed the model of the phone case I bought doesn’t have all the accessories mentioned in the description. How long will it take to get a full set?",
+    "label": "Refund"
+  },
+  {
+    "text": "I’ve had my new perfume for just two days and already opened it, but I found another brand that suits me better. Can I exchange this one for something else?",
+    "label": "Refund"
+  },
+  {
+    "text": "I received a TV that is slightly bigger than expected. Is there a way to return it and get my money back?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered a phone case, but the packaging looks old and dusty. What are the options for exchanging this for a new one?",
+    "label": "Refund"
+  },
+  {
+    "text": "I got a TV as a gift, but I want to exchange it for a different size. Is there a period during which I can do this?",
+    "label": "Refund"
+  },
+  {
+    "text": "The camera I purchased has a defect and I’m not sure if I made a good choice. Can I cancel my order and get a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "My perfume arrived, but I don’t think it’s the right one. How can I return it?",
+    "label": "Refund"
+  },
+  {
+    "text": "I bought a phone case expecting it to fit perfectly, but it doesn’t match my phone. Can I return it for a correct fit?",
+    "label": "Refund"
+  },
+  {
+    "text": "I received my phone case, but it was damaged in transit. Could I get a full refund for this issue?",
+    "label": "Refund"
+  },
+  {
+    "text": "I just received my TV and now I have second thoughts about the purchase. Can I still cancel and get a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I opened the perfume bottle and it doesn’t smell like what it was supposed to. Is there a way to exchange it?",
+    "label": "Refund"
+  },
+  {
+    "text": "My camera was delivered late and I didn’t have time to open it yet. Can I return it?",
+    "label": "Refund"
+  },
+  {
+    "text": "I decided against getting the phone case because I don’t think it will work with my phone. Is there a way to cancel the order?",
+    "label": "Refund"
+  },
+  {
+    "text": "I noticed the TV arrived with some scratches on it. Should I try to exchange it for a new one?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered a phone case, but it turned out to be incompatible with my phone model. Can I exchange it for a compatible one?",
+    "label": "Refund"
+  },
+  {
+    "text": "Mattress arrived damaged, want return.",
+    "label": "Refund"
+  },
+  {
+    "text": "Had to cancel my subscription after a month and it's still processing. Can you speed things up? I'm worried I might miss my next payment.",
+    "label": "Refund"
+  },
+  {
+    "text": "I bought a smartphone last week but got the wrong model. Please let me exchange it for the correct one, or I'll have to return and pay shipping both ways.",
+    "label": "Refund"
+  },
+  {
+    "text": "I received my headphones two days ago and decided against them. Can you give me a full refund within 14 days since I haven't used them yet?",
+    "label": "Refund"
+  },
+  {
+    "text": "My new charger broke on the first day. Is there any chance you can provide a replacement instead of just issuing a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "Just received the wrong item for my order. I want to return the product and get a full refund, but I’m not sure how long it will take.",
+    "label": "Refund"
+  },
+  {
+    "text": "Got the charger but not the phone case that was promised in the order. Should I return the charger or wait for the case to arrive for a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I’ve been using the smartphone for three days and now I don’t like it. Can you refund me right away without any hassle?",
+    "label": "Refund"
+  },
+  {
+    "text": "Needed to cancel my membership due to changing jobs. Could you please process my cancellation request and return the remaining months' fees immediately?",
+    "label": "Refund"
+  },
+  {
+    "text": "Received a faulty charger from your store. I’ve tried contacting customer service twice with no response. What can I do now?",
+    "label": "Refund"
+  },
+  {
+    "text": "Ordered a headphone set but only received one. I want a full refund but need to know if there’s a way to expedite this process.",
+    "label": "Refund"
+  },
+  {
+    "text": "Bought a smartphone and realized it was the wrong type. How can I return it for a full refund or exchange without delay?",
+    "label": "Refund"
+  },
+  {
+    "text": "The headphones I ordered were broken from the start. Can you send a replacement or at least issue a refund quickly?",
+    "label": "Refund"
+  },
+  {
+    "text": "I’m unsatisfied with the subscription service and want to end it early. When can I expect the refund for unused time?",
+    "label": "Refund"
+  },
+  {
+    "text": "Got the wrong item shipped and have returned it. Just need confirmation of when the refund will be processed for the incorrect item.",
+    "label": "Refund"
+  },
+  {
+    "text": "Decided to cancel my ongoing subscription plan. How long does the cancellation typically take before I receive a refund for future charges?",
+    "label": "Refund"
+  },
+  {
+    "text": "Bought a smartphone and changed my mind. Can you help me with a refund and ensure it gets processed within the next few days?",
+    "label": "Refund"
+  },
+  {
+    "text": "Ordered headphones but didn’t like the sound quality. Returning them and hoping for a swift refund to avoid delays.",
+    "label": "Refund"
+  },
+  {
+    "text": "Got a faulty charger. Need to return it and get a refund but want to know the timeline for this process.",
+    "label": "Refund"
+  },
+  {
+    "text": "Subscribed for a service but found it not useful. How can I terminate the subscription and get a refund as soon as possible?",
+    "label": "Refund"
+  },
+  {
+    "text": "Why hasn't my phone case arrived yet? I ordered it on Friday and now my phone is broken! What's the deal with this slow delivery time?",
+    "label": "Refund"
+  },
+  {
+    "text": "I paid for this smartwatch and it broke after just one day! No returns, no exchanges? This company is trash!",
+    "label": "Refund"
+  },
+  {
+    "text": "The perfume arrived smelling weird and it made me sick. I want my money back and a full refund now, or I'll sue you.",
+    "label": "Refund"
+  },
+  {
+    "text": "I received two different colors of the same smartphone. How did this even happen? Please, make it right by giving me a refund.",
+    "label": "Refund"
+  },
+  {
+    "text": "Your cancellation policy sucks. I canceled my order last week, but now it’s showing as shipped. How am I supposed to get a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I’ve been waiting two weeks for my smartwatch and still nothing. You promised same-day processing, what’s taking so long for a simple exchange?",
+    "label": "Refund"
+  },
+  {
+    "text": "I’m so frustrated. The phone case didn’t fit and now my phone is damaged. Where is the refund? This customer service is a joke!",
+    "label": "Refund"
+  },
+  {
+    "text": "Why can’t I return this phone case? It’s completely unusable, and your policy is too restrictive. I should be able to change my mind.",
+    "label": "Refund"
+  },
+  {
+    "text": "I asked for a return because the perfume had gone bad. You guys won’t refund or exchange it. How can I trust your product quality?",
+    "label": "Refund"
+  },
+  {
+    "text": "I ordered three smartwatches but only got one. The other two never arrived. Can you please give me a refund for those missing items?",
+    "label": "Refund"
+  },
+  {
+    "text": "The phone case arrived damaged. No return options available? This is unacceptable. You need to give me a refund and a new one!",
+    "label": "Refund"
+  },
+  {
+    "text": "I changed my mind about the smartwatch and want a refund. Your policy says no refunds if not defective. That’s not fair!",
+    "label": "Refund"
+  },
+  {
+    "text": "This phone case didn’t work at all. I wanted to try it out but now it’s useless. I deserve a full refund for wasted money.",
+    "label": "Refund"
+  },
+  {
+    "text": "The smartwatch arrived late and broke the next day. I want my money back, and I expect a quick resolution. Don’t disappoint me again.",
+    "label": "Refund"
+  },
+  {
+    "text": "I’ve been trying to cancel my order but can’t find the option. The phone case already arrived, but it’s not what I ordered. Need a refund ASAP!",
+    "label": "Refund"
+  },
+  {
+    "text": "I bought a phone case on a whim but now I don’t like it. The return process is too complicated. Why isn’t there an easy refund option?",
+    "label": "Refund"
+  },
+  {
+    "text": "My phone case was defective from the start. I want a full refund since it’s completely unusable. Why doesn’t this come under a refund?",
+    "label": "Refund"
+  },
+  {
+    "text": "I received a wrong phone case, completely different than what I ordered. There’s no way to change it or get a refund? Ridiculous!",
+    "label": "Refund"
+  },
+  {
+    "text": "The smartwatch arrived and broke within hours. No options for returning or exchanging it. I demand a refund and an apology.",
+    "label": "Refund"
+  },
+  {
+    "text": "I’m fed up with all these issues. I want a refund for everything, including the phone case, perfume, and smartwatch that I don’t want anymore.",
+    "label": "Refund"
+  },
+  {
+    "text": "Need to delete perfumes order history.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Hey, I recently bought a smartwatch from your site but I noticed you're collecting some personal info. Could you tell me exactly what data you're gathering and how it will be used? I want to ensure my details stay secure.",
+    "label": "Privacy"
+  },
+  {
+    "text": "I’ve been using your service for dresses and now I'm curious about how my information is handled. Do you share user data with third parties? Can you explain your policies on this?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Every time I visit your site, I receive cookie notifications. Can you give me more details on what types of cookies you use and why they are necessary for your services?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I've decided to delete my account because I no longer wish to be part of your customer base. How can I ensure all my personal information is completely removed from your system?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can you update me on the data rights I have under GDPR regarding my purchase of a subscription? I would like to know how to manage and control my personal information better.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Just made a purchase of a new mattress. Is there any specific data being collected during the transaction process? I need to make sure my personal data is protected.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Your app asks for consent to collect user data. Could you provide a detailed breakdown of what data you collect and what measures you take to safeguard it?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I want to unsubscribe from your mailing list but am unsure about the process. How can I request that my contact information not be shared or used for promotional purposes?",
+    "label": "Privacy"
+  },
+  {
+    "text": "After reviewing the terms of service, I found the section on cookie usage unclear. Can you simplify the explanation of how cookies are used and collected on your website?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I recently upgraded my account but I’m concerned about the privacy implications. What kind of data do you collect when upgrading an account, and how is this information stored and used?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Every time I log in, the site remembers my preferences. How long does this information remain stored, and is there a way to delete this data from my account settings?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I received an email asking me to verify my account. Is this verification necessary for security reasons or for sharing my personal data with other companies?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Could you provide a detailed outline of the data protection policies in place for the purchase of a mattress? I want to ensure all my personal information is securely stored.",
+    "label": "Privacy"
+  },
+  {
+    "text": "I noticed that your website collects data from visitors. Can you confirm if this data is stored indefinitely or if there’s a set retention period for user information?",
+    "label": "Privacy"
+  },
+  {
+    "text": "When I try to change my password, the system requires additional personal information. Can you explain why this extra data is needed for security purposes?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I’ve read through your privacy policy, but I still feel unsure about the handling of my personal data after purchasing a subscription. Could you provide a clearer explanation?",
+    "label": "Privacy"
+  },
+  {
+    "text": "My recent order for a dress was delayed, and I’m worried about the impact on my data. Is there a specific timeline for data retention related to orders and shipping information?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I’m looking to transfer my account to another email address. Can you walk me through the steps to ensure all my personal data is securely moved over?",
+    "label": "Privacy"
+  },
+  {
+    "text": "After reading about third-party sharing in your privacy policy, I’d like to know more about which specific companies you share user data with, and under what conditions.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Why did you share my headphone purchase history with my neighbors? This is so unprofessional!",
+    "label": "Privacy"
+  },
+  {
+    "text": "I asked to delete my account but you keep sending me emails about washing machines and perfumes! How rude.",
+    "label": "Privacy"
+  },
+  {
+    "text": "My data has been compromised since I bought a book from you. Stop using my information for anything other than what we agreed on!",
+    "label": "Privacy"
+  },
+  {
+    "text": "You sold my perfume details to who knows where? I never gave you permission to share this kind of personal data.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Deleting my account was a joke. You still sent me notifications about headphones. What’s next, sending me job offers?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I want to know how you managed to share my book buying habits with everyone in my family. That's creepy and unacceptable.",
+    "label": "Privacy"
+  },
+  {
+    "text": "You promised to remove all traces of my purchase but now I get random ads for washing machines. I’m not even using your site anymore!",
+    "label": "Privacy"
+  },
+  {
+    "text": "I tried to opt-out of all data sharing but it seems like a joke. Now I get targeted ads for headphones and books I didn't buy.",
+    "label": "Privacy"
+  },
+  {
+    "text": "I thought you were deleting my account because I asked but you just sent me more emails about your washing machines and perfume. Seriously, what’s going on?",
+    "label": "Privacy"
+  },
+  {
+    "text": "You’re supposed to protect my privacy when I buy something like a book. But now I see targeted ads for headphones everywhere! How is that working?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Deleting my account doesn’t mean you should keep my personal data or send me more emails about headphones and perfume. What’s the point of that?",
+    "label": "Privacy"
+  },
+  {
+    "text": "My data has been misused and shared without my consent. I specifically asked to delete my account after buying a washing machine, and yet I still get targeted ads for headphones.",
+    "label": "Privacy"
+  },
+  {
+    "text": "When I requested to delete my account after purchasing perfume, I didn’t expect you to keep sharing my data. Now I get random emails about headphones and books.",
+    "label": "Privacy"
+  },
+  {
+    "text": "I don’t want your site to share my data with anyone. I bought a book and now I get notifications about headphones. Delete my account and stop this nonsense.",
+    "label": "Privacy"
+  },
+  {
+    "text": "I asked to have my account deleted and now I get more ads for headphones and perfume. I thought you would respect my privacy settings. This is unacceptable.",
+    "label": "Privacy"
+  },
+  {
+    "text": "I wanted to delete my account after buying a washing machine, but now I get more notifications about headphones and perfume. What did I sign up for?",
+    "label": "Privacy"
+  },
+  {
+    "text": "My data has been mishandled after I bought a book. You keep sending me ads for headphones and perfume, which is not what I signed up for. Please fix this.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Deleting my account didn't mean you could keep using my data for anything else. Now I get emails about headphones and perfume, which is really annoying.",
+    "label": "Privacy"
+  },
+  {
+    "text": "When I purchased a perfume, I expected you to respect my privacy settings. But now I get more ads for headphones and books. Please take down my account properly.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can u help me to know what info u collect about me when i buy shoe? Also if u share my details to other people or compnay?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Hi, I want to remove my account. Can u help me to delete my info from ur system and also all data bout perfume i bought?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Do u use cookie when i surf ur web for TV? If yes, can u tell me how long they last?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I don't want to get email from u any more. How can i stop receiving newsletter on my new shoe order?",
+    "label": "Privacy"
+  },
+  {
+    "text": "When i delete my account, will all my info gone including subscription for TV? I just wanna cancel it.",
+    "label": "Privacy"
+  },
+  {
+    "text": "U collect info about me when i buy shoes right? And u don’t share them with anyone, right?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How can i check what info u have abt me if i wanna see all my purchases like TV and perfume?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can u tell me how to delete my account if i no longer want it? And what info will u keep after deleting?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I wanna know if u collect info about me when i purchase TV. Will u share it with other company?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can u help me to know how to access all info u collected abt me since i started shopping on ur site with shoes and perfume?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I want to know what info u keep about me if i delete my account. Does u still have record of my TV purchase?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can u tell me how long u save info abt my shoe purchase and perfume before deleting them?",
+    "label": "Privacy"
+  },
+  {
+    "text": "What kind of info u collecting abt me when i bought TV? And can i delete all info at once?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I don't want to receive any email from u any more. How can i change my settings to stop getting emails?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How do i delete my account if i no longer want it? And what info u will keep after i delete it?",
+    "label": "Privacy"
+  },
+  {
+    "text": "When i cancel my subscription for TV, will u still have info abt me from past purchases of shoes and perfume?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I want to know what kind of info u save about me when i bought perfume and TV. And how long u save them?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can u tell me what info u keep abt me if i delete my account. Does u still have record of my shoe purchase?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How can i check what info u have abt me if i wanna see all my purchases of shoes, perfume and TV?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I'm wondering if you could help me understand how my personal data is being used for your subscription service. Also, do you offer any eco-friendly options for our washing machines?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Could you clarify what kind of information you collect when I make a purchase through your website? I just bought an air fryer and was thinking about returning it. Can I delete my account without any issues?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How secure is my data on your mattress buying platform? And can I opt out of receiving marketing emails about washing machines?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I noticed you're using cookies on your site. Could you explain how they are used and how long they stay on my device? Also, does your new air fryer come with a warranty?",
+    "label": "Privacy"
+  },
+  {
+    "text": "My order for the mattress includes a smart feature for adjusting settings. How does that work with data privacy? Also, can you tell me more about the recycling process for old appliances like washing machines?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can you tell me how you handle customer data after an account is deleted? I just read somewhere that some stores sell user info. Is that something you do? Also, what’s the energy efficiency rating of the new model of the washing machine?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Is there a privacy policy I can review before making a purchase? Also, I’m looking for a good air fryer but need to find one with good energy efficiency. Any suggestions?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Could you provide more details on the types of data collected during the sign-up process for your subscription services? Also, do you have any deals on washing machines this month?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How long do you keep customer data after an account is closed? Also, I noticed that your washing machines come with an app for remote control. Does the app require access to private information?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I want to make sure my data is protected when ordering from you. Also, can you tell me which air fryers are best for reducing kitchen waste?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can you share your privacy policy with me? Also, we’re thinking of getting a new mattress and need something that is easy to clean. Any recommendations?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Do you follow strict guidelines for collecting and storing customer data? Also, I’ve been thinking of switching to a more sustainable laundry detergent for my new washing machine. Do you have any eco-friendly brands?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How do you ensure the security of the personal information collected during the account setup for your subscription service? Also, I’m curious about the water consumption of the latest models of washing machines.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can you confirm that you don’t share customer data with third parties? Also, I recently upgraded to a new mattress but am still debating on getting a new washing machine. Any models you recommend?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Is there a way to manage my privacy settings for your subscription service? Also, I’m trying to choose between two air fryers and need guidance on which one is better for daily use.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Could you explain your data privacy practices for subscription services? Also, we’re considering getting a new mattress and need one that is compatible with our existing furniture. Any advice?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How secure is the data storage for personal information on your site? Also, I just bought an air fryer but I’m unsure about its cooking capacity for large families. Do you have any models that can handle that?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can you clarify your data handling policies for subscription services? Also, I’m planning to buy a new mattress soon and need one that can accommodate multiple sleeping positions. Any recommendations?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How do you protect personal data on your site? Also, I recently bought a new washing machine and am curious about the noise level of the newer models. Could you compare them?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Hey, can you tell me if you collect any personal information when I place an order for headphones through cash on delivery in Lahore?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Just got a smartwatch from you guys. How do I check if my data is being shared with anyone else?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Hi, I want to know more about what kind of cookies you use on your website, specifically when I buy perfume via card.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can you delete all my purchase history related to my smartwatch if I cancel my account here in Karachi?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Got a new pair of headphones but I'm not sure if they track my location or anything. Can you clarify?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I need to know if you share customer data with third parties when we make purchases using cash on delivery?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How can I update or delete my account details if I ordered a charger online in Islamabad last month?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Do you share any personal information with external companies when someone orders a smartwatch with COD in Lahore?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I ordered some perfumes yesterday and wanted to ask if you use any tracking software on your website?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How can I ensure my data isn't being shared with third parties after I bought a smartwatch in Rupees last week?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can you provide information on the types of cookies used on your site when someone buys headphones in cash on delivery?",
+    "label": "Privacy"
+  },
+  {
+    "text": "When I delete my account, will all the data related to my purchase of headphones be removed as well?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I ordered a smartwatch through COD in Karachi and I want to know how you handle and store customer information?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Could you explain what personal information you keep about me after I've placed an order for headphones in Rupees?",
+    "label": "Privacy"
+  },
+  {
+    "text": "After I deleted my account, did you remove all the data related to my purchase of a smartwatch?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can you tell me how long you keep the data related to the purchases made using cash on delivery in your system?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I recently purchased headphones and just wanted to confirm that you don't share any personal info with third parties?",
+    "label": "Privacy"
+  },
+  {
+    "text": "When I bought a smartwatch from you, was there any personal data collected without my consent?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How can I ensure that no one gets access to my personal data after I deleted my account for purchasing a charger?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Could you clarify what kind of personal data you collect when someone buys a perfume with cash on delivery?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How can I ensure my personal details aren't visible in your system when I order an air fryer online?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can you confirm if my shopping history for the new TV is kept securely without third parties having access?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Do you share the information I provided for my recent order of a refrigerator with any other companies?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Is there a way to see what data you have on me from my last purchase of a smart home device?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How do I delete my account so my data is no longer stored after I finish using the online store?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Could you explain how my data gets used after I place an order for a new online delivery service?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Are my orders for a new set of kitchen appliances linked to any external services or tracked?",
+    "label": "Privacy"
+  },
+  {
+    "text": "What measures do you take to protect my data when I place an order for a smart speaker?",
+    "label": "Privacy"
+  },
+  {
+    "text": "When I ordered a smartwatch, did you collect any additional data beyond what I entered during checkout?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I want to make sure my purchase of a home security system doesn't involve any data sharing. How can I verify this?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How do I control what data you store about my online shopping for a recently purchased gaming console?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Could you tell me more about how my data is managed after I made a purchase of a new home gym equipment?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Is it possible to check if my personal info from a previous order of a home office setup is still being used?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How secure is my data when I use your app to order a new set of living room furniture?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can I opt out of any data sharing for my online order of a new tablet and keep everything private?",
+    "label": "Privacy"
+  },
+  {
+    "text": "After deleting my account, will all my purchase history related to a recent kitchen upgrade also be removed?",
+    "label": "Privacy"
+  },
+  {
+    "text": "When ordering a new pair of headphones, does this affect any third-party data sharing policies?",
+    "label": "Privacy"
+  },
+  {
+    "text": "What steps do you take to ensure my data remains private when I buy a new online streaming box?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How can I review the data you have on me after placing an order for a new home automation kit?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Is there any way to restrict how long you keep my data from my last order of a large kitchen appliance?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How do u collect my data?",
+    "label": "Privacy"
+  },
+  {
+    "text": "After trying on multiple dresses in your store, I decided to delete my account as I won't shop here again. Can you confirm if all my personal data will be completely removed from your system, including any photos taken during my visits?",
+    "label": "Privacy"
+  },
+  {
+    "text": "My laptop got an update and now I receive notifications for every product viewed while shopping online. How can I unsubscribe or manage these settings to avoid receiving so many emails?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Can you explain your data-sharing practices with third parties for the new dress I bought? I want to know if you sell my browsing data to any advertisers or other companies.",
+    "label": "Privacy"
+  },
+  {
+    "text": "I ordered a laptop online but didn’t provide much personal info. How does your website collect my data, and what measures do you have to protect my details?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I noticed you collect my browsing history and IP address when using the site. Could you clarify how this information is used and whether it’s ever shared with third parties without my consent?",
+    "label": "Privacy"
+  },
+  {
+    "text": "When I deleted my account after not shopping for a while, I was worried about the data still being saved. Can you assure me that all my personal data will be securely deleted, especially since I left some reviews and feedback?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I recently placed an order and got a confirmation email asking for my phone number and address. Can you explain how this data is stored and if it’s shared with any external companies for marketing purposes?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I heard your website uses cookies to track user behavior. Can you detail exactly which types of cookies you use and how they affect my privacy when browsing your site?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I bought a dress but feel uncomfortable about the data you collect through my purchases. Could you explain how you use this data internally and whether it’s ever shared externally without permission?",
+    "label": "Privacy"
+  },
+  {
+    "text": "My recent order for a pair of headphones included some personal information like my name and address. How do you handle and store this data, and what measures do you take to ensure it stays private and secure?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I’m curious about your data collection methods for the latest laptop I purchased. Could you tell me more about how you collect and use this data, and if it’s ever shared with any third parties?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I’ve been considering deleting my account because I’m concerned about how long you keep my purchase history and what you do with it. Could you provide more details on your data retention policies and any options I have to control my information?",
+    "label": "Privacy"
+  },
+  {
+    "text": "For the online dress I bought, I noticed your website collects a lot of data about my preferences and browsing habits. Could you explain specifically what data is collected and how it’s used, particularly regarding third-party sharing?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I recently purchased a set of headphones, and I wanted to make sure that no personal data is being shared with third parties without my knowledge. Can you give me a detailed explanation of your data-sharing practices?",
+    "label": "Privacy"
+  },
+  {
+    "text": "After purchasing several items, including a laptop and dress, I’m concerned about the data being collected and how long it’s stored. Could you explain your data retention policy and how I can request deletion of my data if needed?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I noticed that you collect a lot of information about users who visit your website. How do you ensure the safety of this data, and what steps do you take to prevent unauthorized access or sharing with third parties?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I’m thinking of deleting my account as I’ve received numerous emails about products I’ve viewed, even though I haven’t made any purchases recently. Can you explain your email marketing practices and how I can opt out of receiving these emails?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Why did you share my address with your partner companies? I never gave them permission for your headphones!",
+    "label": "Privacy"
+  },
+  {
+    "text": "I found out you’re selling my data to third parties for my subscription to the audiobook service! Stop it now or else!",
+    "label": "Privacy"
+  },
+  {
+    "text": "Cookies on your website? I didn't even click ‘Accept’ for your charger! How is that fair?",
+    "label": "Privacy"
+  },
+  {
+    "text": "You’ve got no right to sell my info without asking! My data is mine, not yours to share with other gadgets!",
+    "label": "Privacy"
+  },
+  {
+    "text": "I want my account deleted but you won’t let me! I bought a book from you, but this is how you handle customer requests?",
+    "label": "Privacy"
+  },
+  {
+    "text": "How could you collect my data without telling me about the tracking cookies for your headphones? That’s unacceptable!",
+    "label": "Privacy"
+  },
+  {
+    "text": "My personal data was sold to third parties again. Why do you keep making these mistakes with my order for the wireless charger?",
+    "label": "Privacy"
+  },
+  {
+    "text": "I want to know what happened to my personal details after I subscribed to your book club. Did you share them with someone?",
+    "label": "Privacy"
+  },
+  {
+    "text": "Stop selling my information to third parties or I’ll never buy another charger from you! I’m fed up!",
+    "label": "Privacy"
+  },
+  {
+    "text": "Why are you still using my data without my explicit consent when I ordered a new pair of headphones? It’s not cool.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Delete my account immediately! I’m tired of your constant attempts to share my data without my approval, especially for the e-reader.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Your cookie policy is a joke! I bought a smartwatch, and you still have my data without my consent. Fix it now!",
+    "label": "Privacy"
+  },
+  {
+    "text": "I asked for my account to be deleted because I was uncomfortable with your practices regarding my data for the latest book series.",
+    "label": "Privacy"
+  },
+  {
+    "text": "For the fifth time, I want my data to be completely removed from your system! This time it’s for my new subscription box of books.",
+    "label": "Privacy"
+  },
+  {
+    "text": "You guys are just plain terrible with privacy stuff! I bought a gaming headset and don’t want my data shared, period.",
+    "label": "Privacy"
+  },
+  {
+    "text": "Why can’t I control who has access to my data when I ordered a new smartphone case? I need answers, not excuses!",
+    "label": "Privacy"
+  },
+  {
+    "text": "Every time I try to delete my account, something goes wrong. This time it’s for the headphones I just bought – my data should be safe here.",
+    "label": "Privacy"
+  },
+  {
+    "text": "You’ve got to stop sharing my personal information! I’ve ordered so many things from you, like the latest book, and still can’t trust you.",
+    "label": "Privacy"
+  },
+  {
+    "text": "For the last time, please delete all my personal data related to the new book series I bought and my charging cables. Enough is enough.",
+    "label": "Privacy"
+  },
+  {
+    "text": "I’m done with your cookie nonsense! I’ve bought multiple items from you, including the latest book, and you haven’t once asked for my consent.",
+    "label": "Privacy"
+  },
+  {
+    "text": "My tablet broke within 30 days. Covered?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Smartwatch not working? Get a new one.",
+    "label": "Warranty"
+  },
+  {
+    "text": "TV malfunction after first month - under warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Book reader died. Still under warranty right?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Warranty good for accidental damage too?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Replacement needed for defective smartwatch.",
+    "label": "Warranty"
+  },
+  {
+    "text": "Tablet not covered for screen scratches.",
+    "label": "Warranty"
+  },
+  {
+    "text": "TV warranty doesn’t include software issues?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Does warranty include battery replacement on phone?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Warranty duration for smartwatch?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Tablet still covered even if I dropped it?",
+    "label": "Warranty"
+  },
+  {
+    "text": "What’s not covered in the warranty for my book reader?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Smartwatch broken. How long is the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "TV has black screen - can we get a fix or replacement?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Book reader stopped working. What’s the warranty time?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Warranty includes liquid damage for my tablet?",
+    "label": "Warranty"
+  },
+  {
+    "text": "TV needs replacement, not just repair.",
+    "label": "Warranty"
+  },
+  {
+    "text": "Smartwatch dead after six months. In warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Tablet won’t charge. Under warranty for this?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Warranty valid for manufacturing defects only?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Had my camera for a month and noticed some pixels were off. Can you help me understand the warranty terms?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Dear Support Team, I recently purchased a Samsung washing machine but noticed a water leak on the third day of use. Could you please inform me about the coverage under the manufacturer’s warranty for this issue? Thank you.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I'm writing to inquire about the replacement policy for my Nike shoes which were damaged in transit. Is there any chance they can be replaced within the warranty period? Thank you for your assistance.",
+    "label": "Warranty"
+  },
+  {
+    "text": "Hello, I bought a phone case from your store last week, but it has visible cracks upon arrival. Can you please tell me if this falls under the manufacturer’s coverage? Thank you.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received my new perfume last month and unfortunately, it has leaked. How can I proceed with getting a replacement according to the warranty terms? Thanks.",
+    "label": "Warranty"
+  },
+  {
+    "text": "Hi, I purchased a smartphone a few weeks ago and now it won't turn on. Is this under the manufacturer's warranty? Could you guide me on how to proceed? Thank you.",
+    "label": "Warranty"
+  },
+  {
+    "text": "My recent purchase of a Sony TV has malfunctioned, displaying horizontal lines across the screen. What are the warranty conditions for this issue? I would appreciate your help.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I bought a set of headphones last month and the ear cushions have come off. Does this qualify for a warranty claim? Please let me know what steps to take.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I've been experiencing issues with the connectivity of my gaming console. Is this covered under the warranty? Could you provide more details on the warranty terms? Thank you.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I just got a new bicycle and found some scratches on the frame that weren’t there when I received it. Should these be covered under the warranty? Please advise.",
+    "label": "Warranty"
+  },
+  {
+    "text": "My new blender stopped working after just two days of use. Is this something that should be covered under the warranty? Can you provide guidance on how to get it fixed?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received a new vacuum cleaner but noticed that it makes a loud noise during operation. Is this something that can be covered under the warranty? Please let me know how to proceed.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I recently bought a pair of hiking boots, and the leather started peeling after only a few wears. Does this fall under the warranty for defects? Could you provide more information on this?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The charger for my tablet doesn’t seem to work properly. Is this something that is covered under the warranty? Could you provide detailed instructions on what to do next?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I purchased a new refrigerator, but it started making a strange odor after a week. Can this be covered under the warranty? Please provide me with the necessary steps to resolve this issue.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I bought a laptop and the battery died after only six months. Is this something that should be covered under the warranty? Can you give me more information on how to make a claim?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The camera lens I bought is scratched, and I believe it was already damaged before purchase. Is this something that can be covered under the warranty? Please provide me with the process to replace it.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received my new smartwatch, but the touchscreen is no longer responsive. Is this something that should be covered under the warranty? Can you guide me on how to proceed with this issue?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My newly purchased mattress developed several small holes after a month. Is this something that falls under the warranty? Please provide me with the procedure to exchange or repair it.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I ordered a pair of sunglasses, but one of them arrived cracked. Does this fall under the warranty? Can you provide more details on how to get a replacement?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Hey, I need to know if my new smartwatch is under warranty? I dropped it in water and it stopped working.",
+    "label": "Warranty"
+  },
+  {
+    "text": "My tablet is not working properly after 6 months. Is this under warranty? Can you repair it?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I bought a new TV last month but now there's a dead pixel. Will that be covered under warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Is it true that we have 30 days to return our phone if it's not working properly? Mine broke after 2 weeks.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received a smartphone but the screen is cracked. Is that covered under warranty? How long does it take to fix?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My tablet has been leaking for a week after I fell. Is the whole thing under warranty or just the cover?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Can I get a replacement TV instead of a repair? The screen is completely black and I have proof of purchase.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I think my smartwatch is under warranty but can I exchange it for a new one instead? It’s not working well.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I bought a smartwatch last month and it’s not starting up. Is this under warranty and how soon can you fix it?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I had to replace my tablet’s battery because it was swollen. Is that covered under warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My smartphone is showing some damage after 4 months. Is it under warranty and how much will it cost to fix?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I spilled soda on my smartwatch and it stopped working. Will this be covered under warranty for repairs?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Is a TV’s warranty only for manufacturing defects or also for any kind of damage like water exposure?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I just got my tablet and the screen is blurry. Is this under warranty and how long does it take to fix?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My smartphone’s charger stopped working after just 1 month. Is that under warranty and can you replace it?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I dropped my smartwatch and the display is shattered. Will you replace it under warranty or repair it?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My TV’s sound is muted and I haven’t used it for 2 months. Is it still under warranty and how do I get it fixed?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I have a smartphone that doesn’t turn on fully. Is this under warranty and when can I have it fixed?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My smartwatch’s battery drains too fast. Is that under warranty and how long will the repair take?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The tablet’s cover came off after a week and the screen started flashing. Is this under warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I had to replace my shoes because they developed a hole in the sole. Is there anything I can do since it was only four months old? Could I get a replacement or is it out of the warranty period?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Hey, I’ve noticed my smartwatch isn’t charging properly. Does this fall under the warranty coverage? Also, how long does the warranty cover these devices usually?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My new refrigerator stopped working after six months. Can I get a repair or replacement? Also, could you explain the difference between a standard warranty and an extended one?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Just got a new smartwatch, and it started to malfunction right away. Is everything covered under the warranty? I'm also curious if I need to purchase a separate insurance plan for such items?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received my new gaming console and discovered that the speakers aren’t functioning. Is this something that’s covered under the warranty, or would it be considered user error?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The refrigerator I bought recently has a strange smell coming from it. Is this type of issue covered by the warranty? Also, do you offer a money-back guarantee for faulty items?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I've noticed some rust developing on my gaming console case. Does this mean it’s under the warranty? Can I get a replacement for the case or a discount on a new one?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My smartwatch is malfunctioning, and I can't figure out why. Shouldn't everything be covered under the warranty? By the way, which accessories come with the watch in your package?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Had a small spill on my new shoes, and the leather seems to have been damaged. Is there any chance the warranty will cover a repair or replacement? Also, how do I clean these properly?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The gaming console I bought a couple of weeks ago is making weird noises. Can you check if this falls within the warranty terms? Also, can you provide more details on the warranty process?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Just returned my shoes because they were too tight and painful to wear. They were only a week old. Is there any way to get them replaced under the warranty? Also, how often should I wear them to break them in?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My smartwatch’s battery is draining too fast. Does this fall under the warranty? Also, can you recommend a good charger for it?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Received a new refrigerator, and it’s leaking slightly at the bottom. Can you check if this is covered under the warranty? Also, do you offer delivery and installation services?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The shoes I purchased are uncomfortable to wear due to improper sizing. Is there any way to return them under the warranty policy? Also, how important is it to choose the right size when buying shoes?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My smartwatch is completely dead. I'm guessing that's covered under the warranty. Could you help me understand the terms better? Also, do you sell replacement bands for the watch?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Got a new fridge, and it doesn’t seem to cool down properly. Is this covered under the warranty? Additionally, how can I make sure my food stays fresh longer?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The shoes I bought started breaking down after a few days of wear. Is this covered under the warranty? Also, are there any discounts on shipping for returns?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My gaming console screen flickers when I play certain games. Does this fall under the warranty? Also, what kind of games do you recommend for my console?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My LG camera from the recent order isn't working. Can you help with repairs or replacement under the warranty? It's still within the first month of purchase.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received my Adidas shoes but they have a defect in the soles. What should I do regarding the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I got the Huawei laptop a week ago and there's a problem with the battery. Is this covered under the warranty period? Please guide me.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I noticed a crack on the screen of the iPhone I bought last week. Does the warranty cover that?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I bought a perfume yesterday and it seems the bottle has a leak. Should I ask for a replacement or repair?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received my Samsung phone last Thursday, and now it won't charge. Is it covered under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The camera lens on the DSLR I bought is not focusing properly. Can we get it repaired or replaced under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My new pair of Nike shoes have a hole in them after only wearing them twice. Is this something the warranty covers?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I just opened my new laptop and noticed some scratches on the keyboard. Is this covered under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received my new headphones and they don't sound right. Can I return them for a repair or replacement under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I've been using the Canon camera for two weeks now, and one of the buttons doesn't work. What does the warranty cover in this case?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I bought a pair of Levis jeans, but they seem to have been damaged in transit. Can we exchange them under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The Samsung washing machine I bought last weekend stopped functioning. Is it covered under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received my Sony speakers, and they're producing distorted audio. How can I get them fixed under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I bought a pair of Asics running shoes, and after a few runs, the stitching broke. Is this covered under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The new smartwatch I purchased recently has a dead battery. Can you assist with a replacement or repair under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I bought a pair of Puma sneakers and noticed they have a loose sole after only three wears. Is this under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The Nikon DSLR camera I bought is making a strange noise. Can it be repaired or replaced under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received my new Apple AirPods but the charging case isn't opening. Is this something the warranty would cover?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I bought a smartwatch last month and noticed some lagging issues after a few days. Is this something I should be concerned about?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My dress started tearing after just a couple of washes. Does the store have a policy on returns for defects like this?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I got my new laptop two weeks ago and it’s been making strange noises during startup. Could this be under any kind of coverage?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I received my headphones but the battery doesn’t seem to hold a charge properly. How long does the warranty cover that kind of issue?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Just found a small crack in the screen of my recently purchased tablet. Are cracks considered part of manufacturing defects?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I’ve had my smartwatch for six months and now it won’t connect to my phone anymore. Shouldn’t it still be under some kind of protection?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My new headphones have static noise coming from them. Can you tell me what’s covered under the warranty for this?",
+    "label": "Warranty"
+  },
+  {
+    "text": "After using my dress for less than a year, I found a hole in it. Is this something the store would cover?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Is the defect I found in my laptop’s keyboard within the warranty period? It’s been less than a year.",
+    "label": "Warranty"
+  },
+  {
+    "text": "My dress started to fade after only one wash. Can I get a refund since this is clearly a manufacturing defect?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My smartwatch suddenly stopped working completely. Is it too late for a repair or replacement?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The battery of my smartwatch seems to be draining faster than expected. Does the warranty cover this?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My dress is starting to lose its color after just one season of use. What’s covered under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I have a pair of headphones that have been squeaking for months. Is this something the warranty covers?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I got my laptop two months ago and the screen has a black spot. Would that fall under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The speaker on my headphones is now dead. Can you tell me if there’s any coverage for this?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My dress is losing its shape and the stitching is breaking apart. Does this come under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I’m noticing a significant decrease in the battery life of my smartwatch. How long should it be covered?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The smartwatch I bought has a new scratch on it. Can you confirm if scratches are covered under the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My headphones are now making a buzzing sound when I listen to music. Is this something the warranty covers?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Smartphone broke after month, need fix",
+    "label": "Warranty"
+  },
+  {
+    "text": "TV not working, check warranty period",
+    "label": "Warranty"
+  },
+  {
+    "text": "Shoes damaged, can return for new pair?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Online order, item faulty, what next?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Need repair for old smartphone under warranty",
+    "label": "Warranty"
+  },
+  {
+    "text": "Warranty doesn't cover screen scratches, right?",
+    "label": "Warranty"
+  },
+  {
+    "text": "TV issue after two years, out of warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "How long does smartphone warranty last?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Damaged shoes, can I exchange them?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Online order problem, product broken",
+    "label": "Warranty"
+  },
+  {
+    "text": "Smartphone battery dead, in warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "TV not working, should I send back?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Shoes got wet, what’s the warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Warranty info for recent online order",
+    "label": "Warranty"
+  },
+  {
+    "text": "Bought shoes, now heel damaged",
+    "label": "Warranty"
+  },
+  {
+    "text": "Online order, received wrong size",
+    "label": "Warranty"
+  },
+  {
+    "text": "Smartphone stopped working, still under warranty?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Warranty covers all types of damage, true?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Damaged TV from online purchase, help!",
+    "label": "Warranty"
+  },
+  {
+    "text": "Shoes laces broke, can I return?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I purchased my gaming console last month and it’s been great so far, but now one of the speakers isn’t working. I recall it came with a two-year warranty, right? Can you help me with repairs or maybe a replacement?",
+    "label": "Warranty"
+  },
+  {
+    "text": "My TV broke after only 3 months and it wasn't even old enough to be under warranty! What kind of service is this?",
+    "label": "Warranty"
+  },
+  {
+    "text": "Just bought a new fridge and now it’s making weird noises. The manual clearly states there’s no warranty for internal sounds. Unbelievable!",
+    "label": "Warranty"
+  },
+  {
+    "text": "I've had my smartphone for just over six months and it's already not working properly. Why am I out of luck for repairs?",
+    "label": "Warranty"
+  },
+  {
+    "text": "The laptop I got was supposed to come with a one-year warranty, but mine is only covered for three months. That’s unacceptable!",
+    "label": "Warranty"
+  },
+  {
+    "text": "My purchase came with a three-year warranty, but it turned out the fridge had a manufacturing defect right away. I’m really disappointed.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I paid for a full year of warranty on my TV, but when it stopped working within weeks, they said it wasn’t covered because of user error.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I thought my smartphone would last at least a year, but now it’s malfunctioning and it’s only been four months. No warranty, even though it’s broken.",
+    "label": "Warranty"
+  },
+  {
+    "text": "The TV I bought was advertised to have a two-year warranty, but the box says one-year. I don’t understand why I’m paying more for less coverage.",
+    "label": "Warranty"
+  },
+  {
+    "text": "My laptop was supposed to be covered for five years, but after eight months, it won’t turn on. They’re not taking responsibility for it. How frustrating!",
+    "label": "Warranty"
+  },
+  {
+    "text": "My fridge stopped working after nine months despite having a three-year warranty. They refuse to acknowledge it’s faulty. This is a total rip-off.",
+    "label": "Warranty"
+  },
+  {
+    "text": "I’ve had my TV for less than a year and it’s already broken again. The warranty doesn’t cover wear and tear? What a joke!",
+    "label": "Warranty"
+  },
+  {
+    "text": "My smartphone broke down within the first month, and I’m told it’s not under warranty because of accidental damage. This is so unfair!",
+    "label": "Warranty"
+  },
+  {
+    "text": "The TV I bought last week is already having issues. It's only covered for three months, and they want me to pay for repairs? Not happening!",
+    "label": "Warranty"
+  },
+  {
+    "text": "My refrigerator isn’t functioning correctly after being in the house for five months. My warranty says ‘normal use’ only—so no help?",
+    "label": "Warranty"
+  },
+  {
+    "text": "I bought a laptop expecting it to be covered for five years, but now it’s broken after six months. They won’t repair it? Ridiculous!",
+    "label": "Warranty"
+  },
+  {
+    "text": "My TV stopped working, but the warranty only covers three months, and it’s now over. They say it’s user error. I didn’t know how to use it wrong!",
+    "label": "Warranty"
+  },
+  {
+    "text": "My new phone has issues after just a couple of months. The warranty isn’t covering anything beyond a few months, and they won’t help!",
+    "label": "Warranty"
+  },
+  {
+    "text": "The warranty on my fridge is only for one year, yet it’s broken after eight months. They won’t replace it or fix it. It’s a scam!",
+    "label": "Warranty"
+  },
+  {
+    "text": "My laptop is failing after only six months, which is under the warranty. But when I contacted them, they denied it’s under warranty. I’m so frustrated!",
+    "label": "Warranty"
+  },
+  {
+    "text": "Shoes got damaged, who pays for fix?",
+    "label": "Liability"
+  },
+  {
+    "text": "If my new smartphone got damaged during shipping, who should bear the cost? The terms seem vague on this.",
+    "label": "Liability"
+  },
+  {
+    "text": "I've been using the camera subscription service for months, but now it seems the company isn't liable for any technical issues. Is that fair?",
+    "label": "Liability"
+  },
+  {
+    "text": "My hiking shoes were just returned because they didn't fit well, but there's no mention of a return policy in the fine print. Who covers the shipping back to me?",
+    "label": "Liability"
+  },
+  {
+    "text": "My recent purchase of a drone experienced unexpected loss due to weather conditions. Can I claim compensation under the current policy terms?",
+    "label": "Liability"
+  },
+  {
+    "text": "I’ve had issues with the smartphone's performance and battery life since day one, even though the warranty covers these. Who's responsible for that?",
+    "label": "Liability"
+  },
+  {
+    "text": "The camera lens arrived cracked and the terms state no returns. Can you cover the cost of a new one since it was clearly damaged in transit?",
+    "label": "Liability"
+  },
+  {
+    "text": "I received a used smartphone instead of a new one. The terms only mention new phones and don't specify action taken for such issues. What now?",
+    "label": "Liability"
+  },
+  {
+    "text": "I’m concerned about the camera’s performance after a software update caused it to malfunction. Are updates covered by your services?",
+    "label": "Liability"
+  },
+  {
+    "text": "When returning the shoes, the terms stated no returns for opened items. But they were damaged during packaging. Who pays for a replacement?",
+    "label": "Liability"
+  },
+  {
+    "text": "The terms for the phone clearly limit the company's liability in case of damage, but what if the damage wasn’t due to shipping or handling?",
+    "label": "Liability"
+  },
+  {
+    "text": "I found out my drone wasn’t working properly due to poor materials, which falls outside the stated warranty. Whose responsibility is it then?",
+    "label": "Liability"
+  },
+  {
+    "text": "The camera I purchased recently stopped working when exposed to extreme temperatures. The terms say they aren’t responsible for environmental factors. Fair?",
+    "label": "Liability"
+  },
+  {
+    "text": "I ordered a pair of shoes that don’t fit despite my size being correct. The terms don’t provide any solution for this. Who bears the cost for exchanges?",
+    "label": "Liability"
+  },
+  {
+    "text": "After several months of use, my smartphone started overheating and became unresponsive. The terms seem to exclude such issues from coverage.",
+    "label": "Liability"
+  },
+  {
+    "text": "My camera’s lens has been showing signs of wear due to frequent use, but the terms only cover accidental damage. Shouldn’t there be some allowance for regular use?",
+    "label": "Liability"
+  },
+  {
+    "text": "I was disappointed to find the shoes I ordered were not in the condition they were described as. The terms don’t offer much help for misrepresentation.",
+    "label": "Liability"
+  },
+  {
+    "text": "The smartphone’s screen started cracking after only two weeks of usage, which the terms exclude under their limited warranty. Shouldn’t there be better coverage?",
+    "label": "Liability"
+  },
+  {
+    "text": "The camera’s battery started leaking after only a year, yet the terms only cover manufacturer defects, not normal wear and tear.",
+    "label": "Liability"
+  },
+  {
+    "text": "The shoe’s sole started peeling after the first few wears, but the terms only allow returns if the product is defective upon arrival. What’s the solution?",
+    "label": "Liability"
+  },
+  {
+    "text": "If my $500 smartwatch got damaged in transit, you're responsible! Your terms are useless and nobody is to blame but me!",
+    "label": "Liability"
+  },
+  {
+    "text": "My new headphones didn't even work out of the box. Isn't there any limit to how much I can lose before you step in?",
+    "label": "Liability"
+  },
+  {
+    "text": "I bought a tablet with a two-year warranty, but it broke on day one. Why is there no limit on your liability?",
+    "label": "Liability"
+  },
+  {
+    "text": "Your disclaimer about 'limitation of liability' is fine print to hide behind when things go wrong. My smartwatch is worth more than your profit!",
+    "label": "Liability"
+  },
+  {
+    "text": "The online order for my headphones failed to mention the risk of damage during shipping. How can I be held liable for something I never agreed to?",
+    "label": "Liability"
+  },
+  {
+    "text": "When my smartwatch stopped working, I asked for a replacement under the warranty, but your company refuses to take any responsibility. That’s what I get for buying from you!",
+    "label": "Liability"
+  },
+  {
+    "text": "I lost my smartwatch due to your poor packaging. Now I have to buy another one because of some obscure clause about who is liable for loss?",
+    "label": "Liability"
+  },
+  {
+    "text": "My new tablet has a scratch after just a week, despite the 'no liability' clause. Is this how you operate? I won’t be buying from you again!",
+    "label": "Liability"
+  },
+  {
+    "text": "You sold me a smartwatch without proper testing and now it’s broken. Isn’t there anything you can do since your terms say you’re not responsible?",
+    "label": "Liability"
+  },
+  {
+    "text": "My headphones were shipped damaged, and you want me to prove it was your fault? Who else would be liable for their own products?",
+    "label": "Liability"
+  },
+  {
+    "text": "You’re telling me I’m responsible for the damage caused to my smartwatch while it was in transit? How is that fair?",
+    "label": "Liability"
+  },
+  {
+    "text": "The terms and conditions say you're not liable, yet my tablet is now useless. How can that be right?",
+    "label": "Liability"
+  },
+  {
+    "text": "Your smartwatch arrived broken, and now I’m supposed to prove it wasn’t me who damaged it? That’s ridiculous!",
+    "label": "Liability"
+  },
+  {
+    "text": "I paid full price for my smartwatch, and now it’s not working. Why should I pay for repairs when the product isn’t yours to begin with?",
+    "label": "Liability"
+  },
+  {
+    "text": "My headphones never worked properly and you want me to accept a disclaimer saying you’re not liable? This is unacceptable!",
+    "label": "Liability"
+  },
+  {
+    "text": "Your tablet arrived damaged, but the terms say I’m liable for any damage during transit. How can that be fair?",
+    "label": "Liability"
+  },
+  {
+    "text": "You told me the smartwatch had a warranty, but it’s not working. Are you telling me I’m responsible for my own losses now?",
+    "label": "Liability"
+  },
+  {
+    "text": "I bought a smartwatch, and now it’s broken within days. Your terms say you’re not liable, but that’s not helping me at all!",
+    "label": "Liability"
+  },
+  {
+    "text": "My headphones arrived damaged, and you want me to prove it’s not my fault? How can I be expected to accept that?",
+    "label": "Liability"
+  },
+  {
+    "text": "Dear Support Team, I recently purchased an air fryer from your store and it malfunctioned on the first use. Could you please clarify what kind of warranty coverage is available for such incidents? Thank you.",
+    "label": "Liability"
+  },
+  {
+    "text": "Greetings, I received my gaming console, but it seems to be defective with some buttons not working. What are the terms of your return policy and are there any conditions under which we can claim replacement without additional charges?",
+    "label": "Liability"
+  },
+  {
+    "text": "Hello, I bought a high-end camera yesterday and noticed some issues during my first use – the autofocus was not working properly. Could you provide information on the manufacturer’s warranty for this model and how to make a claim if it falls under coverage?",
+    "label": "Liability"
+  },
+  {
+    "text": "Hi, I am concerned about the safety measures regarding the handling of refrigerators delivered by your company. Can you confirm the steps taken to ensure that the product arrives in good condition and whether you hold any responsibility if damage occurs during transit?",
+    "label": "Liability"
+  },
+  {
+    "text": "Hello, I recently bought an air fryer from your online store, but it started smoking immediately after turning it on. Is there a specific usage guide provided with the product to avoid such incidents? Also, could you explain the compensation policy for such defects?",
+    "label": "Liability"
+  },
+  {
+    "text": "I recently bought a gaming console that has developed a crack in the screen within a week of purchase. According to the terms and conditions, should this fall under the warranty? Kindly advise on the procedure to get it replaced or repaired.",
+    "label": "Liability"
+  },
+  {
+    "text": "Dear Support, I've encountered a significant issue with my recently purchased air fryer. It has led to a fire incident in my kitchen. Could you provide me with detailed information about your disclaimers and exclusions from liability in such unforeseen circumstances?",
+    "label": "Liability"
+  },
+  {
+    "text": "Hello, I ordered a gaming console, and it arrived with some visible scratches on the casing. Are these acceptable under your packaging standards? If not, how can I file a complaint and what is the expected resolution time?",
+    "label": "Liability"
+  },
+  {
+    "text": "I received my camera today, but the lens does not seem to be fully operational. Does your company offer a return policy for such situations, and how can I initiate a claim for a replacement or refund?",
+    "label": "Liability"
+  },
+  {
+    "text": "Dear Team, I purchased a refrigerator and it is making unusual noises during operation. Should this be considered a sign of poor quality, and are there any measures to rectify this issue under your warranty policy?",
+    "label": "Liability"
+  },
+  {
+    "text": "Hello, I’m writing to inquire about the limitations of your liability clause in case of any damage or malfunctioning of the air fryer I purchased. Could you please clarify the extent of your responsibility in such cases and the process to report such issues?",
+    "label": "Liability"
+  },
+  {
+    "text": "I have a concern about the disclaimers mentioned on the product page of the gaming console I bought. Could you please provide more detail on what is excluded from the warranty and how we are expected to manage any issues that arise from normal use?",
+    "label": "Liability"
+  },
+  {
+    "text": "Hello, I recently received a camera and it appears to be missing a part. According to your terms and conditions, should this be covered under the warranty? Can you guide me through the process of getting a replacement or refund?",
+    "label": "Liability"
+  },
+  {
+    "text": "Dear Support, I’m worried about the potential risks associated with the air fryer I’ve purchased. Can you explain the disclaimers related to personal injury or property damage caused by the product, and what steps should I take in such scenarios?",
+    "label": "Liability"
+  },
+  {
+    "text": "Greetings, I’ve just purchased a refrigerator and upon unpacking, I found it had minor dents on the exterior. Do you have any protocol for handling such cosmetic damage under your shipping and delivery conditions?",
+    "label": "Liability"
+  },
+  {
+    "text": "Hello, I bought a gaming console, and it’s not working as advertised. According to your terms and conditions, what are the steps I should take to dispute the product and seek a refund or replacement?",
+    "label": "Liability"
+  },
+  {
+    "text": "Dear Support, I bought an air fryer, but it seems to be leaking oil during use. Are there any specific care instructions I missed, and what is the protocol for resolving issues like this under your warranty?",
+    "label": "Liability"
+  },
+  {
+    "text": "If my new laptop got damaged in transit, who pay for it? Can you replace it without extra cost?",
+    "label": "Liability"
+  },
+  {
+    "text": "What if something go wrong with my new mattress? Who will fix it?",
+    "label": "Liability"
+  },
+  {
+    "text": "The book I order has missing pages, can you send me a new one or will I have to pay again?",
+    "label": "Liability"
+  },
+  {
+    "text": "If my washing machine stop work soon after installation, what can I do? Will company help me?",
+    "label": "Liability"
+  },
+  {
+    "text": "I received the wrong size of the mattress, is this your mistake or mine?",
+    "label": "Liability"
+  },
+  {
+    "text": "My laptop's screen cracked even though I follow instruction, can you help me out?",
+    "label": "Liability"
+  },
+  {
+    "text": "If there was a problem with the mattress, who will deal with it? I paid full price.",
+    "label": "Liability"
+  },
+  {
+    "text": "I bought a new laptop and the battery doesn’t last long. Who responsible for that?",
+    "label": "Liability"
+  },
+  {
+    "text": "There’s a defect in my book, I want a new one. Who fix this?",
+    "label": "Liability"
+  },
+  {
+    "text": "When I received the mattress, it had some stain on it. Who is responsible for cleaning?",
+    "label": "Liability"
+  },
+  {
+    "text": "My new washing machine makes a loud noise. Can you check it or I need to pay someone?",
+    "label": "Liability"
+  },
+  {
+    "text": "The mattress I get is too hard. Should I complain to you or it’s my issue?",
+    "label": "Liability"
+  },
+  {
+    "text": "The laptop I got has a scratch. Is this something you should cover or not?",
+    "label": "Liability"
+  },
+  {
+    "text": "I ordered a book but it's not the right one. Can I get a refund or a new copy?",
+    "label": "Liability"
+  },
+  {
+    "text": "My mattress feels uncomfortable. Who solve this or it's on me?",
+    "label": "Liability"
+  },
+  {
+    "text": "The washing machine leaks water. What now? Can you repair it?",
+    "label": "Liability"
+  },
+  {
+    "text": "My new laptop was damaged during shipment, will you replace it without extra fee?",
+    "label": "Liability"
+  },
+  {
+    "text": "There's a smell coming from my new mattress. Who deal with this?",
+    "label": "Liability"
+  },
+  {
+    "text": "The book I ordered came with a torn page. Should I contact customer service?",
+    "label": "Liability"
+  },
+  {
+    "text": "My laptop has software issues. Who fix it?",
+    "label": "Liability"
+  },
+  {
+    "text": "My new washing machine just stopped working after a week. Shouldn't there be a warranty? I also really liked the model you had last year, still in stock?",
+    "label": "Liability"
+  },
+  {
+    "text": "Just received my order, but one of the shoes is broken. How does your return policy work? Also, I'm considering getting a TV next month, do you have any deals coming up?",
+    "label": "Liability"
+  },
+  {
+    "text": "I’m concerned about your disclaimer regarding the products. Could you clarify if you’re liable for damage during shipping? By the way, what’s your policy on international orders?",
+    "label": "Liability"
+  },
+  {
+    "text": "Had an issue with the charger not fitting my phone properly. Is this something covered under your returns policy? Have you thought about expanding your tech accessories section?",
+    "label": "Liability"
+  },
+  {
+    "text": "The TV screen flickers after only two weeks. What’s the process for a replacement? Also, are you planning to release a larger model soon?",
+    "label": "Liability"
+  },
+  {
+    "text": "Guarantee policies seem unclear. If an item is damaged upon arrival, who is responsible? Speaking of which, I heard you might have some great sales on electronics this month.",
+    "label": "Liability"
+  },
+  {
+    "text": "The shoes arrived damaged and won’t even fit properly. How long do I have to file a claim? Also, are you planning any discounts on footwear in the next few weeks?",
+    "label": "Liability"
+  },
+  {
+    "text": "I purchased a washing machine last month and it broke down. Are you going to cover the repair cost or replacement? I’m looking into buying another appliance from you soon.",
+    "label": "Liability"
+  },
+  {
+    "text": "Disappointed because my new shoes aren’t comfortable at all. Is this covered under any policy? I noticed you have some deals on shoes coming up, when will they start?",
+    "label": "Liability"
+  },
+  {
+    "text": "Received my charger but it doesn’t work. What should I do now? Also, are you expecting to have a big sale on chargers during the holiday season?",
+    "label": "Liability"
+  },
+  {
+    "text": "The washing machine isn’t running as efficiently as expected. Do you provide any form of warranty? By the way, do you have any upcoming promotions for home appliances?",
+    "label": "Liability"
+  },
+  {
+    "text": "Shoes were misdelivered and aren’t even the ones I ordered. Who’s responsible for this mistake? Also, could you tell me more about your new arrivals for fall?",
+    "label": "Liability"
+  },
+  {
+    "text": "TV seems to be malfunctioning after a few days of use. Will you replace it or give a refund? Also, do you have any upcoming sales for TVs?",
+    "label": "Liability"
+  },
+  {
+    "text": "Washing machine is making strange noises. Are you going to cover the repair costs or offer a replacement? In case of future sales, would you have discounts on appliances?",
+    "label": "Liability"
+  },
+  {
+    "text": "Shoes arrived damaged and I can’t wear them. How do I go about returning them? Also, are you expecting to release any new styles soon?",
+    "label": "Liability"
+  },
+  {
+    "text": "My charger isn’t working despite being brand new. Who handles the warranty process? Looking forward to seeing what new tech gadgets you’ll introduce next quarter.",
+    "label": "Liability"
+  },
+  {
+    "text": "Washing machine is leaking, I need help with a repair or replacement. When do you think you’ll have a sale on major appliances? Thanks!",
+    "label": "Liability"
+  },
+  {
+    "text": "Shoes don’t fit and are uncomfortable. I want a refund but can’t find the process. What are your plans for new product launches in the next few months?",
+    "label": "Liability"
+  },
+  {
+    "text": "TV has issues playing certain content. Will you cover repairs or offer a replacement? Also, are you planning to have a Black Friday deal soon?",
+    "label": "Liability"
+  },
+  {
+    "text": "My new smart TV arrived with scratches on it. Can you help me figure out who's responsible for this?",
+    "label": "Liability"
+  },
+  {
+    "text": "I'm concerned about my subscription package. If I cancel early, will any payments still be refunded if something goes wrong?",
+    "label": "Liability"
+  },
+  {
+    "text": "Could you clarify what happens if there's a malfunction in my laptop within the first month?",
+    "label": "Liability"
+  },
+  {
+    "text": "I just received my refrigerator and noticed some leaking. Does the warranty cover all kinds of damages?",
+    "label": "Liability"
+  },
+  {
+    "text": "If I buy a high-end gaming laptop and experience issues, how much can I expect to pay for repairs or replacements?",
+    "label": "Liability"
+  },
+  {
+    "text": "After reading the terms, I’m curious about the extent of the company’s responsibility in case of damage during shipping.",
+    "label": "Liability"
+  },
+  {
+    "text": "I subscribed to a streaming service but now I don’t recognize some charges on my bill. Who should I contact for these?",
+    "label": "Liability"
+  },
+  {
+    "text": "My TV broke down shortly after purchase, and I’m unsure about the extent of the company’s responsibility.",
+    "label": "Liability"
+  },
+  {
+    "text": "If I find that the laptop I bought has a pre-existing defect, who’s liable for replacing it under the warranty?",
+    "label": "Liability"
+  },
+  {
+    "text": "I have concerns about the company’s responsibility in case of theft or loss of the product during transit.",
+    "label": "Liability"
+  },
+  {
+    "text": "What does the company offer if the subscription payment fails due to incorrect billing information provided by them?",
+    "label": "Liability"
+  },
+  {
+    "text": "I’ve noticed some irregularities in my subscription billing cycle. Who’s responsible for correcting this issue?",
+    "label": "Liability"
+  },
+  {
+    "text": "Can you explain what the company’s policy is regarding returns and refunds if the product arrives damaged?",
+    "label": "Liability"
+  },
+  {
+    "text": "If there’s an issue with the subscription service and it’s not working properly, who’s responsible for the downtime?",
+    "label": "Liability"
+  },
+  {
+    "text": "I’m worried about the company’s responsibility if the subscription service is interrupted by a third-party provider’s fault.",
+    "label": "Liability"
+  },
+  {
+    "text": "What kind of damages are covered in the event of a product failing during the warranty period for the refrigerator?",
+    "label": "Liability"
+  },
+  {
+    "text": "If I notice a defect in the TV within the first week, what steps should I take to ensure the company fulfills their responsibility?",
+    "label": "Liability"
+  },
+  {
+    "text": "I’m not sure if the company covers losses in case of natural disasters affecting the delivery of my subscription services.",
+    "label": "Liability"
+  },
+  {
+    "text": "Can you tell me what the company does when the product arrives in a condition that isn’t as described in the listing?",
+    "label": "Liability"
+  },
+  {
+    "text": "How are disputes between the customer and the company resolved when it comes to subscription services and products?",
+    "label": "Liability"
+  },
+  {
+    "text": "Perfume arrived damaged, who pays?",
+    "label": "Liability"
+  },
+  {
+    "text": "If my new fridge stops working within the warranty period, will the manufacturer cover all costs including labor? I bought it last week and really need this fixed quickly.",
+    "label": "Liability"
+  },
+  {
+    "text": "Just received my washing machine but it's leaking water everywhere. Can you help me with the repair? My warranty doesn’t cover everything, right?",
+    "label": "Liability"
+  },
+  {
+    "text": "My mattress arrived but has a noticeable smell. Does the retailer offer free return shipping or will I have to pay for it? Also, are they responsible for the damage if it’s their fault?",
+    "label": "Liability"
+  },
+  {
+    "text": "Got a new smartphone but it’s missing one of the cables. Is the retailer liable for this loss? Also, what’s the policy on returns for defective items?",
+    "label": "Liability"
+  },
+  {
+    "text": "I'm concerned about the durability of the appliance given the terms and conditions. How can I ensure that any potential issues won't affect my financial stability?",
+    "label": "Liability"
+  },
+  {
+    "text": "The washing machine came with a disclaimer stating they are not responsible for indirect damages. But what about the actual product malfunction? Shouldn’t they be responsible for that?",
+    "label": "Liability"
+  },
+  {
+    "text": "Can you clarify the exact extent of the warranty coverage for my new refrigerator? I want to make sure all potential issues are covered before I face any problems.",
+    "label": "Liability"
+  },
+  {
+    "text": "My mattress seems to have issues, but the terms state no returns after 14 days. Are there any special conditions or exceptions we should know about?",
+    "label": "Liability"
+  },
+  {
+    "text": "There's a mention of limited liability in the contract, but I was expecting full coverage. What exactly does this mean for my purchase of the smartphone?",
+    "label": "Liability"
+  },
+  {
+    "text": "After receiving my mattress, I noticed some defects. The company’s terms allow them to refuse a refund for cosmetic issues. Can they do that even if the item is faulty?",
+    "label": "Liability"
+  },
+  {
+    "text": "I've had a few technical glitches with my new washing machine. Since the manual mentions the manufacturer isn't liable for all damages, how can I address these issues?",
+    "label": "Liability"
+  },
+  {
+    "text": "My fridge broke down, and I want to return it. The company terms say no returns once a month passes. Is there any way around this for a genuine defect?",
+    "label": "Liability"
+  },
+  {
+    "text": "Just got my new mattress, but it's sagging. The terms say I can't return it due to personal preferences. What other options do I have besides keeping a faulty product?",
+    "label": "Liability"
+  },
+  {
+    "text": "I found out my smartphone has software issues. The agreement states the seller isn't responsible for software defects beyond the hardware warranty. How do I fix this?",
+    "label": "Liability"
+  },
+  {
+    "text": "My washing machine is making a strange noise. The company terms say they're only responsible for physical damage, not noise. Is there a way to resolve this without legal action?",
+    "label": "Liability"
+  },
+  {
+    "text": "The mattress I ordered arrived with visible damage. The terms state no returns for shipping damage. Am I stuck with this product, or is there another resolution?",
+    "label": "Liability"
+  },
+  {
+    "text": "I got a new fridge, and now it won’t open properly. The terms state no liability for minor cosmetic issues. Is this considered a cosmetic defect, or should I still expect a replacement?",
+    "label": "Liability"
+  },
+  {
+    "text": "My smartphone keeps freezing. The agreement says the manufacturer only covers physical damage. How do I get the software issues resolved then?",
+    "label": "Liability"
+  },
+  {
+    "text": "Received a new mattress that won’t fit in my bed frame. The terms state no responsibility for installation issues. How can I get it adjusted properly?",
+    "label": "Liability"
+  },
+  {
+    "text": "My phone case was damaged in transit! What happened to your disclaimer about shipping damage?!",
+    "label": "Liability"
+  },
+  {
+    "text": "This camera got completely broken! You can’t just say you’re not responsible if it’s your delivery company’s fault!",
+    "label": "Liability"
+  },
+  {
+    "text": "That book I ordered is missing pages! Don’t tell me you can’t do anything about it because of some clause about limited liability!",
+    "label": "Liability"
+  },
+  {
+    "text": "The air fryer arrived with a hole in it, supposedly from manufacturing, but your terms don’t cover this, right?",
+    "label": "Liability"
+  },
+  {
+    "text": "You sold me a faulty phone case, and now my phone won’t work properly. Isn’t there something in your agreement about this?",
+    "label": "Liability"
+  },
+  {
+    "text": "My camera’s lens fell off during shipping, and your terms say nothing about how you’ll make up for it?",
+    "label": "Liability"
+  },
+  {
+    "text": "I received the wrong book, and your T&Cs say you’re not liable unless it’s a different edition. This isn’t fair!",
+    "label": "Liability"
+  },
+  {
+    "text": "The air fryer’s manual says it should last 10 years, but it broke after just six months. Your disclaimers aren’t helping.",
+    "label": "Liability"
+  },
+  {
+    "text": "My new phone case arrived damaged, and you want me to prove it was delivered like that? That’s ridiculous!",
+    "label": "Liability"
+  },
+  {
+    "text": "The book I bought was old and tattered when I opened it. Isn’t there a clause somewhere that covers this kind of defect?",
+    "label": "Liability"
+  },
+  {
+    "text": "My camera malfunctioned due to water damage, and your policy says you’re only responsible if it’s manufacturing defect. Not fair!",
+    "label": "Liability"
+  },
+  {
+    "text": "The air fryer came with the power cord missing, and your terms say you’re not responsible if it’s not original packaging. This is bullshit!",
+    "label": "Liability"
+  },
+  {
+    "text": "My phone case stopped working after a week, and your disclaimers say it’s only covered under warranty. So what’s my next step?",
+    "label": "Liability"
+  },
+  {
+    "text": "The book I ordered had a printing error, but your policy says you’re only responsible for defects. This is a nightmare!",
+    "label": "Liability"
+  },
+  {
+    "text": "My air fryer stopped working right away, and now you’re telling me it’s my responsibility to prove it wasn’t my fault? No way!",
+    "label": "Liability"
+  },
+  {
+    "text": "The phone case I bought broke after the first use, and your T&Cs say it’s only covered if there’s a manufacturing defect. Ridiculous!",
+    "label": "Liability"
+  },
+  {
+    "text": "The book I received was clearly second-hand, and your terms say you’re not liable if it’s the condition as described. Unbelievable!",
+    "label": "Liability"
+  },
+  {
+    "text": "My air fryer stopped heating, and you’re telling me it’s my fault because of a disclaimer on the website? Pathetic!",
+    "label": "Liability"
+  },
+  {
+    "text": "The camera I bought has a lens issue, and your disclaimers say you’re only responsible if it’s a defect. Where’s the justice?",
+    "label": "Liability"
+  }
+]

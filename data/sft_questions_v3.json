@@ -1,0 +1,2802 @@
+[
+  {
+    "question": "If I bought a smartwatch from Daraz and noticed issues with it after using it for a month, am I eligible for the 2x Money Back Guarantee since it's an electronic appliance?",
+    "source_chunk": "DarazReturnPolicy_Chunk2"
+  },
+  {
+    "question": "I recently purchased some groceries from Daraz and now I want to exchange them because they don't meet my expectations. Will I be eligible for the 2x Money Back Guarantee since groceries are excluded from this policy?",
+    "source_chunk": "DarazReturnPolicy_Chunk2"
+  },
+  {
+    "question": "If I recently made a purchase and requested a refund through Daraz, but the refunded amount isn't showing up on my credit card statement, am I eligible to request a voucher instead?",
+    "source_chunk": "DarazRefundPolicy_Chunk3"
+  },
+  {
+    "question": "After receiving a notification from Daraz about the completion of my refund, will I be able to redeem the voucher only if I check my registered email for it?",
+    "source_chunk": "DarazRefundPolicy_Chunk3"
+  },
+  {
+    "question": "If I bought a Steam gift card and gave it to my friend, who then redeemed it for a game, am I eligible for a refund if I change my mind about the gift?",
+    "source_chunk": "SteamRefundPolicy_Chunk12"
+  },
+  {
+    "question": "Can I get a refund for an unredeemed gift card that I bought and haven't given to anyone yet, even though it's been more than two hours since I purchased it?",
+    "source_chunk": "SteamRefundPolicy_Chunk12"
+  },
+  {
+    "question": "Can I get a refund for my BETA purchase if I'm from Spain but made the purchase in Portuguese Brazil?",
+    "source_chunk": "SteamEuWithdrawalRefunds_Chunk2"
+  },
+  {
+    "question": "Am I eligible for a refund if I joined the BETA program less than a month ago and have not yet reached the 30-day mark?",
+    "source_chunk": "SteamEuWithdrawalRefunds_Chunk2"
+  },
+  {
+    "question": "If I bought ten iPhones from an Apple Store in Canada and want to return them, am I required to go back to the same store for the returns, and how long will it take to get my refund?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk3"
+  },
+  {
+    "question": "Can I return an opened version of Apple Music software that I no longer agree with, even though it had a seal on the package, and would I be allowed to keep a backup copy of the software?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk3"
+  },
+  {
+    "question": "If I bought an Apple iPhone in the United States and had it repaired by a local reseller, am I still eligible for the warranty coverage as stated in this policy?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk58"
+  },
+  {
+    "question": "I purchased my Apple iPhone in Canada last month and it has a small scratch on the screen. Is this considered a defect covered under the limited warranty described here?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk58"
+  },
+  {
+    "question": "If I bought an Apple earbuds from a local store and they stopped working after 9 months, can I still get them repaired under the Apple One-Year Limited Warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk58"
+  },
+  {
+    "question": "Is my Apple watch, which I bought from an online retailer, covered by the Apple One-Year Limited Warranty if it developed a screen issue within the first year?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk58"
+  },
+  {
+    "question": "Can I get my Samsung Galaxy Watch repaired in the United States if I bought it in Canada and want to have it fixed here?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk14"
+  },
+  {
+    "question": "Am I eligible for a refund in the U.S. if I bought a Samsung tablet in Mexico and now want to return it in the U.S. due to a malfunction?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk14"
+  },
+  {
+    "question": "If I bought a Samsung TV in Germany and my warranty expires in two months, am I still eligible to have it repaired under warranty if it malfunctions?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk15"
+  },
+  {
+    "question": "Is a replacement phone covered under warranty if I bought it in France and now want to claim in the UK?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk15"
+  },
+  {
+    "question": "If I bought a Logitech mouse last week and it stopped working, am I still eligible for a warranty claim through the retailer where I purchased it?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk2"
+  },
+  {
+    "question": "Is it possible to file a warranty claim outside of the first thirty days if the product was purchased online and there's no local retailer to process it?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk2"
+  },
+  {
+    "question": "If Mozilla decides to change their privacy policy and the changes are substantial, will I be notified before they take effect?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk7"
+  },
+  {
+    "question": "If I continue using the Mozilla product after the new privacy policy takes effect, does that mean I agree to the changes even if I didn't read them?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk7"
+  },
+  {
+    "question": "If I'm applying for an internship with Mozilla, do I need to provide my phone number? The passage mentions needing a name, address, email, and resume, but doesn't explicitly state if a phone number is required.",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk3"
+  },
+  {
+    "question": "Can I apply for a fellowship with Mozilla if I am still in high school? The passage talks about job, internship, grant, and fellowship applicants but doesn't specify age requirements.",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk3"
+  },
+  {
+    "question": "Can I opt out of syncing my preferences across all future web sessions in GitHub Codespaces and github.dev if I use VS Code on my local machine?",
+    "source_chunk": "GithubPrivacyStatement_Chunk16"
+  },
+  {
+    "question": "If I share code snippets in a collaborative project, will they be visible to other users of the service and the public even if my account settings are set to private?",
+    "source_chunk": "GithubPrivacyStatement_Chunk16"
+  },
+  {
+    "question": "Can I discuss the features of a private Beta Preview I'm testing with my colleagues in another company, even though we are not part of a GitHub-organized group discussion?",
+    "source_chunk": "GithubTermsOfService_Chunk56"
+  },
+  {
+    "question": "If a new piece of information I learn from GitHub is later made public by them, can I then share it with anyone since it's no longer considered Confidential Information?",
+    "source_chunk": "GithubTermsOfService_Chunk56"
+  },
+  {
+    "question": "If Valve decides to change the terms of the Steam Subscriber Agreement, am I required to accept these changes even if I haven't received an email notification?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk49"
+  },
+  {
+    "question": "If I continue using my Steam account after the new terms take effect, does that mean I automatically agree to the changes even if I didn't explicitly consent?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk49"
+  },
+  {
+    "question": "Can I get a replacement for my Samsung phone if it stops working after the warranty period ends?",
+    "source_chunk": "SamsungServiceTerms_Chunk4"
+  },
+  {
+    "question": "Am I eligible for compensation for lost profits if my Samsung TV fails and causes me to lose potential sales during its repair time?",
+    "source_chunk": "SamsungServiceTerms_Chunk4"
+  },
+  {
+    "question": "Is a refund available if I received a damaged fragrance bottle but it was past the return policy period?",
+    "source_chunk": "DarazReturnPolicy_Chunk8"
+  },
+  {
+    "question": "Am I eligible for a refund if I bought a personal care device and it stopped working after using it within the return policy period?",
+    "source_chunk": "DarazReturnPolicy_Chunk8"
+  },
+  {
+    "question": "If I purchase an item using the Daraz app and later decide to return it, will I still be able to enjoy the discount from the app when I receive my refund?",
+    "source_chunk": "DarazRefundPolicy_Chunk1"
+  },
+  {
+    "question": "Am I eligible for a full refund including the shipping fee if I return an item within 7 days of receiving it?",
+    "source_chunk": "DarazRefundPolicy_Chunk1"
+  },
+  {
+    "question": "If I buy a game on Steam before its release date and then return it shortly after buying, will I be able to get a refund?",
+    "source_chunk": "SteamRefundPolicy_Chunk5"
+  },
+  {
+    "question": "Will the 14-day refund period start counting from when I purchase the game or from the release date?",
+    "source_chunk": "SteamRefundPolicy_Chunk5"
+  },
+  {
+    "question": "If I bought an Apple device in Ontario and it's still in its original packaging, can I return it for a refund within 15 days if I'm not satisfied with it?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk2"
+  },
+  {
+    "question": "What if I want to return 15 of the same Apple earbuds I bought online? Am I required to return them to the same store where I purchased them?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk2"
+  },
+  {
+    "question": "If my iPhone gets lost and I need to replace all the data on it, am I covered for the cost of recovering my data under this warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk16"
+  },
+  {
+    "question": "Am I eligible for a replacement iPhone under this warranty if I accidentally break it while trying to replace the broken screen myself?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk16"
+  },
+  {
+    "question": "Is my old iPhone's battery covered under the warranty if it just needs to be replaced due to normal aging?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk69"
+  },
+  {
+    "question": "Am I eligible for a replacement under the warranty if my Apple Watch was damaged by a fall, considering that the damage is not due to a defect in materials or workmanship?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk69"
+  },
+  {
+    "question": "If I bought my Samsung TV from an unauthorized retailer and it's now faulty, can I still claim the warranty even if I fill out the warranty card properly?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk13"
+  },
+  {
+    "question": "My washing machine was installed by a local handyman who isn't authorized by Samsung, and now there's a defect. Will Samsung cover the repair under the warranty?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk13"
+  },
+  {
+    "question": "If my Samsung vacuum cleaner's direct drive motor stops working after 5 years, will it still be covered under warranty for the motor?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk3"
+  },
+  {
+    "question": "Will the compressor in my Samsung eco heating system be covered under warranty if it fails within the first year of installation?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk3"
+  },
+  {
+    "question": "If I bought a Logitech mouse in Brazil and it turned out to be defective, can I keep it and get a refund for part of the purchase price?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk7"
+  },
+  {
+    "question": "Am I eligible to keep the defective Logitech keyboard and receive a price reduction if I bought it in Brazil?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk7"
+  },
+  {
+    "question": "If my account information is no longer needed after a purchase, will you delete my personal details?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk6"
+  },
+  {
+    "question": "What steps do you take to notify me if there's a security breach involving my personal information?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk6"
+  },
+  {
+    "question": "If I create an account on a Mozilla website that requires one, am I eligible to manage my account data through Mozilla's systems?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk8"
+  },
+  {
+    "question": "Will I receive emails related to my account or subscriptions from Mozilla or their vendors, and can I manage these emails through their services?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk8"
+  },
+  {
+    "question": "If I submit my personal data to GitHub through the EU-U.S. DPF and later want to dispute how it was handled, am I eligible to file a complaint directly with GitHub or must I go through the dispute resolution process they outline?",
+    "source_chunk": "GithubPrivacyStatement_Chunk23"
+  },
+  {
+    "question": "Is it possible for me, as an EU individual, to seek binding arbitration for a DPF Principles-related complaint if my initial complaint to GitHub is not resolved to my satisfaction?",
+    "source_chunk": "GithubPrivacyStatement_Chunk23"
+  },
+  {
+    "question": "If I send an email to GitHub support about my account issues, am I considered to have provided them with legal notice as required by our contract agreement?",
+    "source_chunk": "GithubTermsOfService_Chunk72"
+  },
+  {
+    "question": "Can I use the messaging system within GitHub to inform them of a potential violation of their terms of service, even though it might be important, since the passage states that such communications do not constitute legal notice?",
+    "source_chunk": "GithubTermsOfService_Chunk72"
+  },
+  {
+    "question": "If I use a third-party software to adjust my character's stats in a game on Steam, would I be considered using a Cheat according to the policy? Can I still purchase items from the Subscription Marketplace without issues?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk32"
+  },
+  {
+    "question": "I've been modifying my computer's clock to make my game progress faster, which I know gives me an unfair advantage. Does this violate the policy against creating or using Cheats?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk32"
+  },
+  {
+    "question": "If my phone's original warranty has expired, can I still get a replacement screen if it breaks?",
+    "source_chunk": "SamsungServiceTerms_Chunk2"
+  },
+  {
+    "question": "Can I keep the case Samsung replaces if it's only under the 90-day warranty for a reconditioned part?",
+    "source_chunk": "SamsungServiceTerms_Chunk2"
+  },
+  {
+    "question": "If I bought a pair of shoes from a non-DarazMall seller overseas, can I change my mind and get a refund?",
+    "source_chunk": "DarazReturnPolicy_Chunk18"
+  },
+  {
+    "question": "If I purchased a sports watch and it arrived damaged, would I be eligible for a refund based on Daraz's assessment?",
+    "source_chunk": "DarazReturnPolicy_Chunk18"
+  },
+  {
+    "question": "Can I get a refund for the new DLC I bought for my favorite game if I've only played the game for an hour and haven't started the DLC yet?",
+    "source_chunk": "SteamRefundPolicy_Chunk3"
+  },
+  {
+    "question": "Is the DLC I purchased still eligible for a refund if it permanently leveled up my character in the game?",
+    "source_chunk": "SteamRefundPolicy_Chunk3"
+  },
+  {
+    "question": "If I placed an order for a popular iPhone model but then learned that the store was running out of stock, am I eligible for a full refund according to Apple's policy?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk18"
+  },
+  {
+    "question": "If I ordered a limited-edition Apple Watch and Apple cancels my order due to unavailability, will I receive a full refund?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk18"
+  },
+  {
+    "question": "If my iPhone has a battery issue and I only have it in a few days before I travel, can I drop it off for carry-in service at an Apple Retail store?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk53"
+  },
+  {
+    "question": "Is my iPhone eligible for mail-in service if I'm located in a remote area with no Apple Retail or AASP nearby, but I can easily reach an authorized repair service location?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk53"
+  },
+  {
+    "question": "If I bought an Apple-branded accessory today, would it be covered under the one-year limited warranty if it turns out to have a defect in materials or workmanship?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk76"
+  },
+  {
+    "question": "Is a product that was modified by me still covered under the one-year limited warranty if it stops working within the first year?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk76"
+  },
+  {
+    "question": "Can I take my Samsung TV to any repair shop outside of the listed service centers and still have the warranty remain valid for the unexpired period?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk11"
+  },
+  {
+    "question": "Is the warranty still valid for the unexpired period if I move and do not inform the concerned service center about my new address?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk11"
+  },
+  {
+    "question": "Can I still submit a warranty claim for my microwave's ceramic enamel cavity if it broke 18 months after the original purchase?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk2"
+  },
+  {
+    "question": "Am I eligible for a warranty cover for the direct drive motor in my washing machine if I bought it 6 months ago?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk2"
+  },
+  {
+    "question": "Can I get a replacement mouse if I bought it from an online retailer instead of a physical store?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk3"
+  },
+  {
+    "question": "Am I eligible for a repair if my keyboard was accidentally doused in water during a thunderstorm?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk3"
+  },
+  {
+    "question": "Can I expect my personal information to be protected when Mozilla shares my data for improving their products and fostering an open web?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk4"
+  },
+  {
+    "question": "Am I notified when Mozilla shares my personal information due to legal requirements?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk4"
+  },
+  {
+    "question": "If I submit a job application through Mozilla's website, will my personal information be collected and used according to their policies?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk1"
+  },
+  {
+    "question": "Am I eligible for receiving notifications about a product campaign if I sign up for an account on Mozilla's website?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk1"
+  },
+  {
+    "question": "If I grant access to my GitHub account through a third-party service like Google, will my contact information be shared with that service?",
+    "source_chunk": "GithubPrivacyStatement_Chunk9"
+  },
+  {
+    "question": "Can I prevent GitHub from acquiring information about me from publicly available sources?",
+    "source_chunk": "GithubPrivacyStatement_Chunk9"
+  },
+  {
+    "question": "If I have a dispute with GitHub over the terms of service, can I bring a lawsuit in my home state's court or do I have to go to San Francisco?",
+    "source_chunk": "GithubTermsOfService_Chunk78"
+  },
+  {
+    "question": "Am I eligible to seek injunctive relief against GitHub in a court outside San Francisco if I believe they are violating section D.9 of the agreement?",
+    "source_chunk": "GithubTermsOfService_Chunk78"
+  },
+  {
+    "question": "If I upload a workshop contribution and later decide to sell it for a fee, am I still eligible for any revenue share according to the terms in this agreement?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk39"
+  },
+  {
+    "question": "If Valve decides that my workshop contribution needs modification to be compatible with a new app update, will I still retain all the rights to how my contribution is used?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk39"
+  },
+  {
+    "question": "Can I have my device's diagnostic data shared with Samsung's affiliates for improving the diagnostic process if I don't give explicit consent?",
+    "source_chunk": "SamsungServiceTerms_Chunk6"
+  },
+  {
+    "question": "Am I eligible to combine my arbitration claim with another customer's claim if we both had issues with Samsung's service?",
+    "source_chunk": "SamsungServiceTerms_Chunk6"
+  },
+  {
+    "question": "If I bought a pair of shoes from a non-DarazMall seller on Daraz and they arrived damaged, would I be eligible for a refund?",
+    "source_chunk": "DarazReturnPolicy_Chunk19"
+  },
+  {
+    "question": "If I purchased a baby stroller from Daraz and it turned out to be defective after a month, would a change of mind return be possible?",
+    "source_chunk": "DarazReturnPolicy_Chunk19"
+  },
+  {
+    "question": "If I bought a game on Steam two weeks ago and have only played it for an hour, am I eligible for a refund?",
+    "source_chunk": "SteamRefundPolicy_Chunk2"
+  },
+  {
+    "question": "Is it possible to get a refund for a software application purchased on Steam if I've played it for more than two hours?",
+    "source_chunk": "SteamRefundPolicy_Chunk2"
+  },
+  {
+    "question": "Can I get a refund if I purchased an iPhone and the price was reduced by Apple within 15 days, but I didn't bring the device with me?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk10"
+  },
+  {
+    "question": "Am I eligible for price protection on a Macbook if I bought it during a Black Friday sale and now I want a refund?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk10"
+  },
+  {
+    "question": "If I bought an iPhone in the United States and need repairs in Canada, am I responsible for paying any customs fees or taxes when I send my device for service?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk102"
+  },
+  {
+    "question": "Will Apple replace my iPhone screen with a model that complies with local standards if I need repairs in a country with different voltage requirements than where I purchased it?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk102"
+  },
+  {
+    "question": "Can I still make a claim under the Apple One-Year Limited Warranty if I bought my Apple-branded headphones from an online marketplace instead of a physical store?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk12"
+  },
+  {
+    "question": "Am I eligible for the Apple One-Year Limited Warranty if my device broke two weeks after the one-year period ended?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk12"
+  },
+  {
+    "question": "Can I get a warranty replacement for my Samsung TV that I bought last week if it stopped working? Am I still within the warranty period?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk4"
+  },
+  {
+    "question": "Is my Samsung phone, which I purchased three months ago and has a one-year warranty, still covered if I dropped it in water and it stopped working?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk4"
+  },
+  {
+    "question": "Can I get a warranty claim if my phone's battery was damaged because I accidentally left it charging overnight, even though the manual said not to do so?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk12"
+  },
+  {
+    "question": "Am I still eligible for a warranty claim if the IMEI number on my device has been erased, even though it wasn't due to an accident?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk12"
+  },
+  {
+    "question": "If my mouse stops working after 1 year of use and I lose some important documents because of it, am I still eligible for compensation for the loss of data under the warranty policy?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk5"
+  },
+  {
+    "question": "Can I claim for indirect damages like lost revenue when my keyboard stops working and causes me to miss out on an online sale?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk5"
+  },
+  {
+    "question": "If I send a crash report from my Firefox browser, will Mozilla learn information about me?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk2"
+  },
+  {
+    "question": "If my email provider shares my contact information with Mozilla when setting up my Thunderbird account, am I eligible for any specific privacy protections?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk2"
+  },
+  {
+    "question": "If I engage with your account on Facebook, can I expect my personal information to be shared with you unless I explicitly agree?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk2"
+  },
+  {
+    "question": "Am I eligible for any privacy protections under your policy when I share content on X, considering that their privacy policies apply?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk2"
+  },
+  {
+    "question": "If I visit the Enterprise Marketing Pages on my mobile device, will my mobile identifier be used for sales and marketing purposes without my explicit consent?",
+    "source_chunk": "GithubPrivacyStatement_Chunk32"
+  },
+  {
+    "question": "Can I opt out of the collection of data using web beacons when I visit the Enterprise Marketing Pages?",
+    "source_chunk": "GithubPrivacyStatement_Chunk32"
+  },
+  {
+    "question": "Can I use GitHub's private repositories if I only have a free account?",
+    "source_chunk": "GithubTermsOfService_Chunk47"
+  },
+  {
+    "question": "Am I eligible to use GitHub Actions if my repository is public and I have a free account?",
+    "source_chunk": "GithubTermsOfService_Chunk47"
+  },
+  {
+    "question": "If I'm 12 years old and want to register for Steam, am I eligible to become a subscriber?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk2"
+  },
+  {
+    "question": "Can I become a Steam subscriber if I am 14 years old?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk2"
+  },
+  {
+    "question": "If my Samsung phone is lost during repair, will Samsung replace it with a new one or just try to find it?",
+    "source_chunk": "SamsungServiceTerms_Chunk3"
+  },
+  {
+    "question": "Am I still eligible for Samsung to dispose of my device as abandoned after 90 days if I haven't picked it up and they've tried to contact me multiple times?",
+    "source_chunk": "SamsungServiceTerms_Chunk3"
+  },
+  {
+    "question": "If my tablet arrived with a broken screen and I haven't used it at all, am I eligible for a refund based on Daraz's assessment?",
+    "source_chunk": "DarazReturnPolicy_Chunk5"
+  },
+  {
+    "question": "Can I return my mobile phone if I've already activated it by connecting it to Wi-Fi and it's not working properly?",
+    "source_chunk": "DarazReturnPolicy_Chunk5"
+  },
+  {
+    "question": "If I pre-order a game but can't play it until after its release date, can I get a refund anytime before it comes out?",
+    "source_chunk": "SteamRefundPolicy_Chunk6"
+  },
+  {
+    "question": "Am I eligible for a full refund if I pre-purchased a game but didn't have access to it until after its release date?",
+    "source_chunk": "SteamRefundPolicy_Chunk6"
+  },
+  {
+    "question": "If I jailbreak my iPhone and it stops working, am I still eligible for a warranty repair?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk8"
+  },
+  {
+    "question": "Can I get a refund for my iPhone if I modify it without authorization even though it's no longer covered by the warranty?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk8"
+  },
+  {
+    "question": "If my iPhone 12 has a faulty screen, can I get a replacement under the warranty even though I've already had it repaired once before?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk97"
+  },
+  {
+    "question": "Am I eligible for a full refund if I return my iPhone 8 within 90 days after purchasing it, given that the battery isn't holding a charge as expected?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk97"
+  },
+  {
+    "question": "If I bought a new Apple-branded earbuds from a local electronics store and they stopped working after six months, am I still eligible for a free repair under this warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk30"
+  },
+  {
+    "question": "If I purchased a Beats-branded speaker online and it broke after one year, would it be covered under this warranty even though I didn't buy it from an authorized dealer?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk30"
+  },
+  {
+    "question": "If my Samsung battery was charged using a charger not approved by Samsung, can I still get warranty coverage for a damaged cell that wasn't sealed properly?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk7"
+  },
+  {
+    "question": "Am I still covered under the warranty if the battery's seal has been tampered with and I need a replacement, considering I purchased the device from a non-Samsung authorized dealer?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk7"
+  },
+  {
+    "question": "Can I get a refund if I modify my Samsung TV to meet European network settings even though it was originally designed for North American use?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk10"
+  },
+  {
+    "question": "Am I eligible for warranty coverage if my smartphone needs to be modified to comply with Chinese safety standards after being purchased in the UK?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk10"
+  },
+  {
+    "question": "Can I replace the battery in my Logitech mouse with any brand if I want to extend its life, given that the warranty doesn't cover non-Logitech batteries?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk4"
+  },
+  {
+    "question": "Am I eligible for a warranty claim if my Logitech keyboard stopped working after a power outage, considering that improper voltage supply might be an issue?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk4"
+  },
+  {
+    "question": "If I use my IP address to log into my account on Mozilla's website, would that be considered personal information?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk1"
+  },
+  {
+    "question": "If I provide my billing information to subscribe to a service, and later my account gets anonymized without removing any personal information, would the remaining data still be considered personal information?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk1"
+  },
+  {
+    "question": "Can I submit my feedback about a specific bug I found through Bugzilla if I want to keep my personal information private?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk7"
+  },
+  {
+    "question": "Am I eligible to provide feedback on the Mozilla websites through the Connect page if I only want to use my username without sharing any other personal details?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk7"
+  },
+  {
+    "question": "Can I use my preferred language setting on the GitHub website without enabling any extra cookies?",
+    "source_chunk": "GithubPrivacyStatement_Chunk35"
+  },
+  {
+    "question": "Will the GitHub website still function properly if I disable all cookies except for the ones related to logging in?",
+    "source_chunk": "GithubPrivacyStatement_Chunk35"
+  },
+  {
+    "question": "If I sign up for GitHub using my work email, am I required to check that email for important updates related to my use of the service?",
+    "source_chunk": "GithubTermsOfService_Chunk71"
+  },
+  {
+    "question": "Am I allowed to use my personal email for receiving GitHub notifications, and if so, will all important terms and agreements be sent to that address?",
+    "source_chunk": "GithubTermsOfService_Chunk71"
+  },
+  {
+    "question": "Can I create multiple Steam accounts using automation software to test game features and report bugs?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk33"
+  },
+  {
+    "question": "Is it acceptable for me to use a bot to fake my gameplay statistics so that I can appear as an expert player and earn rewards more easily?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk33"
+  },
+  {
+    "question": "Can I opt out of the dispute resolution procedure if I ordered my Samsung device less than 30 days ago?",
+    "source_chunk": "SamsungServiceTerms_Chunk8"
+  },
+  {
+    "question": "Am I eligible to provide my device's IMEI number from the product box if the battery is not removable?",
+    "source_chunk": "SamsungServiceTerms_Chunk8"
+  },
+  {
+    "question": "If I bought a camera from Daraz and it stopped working after just three months, am I still eligible for a refund under the 6-Months Daraz Like New Warranty?",
+    "source_chunk": "DarazReturnPolicy_Chunk12"
+  },
+  {
+    "question": "If I purchased a pair of headphones and they arrived damaged, but I've already been using them for over a month, will I still receive a refund according to the return policy?",
+    "source_chunk": "DarazReturnPolicy_Chunk12"
+  },
+  {
+    "question": "Can I request a refund on a game I bought just before a sale and then immediately repurchased for the sale price?",
+    "source_chunk": "SteamRefundPolicy_Chunk13"
+  },
+  {
+    "question": "Am I considered to be abusing the refund policy if I buy a game, then return it within a week and buy it again at a discount?",
+    "source_chunk": "SteamRefundPolicy_Chunk13"
+  },
+  {
+    "question": "If I want my friend to pick up my new iPhone from the store, am I eligible for in-store pickup by a third party?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk15"
+  },
+  {
+    "question": "Will my brother be able to pick up my order if he doesn't have a government-issued photo ID?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk15"
+  },
+  {
+    "question": "If I bought an Apple iPhone last month and the screen cracked today, am I still eligible for warranty coverage under this one-year limited warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk22"
+  },
+  {
+    "question": "Is my wireless earbuds, which came in the same box as my new iPhone, covered under this Apple One-Year Limited Warranty if it breaks within the first year?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk22"
+  },
+  {
+    "question": "If I bought an Apple accessory in the United States and it stopped working within the first year, am I eligible for warranty service and where should I take it?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk22"
+  },
+  {
+    "question": "If I purchased my Apple accessory in Germany and it has been damaged due to a manufacturing defect, will I be able to get it repaired under the warranty and what are my options for receiving the service?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk22"
+  },
+  {
+    "question": "If I bought a Samsung refrigerator last month and my compressor stopped working, am I eligible for a warranty replacement?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk8"
+  },
+  {
+    "question": "I purchased a Samsung washing machine a year ago, and now the digital inverter motor is not working. Will I be able to get a new one under the distributor warranty?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk8"
+  },
+  {
+    "question": "Can I get a warranty claim if my Samsung phone has a scratch on it during normal use?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk11"
+  },
+  {
+    "question": "Am I eligible for a warranty if I accidentally used an unauthorized charger on my Samsung TV?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk11"
+  },
+  {
+    "question": "If I bought a Logitech mouse in Australia last month, am I eligible for a warranty repair if it stops working properly?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk9"
+  },
+  {
+    "question": "Is it covered under the warranty if I purchased my Logitech keyboard from an authorized retailer in Australia and it has a defect that renders it unusable?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk9"
+  },
+  {
+    "question": "Can I expect Mozilla to use my information to improve their products and services if I provide it for a new feature they're testing?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk3"
+  },
+  {
+    "question": "Am I eligible for Mozilla to use my information to enhance their services if I'm located in California?",
+    "source_chunk": "MozillaPrivacyPolicy_Chunk3"
+  },
+  {
+    "question": "If I enable Do Not Track in my browser, will clicking the Facebook icon on a Mozilla website still share my data with Facebook?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk18"
+  },
+  {
+    "question": "Am I eligible to use the social sharing buttons on Mozilla websites to share content on social media without my data being shared unless I click the relevant icon?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk18"
+  },
+  {
+    "question": "If I only use the web interface to access GitHub Services and don't use any features like pull requests or Codespaces, will GitHub still collect any Personal Data from me?",
+    "source_chunk": "GithubPrivacyStatement_Chunk5"
+  },
+  {
+    "question": "I prefer to use a specific Integrated Development Environment (IDE) to access GitHub Services. Will GitHub collect any Personal Data about my usage habits based on this preference?",
+    "source_chunk": "GithubPrivacyStatement_Chunk5"
+  },
+  {
+    "question": "If I create a private repository with my personal project, do I retain all rights to that content even though I'm using GitHub's services?",
+    "source_chunk": "GithubTermsOfService_Chunk3"
+  },
+  {
+    "question": "Am I required to grant GitHub any rights to the content I post if I only use their public discussion boards for project-related discussions?",
+    "source_chunk": "GithubTermsOfService_Chunk3"
+  },
+  {
+    "question": "Can I share my Steam account with my roommate for gaming purposes without violating the terms of service?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk6"
+  },
+  {
+    "question": "Am I eligible to request a refund for a purchased game if someone else used my Steam account credentials to make the purchase without my knowledge?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk6"
+  },
+  {
+    "question": "If my Samsung phone is still under warranty and has water damage, am I eligible for free repairs according to Samsung's terms?",
+    "source_chunk": "SamsungServiceTerms_Chunk1"
+  },
+  {
+    "question": "If my data on the device is encrypted, can Samsung still access it to make necessary repairs without my permission?",
+    "source_chunk": "SamsungServiceTerms_Chunk1"
+  },
+  {
+    "question": "If I received a washing machine that was incorrectly delivered and missing parts, am I eligible for a refund according to Daraz's assessment criteria?",
+    "source_chunk": "DarazReturnPolicy_Chunk9"
+  },
+  {
+    "question": "Is a device that has developed a fault after its return policy period still covered under the Seller or Brand Warranty, or do I need to contact them directly?",
+    "source_chunk": "DarazReturnPolicy_Chunk9"
+  },
+  {
+    "question": "If I bought a CD key from a third-party seller and tried to get a refund through Steam, would I be eligible for a refund?",
+    "source_chunk": "SteamRefundPolicy_Chunk10"
+  },
+  {
+    "question": "Am I still eligible for a refund on my game purchase if I was banned by VAC after purchasing it from Steam, but using a CD key bought from a third-party seller?",
+    "source_chunk": "SteamRefundPolicy_Chunk10"
+  },
+  {
+    "question": "If I bought an Apple Watch from the Edition collection and now want to return it, am I still eligible for a return since I've already worn it a bit and it's had some minor scratches on it?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk7"
+  },
+  {
+    "question": "Will I receive a refund if I return my Apple Watch from the Edition collection within 10 business days, assuming it meets the original condition requirements?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk7"
+  },
+  {
+    "question": "Can I get a warranty replacement for my iPhone's scratched front glass if I didn't buy it directly from Apple?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk179"
+  },
+  {
+    "question": "Am I eligible for warranty coverage if my iPhone's battery fails due to normal usage after a year of purchase?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk179"
+  },
+  {
+    "question": "If I purchased an Apple accessory and the battery has depleted over time, am I still eligible for warranty coverage?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk4"
+  },
+  {
+    "question": "If I accidentally dropped my Apple device and it's now broken, will it be covered under the warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk4"
+  },
+  {
+    "question": "Can I get a repair for my Samsung TV that's been out of warranty for over a year if I purchased it from an authorized retailer?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk15"
+  },
+  {
+    "question": "Is my Samsung smartphone covered under warranty if I bought it online and registered it within 30 days of purchase?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk15"
+  },
+  {
+    "question": "Can I return my Samsung phone for repair if I left the SIM card inside?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk13"
+  },
+  {
+    "question": "Am I eligible for warranty coverage if I forgot to remove the memory card from my Samsung device before sending it in for repair?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk13"
+  },
+  {
+    "question": "If I bought my Logitech mouse last month and it stopped working, can I still claim under the implied warranty for it being merchantable?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk6"
+  },
+  {
+    "question": "Am I eligible for the implied warranty on my Logitech keyboard if I purchased it in a jurisdiction that doesn't allow limitations on the duration of implied warranties?",
+    "source_chunk": "LogitechHardwareWarranty_Chunk6"
+  },
+  {
+    "question": "Can I unsubscribe from the marketing emails at any time through the footer of an email I receive?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk16"
+  },
+  {
+    "question": "If I want to manage my subscriptions to Mozilla's newsletters, am I able to do so through the Thunderbird website even if I don't use Thunderbird?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk16"
+  },
+  {
+    "question": "If I use a preview version of GitHub that doesn't display this Privacy Statement, am I still protected by the policies outlined in this document?",
+    "source_chunk": "GithubPrivacyStatement_Chunk1"
+  },
+  {
+    "question": "Can I expect the same privacy protections for my data if I use an application developed by a third party and not listed here?",
+    "source_chunk": "GithubPrivacyStatement_Chunk1"
+  },
+  {
+    "question": "If I include some code snippets from an open-source project in my project, can I use GitHub to host my project without needing additional permissions from the original authors?",
+    "source_chunk": "GithubTermsOfService_Chunk49"
+  },
+  {
+    "question": "Am I allowed to use a large portion of copyrighted text from a book as part of my project on GitHub without obtaining a license, given that the book was published in the last two years?",
+    "source_chunk": "GithubTermsOfService_Chunk49"
+  },
+  {
+    "question": "If Valve stops offering my favorite game's subscription service, am I eligible for a refund of the unused portion of my subscription fee?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk52"
+  },
+  {
+    "question": "Is it possible to receive a refund for the remaining balance in my Steam Wallet if Valve cancels my account due to a breach of the agreement?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk52"
+  },
+  {
+    "question": "Can I return a pair of shoes that I have already worn for an hour but haven't washed yet?",
+    "source_chunk": "DarazReturnPolicy_Chunk28"
+  },
+  {
+    "question": "Am I eligible to return a smartwatch that doesn't come with the warranty card, even though all other original documents are intact?",
+    "source_chunk": "DarazReturnPolicy_Chunk28"
+  },
+  {
+    "question": "If I buy a cosmetic item in a third-party game on Steam and then use it, would I still be eligible for a refund?",
+    "source_chunk": "SteamRefundPolicy_Chunk4"
+  },
+  {
+    "question": "If I purchased a game from Steam that includes in-game items, and the developer hasn't enabled refunds, can I get a refund if I don't like the items?",
+    "source_chunk": "SteamRefundPolicy_Chunk4"
+  },
+  {
+    "question": "If I received my ZEISS Optical Inserts last week, am I still eligible for a return under Apple's policy?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk5"
+  },
+  {
+    "question": "Will I be able to return my ZEISS Optical Inserts if they were purchased as a gift and I don't have the original receipt?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk5"
+  },
+  {
+    "question": "If I purchased an iPhone in the United States and my screen broke after one year, am I still eligible for a free replacement under this warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk209"
+  },
+  {
+    "question": "Can I take my iPhone to an authorized Apple reseller in Canada for repair if I live there and purchased the phone in that country, even though it's been more than two years since the purchase?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk209"
+  },
+  {
+    "question": "If my Apple accessory needs repairs and I want to use the mail-in service, am I eligible to have Apple cover the shipping costs?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk16"
+  },
+  {
+    "question": "Can I perform a do-it-yourself repair using new parts sent by Apple without having to provide a credit card for security, given my specific situation?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk16"
+  },
+  {
+    "question": "Can I get a replacement cartridge for my laser printer under warranty if it stops working after one year?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk10"
+  },
+  {
+    "question": "Am I eligible for a warranty on a 15 inch CRT monitor that I purchased two and a half years ago?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk10"
+  },
+  {
+    "question": "If my Samsung TV stops working because of a power outage during a severe storm, am I still eligible for a warranty repair under this policy?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk14"
+  },
+  {
+    "question": "Can I claim compensation for the time I lost while waiting for Samsung to repair my phone, which was delayed due to a factory strike, given that such delays are beyond their control?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk14"
+  },
+  {
+    "question": "Can I expect personalized product recommendations on Mozilla websites based on my previous interactions if I have cookies enabled in my browser?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk10"
+  },
+  {
+    "question": "Am I eligible to bypass password re-entry on Mozilla websites if I have signed in using cookies?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk10"
+  },
+  {
+    "question": "Can I use my favorite geolocation-enabled app on GitHub without my location being tracked?",
+    "source_chunk": "GithubPrivacyStatement_Chunk7"
+  },
+  {
+    "question": "Am I eligible to receive personalized ads based on my usage of GitHub's services if I haven't given my consent to non-essential cookies?",
+    "source_chunk": "GithubPrivacyStatement_Chunk7"
+  },
+  {
+    "question": "If I accidentally cause a security breach due to my mistake while using GitHub, am I responsible, and will GitHub help me defend myself in a legal case?",
+    "source_chunk": "GithubTermsOfService_Chunk75"
+  },
+  {
+    "question": "Can I sue GitHub if I disagree with their terms of service even though I am using their service?",
+    "source_chunk": "GithubTermsOfService_Chunk75"
+  },
+  {
+    "question": "If I discover that my subscription to Steam has been suspended due to an alleged copyright infringement, am I still eligible for a refund of any unused subscription fees?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk44"
+  },
+  {
+    "question": "If I purchase a game through Steam and later find out that the game infringes on someone else's intellectual property rights, will I be covered under any warranty against infringement?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk44"
+  },
+  {
+    "question": "If my new dining table arrived with some parts missing, am I eligible for a refund according to Daraz's return policy?",
+    "source_chunk": "DarazReturnPolicy_Chunk16"
+  },
+  {
+    "question": "Is a change of mind return possible for a recently purchased home decor item, like a new lamp?",
+    "source_chunk": "DarazReturnPolicy_Chunk16"
+  },
+  {
+    "question": "If I place an order online and later find out that I accidentally ordered too many items, am I eligible for a refund if Apple cancels my order?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk12"
+  },
+  {
+    "question": "I was charged for my order, but Apple canceled it after I placed it. Will I get a full refund of the amount I was charged?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk12"
+  },
+  {
+    "question": "If my iPhone stopped working after I watched the troubleshooting videos and tried all the suggested fixes, am I still eligible for warranty service?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk29"
+  },
+  {
+    "question": "Is my iPhone still covered under warranty if it malfunctioned two weeks ago, given that the online help resources didn't resolve the issue?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk29"
+  },
+  {
+    "question": "Can I get a warranty repair for my battery-powered speaker if it stops working after a year of正常使用？",
+    "source_chunk": "AppleAccessoryWarranty_Chunk14"
+  },
+  {
+    "question": "Am I eligible for a replacement if my Apple accessory got damaged because I accidentally spilled water on it?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk14"
+  },
+  {
+    "question": "If my Samsung TV stopped working because I accidentally plugged it into a power outlet that was too hot, would it be covered under warranty?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk6"
+  },
+  {
+    "question": "If my Samsung phone's battery stopped working after I used an unauthorized charger, would it still be covered under warranty?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk6"
+  },
+  {
+    "question": "If my TV stops working properly when connecting to my home network, am I still eligible for a warranty claim if Samsung provides a free software update that could fix the issue?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk6"
+  },
+  {
+    "question": "Can I rely on Samsung to cover a defect under the warranty if my washing machine's display keeps showing an error message that can be fixed by a free software update from Samsung?",
+    "source_chunk": "SamsungUkLimitedWarranty_Chunk6"
+  },
+  {
+    "question": "If I want to opt out of web analytics and still use all features of Mozilla's products, am I eligible to do so through my cookie settings?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk14"
+  },
+  {
+    "question": "Can I decline individual cookies for web optimization tools and still be able to use the full functionality of Google's services?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk14"
+  },
+  {
+    "question": "Can I expect GitHub to use my data to improve their services without my explicit consent if they believe it's in their legitimate interest?",
+    "source_chunk": "GithubPrivacyStatement_Chunk17"
+  },
+  {
+    "question": "Am I eligible for my personal data to be processed by GitHub when they need to comply with an applicable law to protect the safety of one of their users?",
+    "source_chunk": "GithubPrivacyStatement_Chunk17"
+  },
+  {
+    "question": "Can I transfer my account to another person if I move to a new city?",
+    "source_chunk": "GithubTermsOfService_Chunk79"
+  },
+  {
+    "question": "Am I eligible to use GitHub for commercial purposes without getting special permission?",
+    "source_chunk": "GithubTermsOfService_Chunk79"
+  },
+  {
+    "question": "If I want to cancel my subscription, under what circumstances can I do so without any penalties, given the terms mentioned in the Steam Subscriber Agreement? Can I cancel at any time, or are there specific conditions or time limits I need to be aware of?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk1"
+  },
+  {
+    "question": "As a new user, am I eligible to use the online conduct policies described in the Steam Subscriber Agreement for reporting cheating and automation activities, or are there certain requirements I need to meet first before I can do so?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk1"
+  },
+  {
+    "question": "Is a customer eligible for a refund if they received a defective motorcycle helmet from an Automotive & Motorcycles Accessories order?",
+    "source_chunk": "DarazReturnPolicy_Chunk24"
+  },
+  {
+    "question": "Will I get a refund if I ordered a set of wheels for my car but received only one wheel as the order was incomplete?",
+    "source_chunk": "DarazReturnPolicy_Chunk24"
+  },
+  {
+    "question": "Can I buy an Apple product online if I live in the United States?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk17"
+  },
+  {
+    "question": "Am I eligible for shipping if I try to order an Apple product from a location outside of Canada?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk17"
+  },
+  {
+    "question": "Can I get a warranty replacement for my iPhone's battery if it stops holding a charge after 3 years of正常使用？",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk199"
+  },
+  {
+    "question": "Is my iPhone still covered if I accidentally drop it into water and the screen gets scratched, given that the warranty doesn't cover damage from liquid contact or cosmetic damage？",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk199"
+  },
+  {
+    "question": "If I bought my Apple accessory in the USA and it's now broken, am I eligible for warranty service even though it's been over a year since I bought it?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk32"
+  },
+  {
+    "question": "If I originally purchased my Apple accessory in the UK and it's damaged due to gross negligence, would I still be eligible for warranty service?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk32"
+  },
+  {
+    "question": "Can I get a warranty repair if I bought my TV from a non-Samsung authorized retailer and later brought it to an official Samsung service center for repair?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk5"
+  },
+  {
+    "question": "Am I eligible for a warranty replacement if my refrigerator's compressor fails after 1 year of正常使用，但因磨损需要更换门把手是否在保修范围内？",
+    "source_chunk": "SamsungPakistanWarranty_Chunk5"
+  },
+  {
+    "question": "Can I request my donation details using the Data Subject Access Request portal even though I donated several years ago?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk21"
+  },
+  {
+    "question": "Is it possible for me to access my personal data if I made a one-time donation last month through Mozilla's website?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk21"
+  },
+  {
+    "question": "Can I expect my IP address to be logged when I contribute to a GitHub repository?",
+    "source_chunk": "GithubPrivacyStatement_Chunk8"
+  },
+  {
+    "question": "Am I eligible for performance data logging when using GitHub's issue tracking feature?",
+    "source_chunk": "GithubPrivacyStatement_Chunk8"
+  },
+  {
+    "question": "If I sign up for a free account, do I need to provide my real name during the signup process?",
+    "source_chunk": "GithubTermsOfService_Chunk18"
+  },
+  {
+    "question": "Am I required to provide a valid email address when signing up for a paid GitHub account?",
+    "source_chunk": "GithubTermsOfService_Chunk18"
+  },
+  {
+    "question": "If I purchase a game from the Steam marketplace, am I eligible to participate in the beta testing program for that game?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk4"
+  },
+  {
+    "question": "Is it covered under my subscription if I want to download and play a third-party game through Steam, even though it wasn't purchased directly from Steam's store?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk4"
+  },
+  {
+    "question": "If I bought a pair of women's underwear from a non-DarazMall seller overseas, can I still get a refund if I change my mind?",
+    "source_chunk": "DarazReturnPolicy_Chunk7"
+  },
+  {
+    "question": "If I received a watch that was damaged, do I have to keep it since it's considered non-returnable?",
+    "source_chunk": "DarazReturnPolicy_Chunk7"
+  },
+  {
+    "question": "If I return my iPhone from Bell Canada, will my wireless contract with Bell be automatically cancelled or do I need to contact them?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk4"
+  },
+  {
+    "question": "Is it covered under the refund policy if I want to return my Apple Watch and also cancel my Rogers wireless service at the same time?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk4"
+  },
+  {
+    "question": "If I bought my iPhone in the USA and need warranty service in another country, am I still eligible for service under this policy?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk221"
+  },
+  {
+    "question": "If my iPhone has been backed up regularly and I lose all my data due to a malfunction during warranty service, will Apple be responsible for any loss of software programs, data or other information?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk221"
+  },
+  {
+    "question": "If my Apple accessory malfunctions and I want a refund because the problem isn't a major one, am I eligible for a full refund or will I need to seek repairs first?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk27"
+  },
+  {
+    "question": "Will I receive a new, non-refurbished accessory when mine needs to be repaired, or could they give me one with refurbished parts?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk27"
+  },
+  {
+    "question": "Can I get a warranty repair if my TV was damaged during shipping but I didn't have it repaired at the designated service center?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk12"
+  },
+  {
+    "question": "Am I eligible for a warranty replacement if I bought my washing machine from a non-authorized Samsung dealer even though it stopped working after the warranty period started?",
+    "source_chunk": "SamsungPakistanWarranty_Chunk12"
+  },
+  {
+    "question": "If I configure my browser to send a 'Do Not Track' signal when visiting Mozilla websites, will they still track me for targeted ads?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk15"
+  },
+  {
+    "question": "Can I be sure that Mozilla won't track me for targeted ads even if I'm browsing through multiple third-party sites while using their services?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk15"
+  },
+  {
+    "question": "Can my data be shared with a company that I am considering purchasing from, during a corporate transaction?",
+    "source_chunk": "GithubPrivacyStatement_Chunk14"
+  },
+  {
+    "question": "If I have given my consent, can my data be shared with partners and resellers who offer consulting and support services?",
+    "source_chunk": "GithubPrivacyStatement_Chunk14"
+  },
+  {
+    "question": "Can I send a DMCA takedown notice for content on GitHub if I recently signed an exclusive license agreement for that content?",
+    "source_chunk": "GithubTermsOfService_Chunk41"
+  },
+  {
+    "question": "Am I eligible to receive a response from GitHub if I submit a takedown notice claiming fair use applies to the copyrighted material?",
+    "source_chunk": "GithubTermsOfService_Chunk41"
+  },
+  {
+    "question": "If my Steam account gets hacked and I have to reset my password, am I guaranteed to regain access to my account without any issues?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk46"
+  },
+  {
+    "question": "Can Valve guarantee that my subscription to Steam will never be interrupted due to software errors or viruses?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk46"
+  },
+  {
+    "question": "If I received a gaming console that doesn't turn on at all, am I eligible for a refund under Daraz's return policy?",
+    "source_chunk": "DarazReturnPolicy_Chunk10"
+  },
+  {
+    "question": "Is a refurbished laptop that I purchased eligible for a return if it turns out to be defective?",
+    "source_chunk": "DarazReturnPolicy_Chunk10"
+  },
+  {
+    "question": "If I purchase a product from an Apple Retail Store in British Columbia, am I eligible for the same refund policy as Quebec customers?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk1"
+  },
+  {
+    "question": "Will I be able to return my product within 14 days if I bought it from the Apple Online Store?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk1"
+  },
+  {
+    "question": "Can I get a warranty claim for my iPhone if I accidentally dropped it and it got damaged, since it fell outside the recommended height for safe use?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk220"
+  },
+  {
+    "question": "Am I eligible for a warranty repair if I had my iPhone upgraded by a friend who is not an Apple Authorized Service Provider?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk220"
+  },
+  {
+    "question": "If I buy an Apple accessory in the UK and it turns out to be defective, am I eligible to claim a warranty under the Sale of Goods Act 1979?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk28"
+  },
+  {
+    "question": "Is a product purchased in Ireland from an Apple store covered under the Sale of Goods and Supply of Services Act, 1980 if it later proves to be defective?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk28"
+  },
+  {
+    "question": "If I sign up for a petition through a Mozilla webpage, am I still eligible to receive promotional emails from Campaign Monitor and Braze?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk9"
+  },
+  {
+    "question": "Can I opt-out of the data collection for the product or policy campaigns hosted on Mozilla's webpages, even if I continue to visit other parts of the website?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk9"
+  },
+  {
+    "question": "Can I appeal a decision if my data privacy rights request is denied by GitHub while living in Virginia?",
+    "source_chunk": "GithubPrivacyStatement_Chunk53"
+  },
+  {
+    "question": "Am I eligible to opt out of profiling if I reside in Connecticut and believe GitHub engages in such practices?",
+    "source_chunk": "GithubPrivacyStatement_Chunk53"
+  },
+  {
+    "question": "If I use GitHub Copilot to write code, can I expect my code to be used to improve the AI models even if I don't explicitly give permission?",
+    "source_chunk": "GithubTermsOfService_Chunk6"
+  },
+  {
+    "question": "Am I eligible to use the AI features in GitHub Copilot if I'm a contributor to an open-source project hosted on GitHub?",
+    "source_chunk": "GithubTermsOfService_Chunk6"
+  },
+  {
+    "question": "If I moved from Russia to the United States last month, am I still eligible to use the court in Washington for disputes under my Steam Subscriber Agreement?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk54"
+  },
+  {
+    "question": "I'm a consumer living in the UK, but I recently spent six months working in Germany. Am I still eligible to seek a remedy under the law of the country where I have my habitual residence according to the Steam Subscriber Agreement?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk54"
+  },
+  {
+    "question": "If I received a TV that doesn't turn on, am I eligible to return it under the Daraz return policy?",
+    "source_chunk": "DarazReturnPolicy_Chunk1"
+  },
+  {
+    "question": "Is a pair of shoes I bought from Daraz Mall still covered by the authenticity guarantee if I purchased them more than 14 days ago?",
+    "source_chunk": "DarazReturnPolicy_Chunk1"
+  },
+  {
+    "question": "Can I use my financing payment method to have an item picked up in-store instead of shipping it to me?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk14"
+  },
+  {
+    "question": "If I forget to pick up my order, will Apple still hold it for me or will they cancel it?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk14"
+  },
+  {
+    "question": "If I bought an iPhone in the United States and now live in Canada, can I still get a free replacement part under warranty if my device needs one?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk227"
+  },
+  {
+    "question": "If I attempt to fix a broken screen myself and then need help installing the new part, am I responsible for any labor costs incurred?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk227"
+  },
+  {
+    "question": "If I bought an Apple accessory in Australia and it stops working within the first year, am I eligible for a free repair or replacement under this warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk82"
+  },
+  {
+    "question": "As a resident of Quebec, if I purchase an Apple accessory and it malfunctions, will I be covered under the local consumer protection laws or does this warranty apply?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk82"
+  },
+  {
+    "question": "If I create a profile on people.mozilla.org, will my information be visible to both Mozilla employees and contributors?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk5"
+  },
+  {
+    "question": "Will my posts and replies on Mozilla websites be accessible to other community members if I don't create a profile on people.mozilla.org?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk5"
+  },
+  {
+    "question": "Can I access my private repository if I revoke my consent for data processing?",
+    "source_chunk": "GithubPrivacyStatement_Chunk18"
+  },
+  {
+    "question": "Am I still allowed to access my private repository if my interests are overridden by my data protection rights?",
+    "source_chunk": "GithubPrivacyStatement_Chunk18"
+  },
+  {
+    "question": "If I join a beta preview for a new GitHub feature, can I expect ongoing support from GitHub's support team while the feature is still in beta?",
+    "source_chunk": "GithubTermsOfService_Chunk53"
+  },
+  {
+    "question": "Am I required to keep the confidential information I receive during a GitHub beta preview confidential even after the preview ends?",
+    "source_chunk": "GithubTermsOfService_Chunk53"
+  },
+  {
+    "question": "Can I deposit $1,500 into my Steam Wallet tomorrow and then add another $1,000 the day after?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk22"
+  },
+  {
+    "question": "Is it possible for me to have $1,800 in my Steam Wallet and spend $800 in one day without hitting the daily limit?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk22"
+  },
+  {
+    "question": "If I ordered an Any 3 Bundle and only want to return one item out of the three, am I eligible for a partial refund?",
+    "source_chunk": "DarazReturnPolicy_Chunk21"
+  },
+  {
+    "question": "If I received my Any 3 Bundle 15 days ago and now regret my purchase, can I still raise a return request?",
+    "source_chunk": "DarazReturnPolicy_Chunk21"
+  },
+  {
+    "question": "If I pay for my Apple Canada order using my international Visa card, will the exchange rate fluctuations affect the final amount I need to pay back home?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk11"
+  },
+  {
+    "question": "Am I eligible to incur foreign conversion charges when I use my MasterCard to buy an Apple product in Canada?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk11"
+  },
+  {
+    "question": "If I bought an Apple iPhone in Brazil, would I be eligible for the warranty services described at Av. Cidade Jardim 400, 2 Andar, São Paulo, SP Brasil 01454-901?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk245"
+  },
+  {
+    "question": "Am I eligible for warranty support from Apple Operations Mexico, given that my device was purchased in Mexico City?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk245"
+  },
+  {
+    "question": "Can I get a refund if my iPhone's screen breaks after a year of purchase?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk9"
+  },
+  {
+    "question": "Am I eligible for a replacement if my Apple Watch stops working properly after being repaired multiple times under this warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk9"
+  },
+  {
+    "question": "Can I expect Mozilla to track my usage of their websites even if I have disabled cookies in my browser settings?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk11"
+  },
+  {
+    "question": "Am I eligible for Mozilla to use my IP address and device information to understand how users engage with their services, if I have opted out of all other forms of tracking?",
+    "source_chunk": "MozillaWebsitesCookiesNotice_Chunk11"
+  },
+  {
+    "question": "If I use a third-party extension on GitHub to manage my projects, will the data about my collaborators be shared with the extension provider?",
+    "source_chunk": "GithubPrivacyStatement_Chunk4"
+  },
+  {
+    "question": "Am I eligible for any data protection measures when I click on a reference link within GitHub that leads to an external website?",
+    "source_chunk": "GithubPrivacyStatement_Chunk4"
+  },
+  {
+    "question": "If I am 12 years old but my country's minimum age requirement is 14, can I still use GitHub?",
+    "source_chunk": "GithubTermsOfService_Chunk20"
+  },
+  {
+    "question": "I am part of a paid organization with a subscription that allows access for 5 users. Can I share my login with another team member?",
+    "source_chunk": "GithubTermsOfService_Chunk20"
+  },
+  {
+    "question": "Can I cancel my account and avoid paying any outstanding fees if I settle them later?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk21"
+  },
+  {
+    "question": "If I let my friend borrow my account and they make some purchases, am I still responsible for those charges even after I cancel my account?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk21"
+  },
+  {
+    "question": "If my new smartwatch doesn't work at all after receiving it, am I eligible for a refund?",
+    "source_chunk": "DarazReturnPolicy_Chunk14"
+  },
+  {
+    "question": "Will I be able to get a refund for my like new treadmill if I changed my mind about buying it?",
+    "source_chunk": "DarazReturnPolicy_Chunk14"
+  },
+  {
+    "question": "Can I return my ZEISS Optical Inserts Readers if I received them 16 days ago?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk6"
+  },
+  {
+    "question": "Am I eligible to return my ZEISS Optical Inserts Readers if I have them signed into my Apple account?",
+    "source_chunk": "AppleCanadaSalesRefundPolicy_Chunk6"
+  },
+  {
+    "question": "Can I expect Apple to reinstall my custom apps after they perform a system software update during the warranty period?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk27"
+  },
+  {
+    "question": "Am I eligible for assistance in recovering and reinstalling my third-party games if they stop working after Apple installs a new system software version during the warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk27"
+  },
+  {
+    "question": "If I purchased an Apple accessory in Australia and need service in a country where there's no Apple Retail Store or AASP, am I still eligible for warranty service? Would I have to pay any additional fees for shipping and handling?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk35"
+  },
+  {
+    "question": "I recently bought an Apple accessory outside of my home country, and now I need repairs. Will Apple use parts from a different country for the repair, and can I expect the repaired part to meet local standards?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk35"
+  },
+  {
+    "question": "If I disable the non-essential cookies on the Enterprise Marketing Pages, will my ads become more relevant?",
+    "source_chunk": "GithubPrivacyStatement_Chunk31"
+  },
+  {
+    "question": "Can I still receive targeted emails from GitHub if they use a pixel tag to track my email opens and IP address?",
+    "source_chunk": "GithubPrivacyStatement_Chunk31"
+  },
+  {
+    "question": "Can I use GitHub if I am 12 years old?",
+    "source_chunk": "GithubTermsOfService_Chunk16"
+  },
+  {
+    "question": "Am I allowed to have two free GitHub accounts?",
+    "source_chunk": "GithubTermsOfService_Chunk16"
+  },
+  {
+    "question": "If I use the Steam Community Market to sell a subscription item, am I eligible to keep all the money from the sale without any fees being charged by Valve?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk24"
+  },
+  {
+    "question": "Can I continue to use the Steam Trading functionality to exchange virtual items if Valve decides to increase the transaction fees, and how much notice will I receive about such a change?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk24"
+  },
+  {
+    "question": "Can I return my new smartphone that has some minor scratches on it if it still functions properly and I've been careful with it?",
+    "source_chunk": "DarazReturnPolicy_Chunk15"
+  },
+  {
+    "question": "Am I eligible for the warranty if I used a non-original charger that came with the item but didn't notice until after I purchased it?",
+    "source_chunk": "DarazReturnPolicy_Chunk15"
+  },
+  {
+    "question": "If I bought an Apple iPhone last month and now it has a hidden defect that wasn't noticeable at first, am I still eligible for repair or replacement under the warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk239"
+  },
+  {
+    "question": "If I purchased my iPhone from a non-Apple authorized reseller, can I still take it to an Apple store for a repair or replacement under the warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk239"
+  },
+  {
+    "question": "Can I receive a free replacement part if my Apple accessory is not working and I don't have my credit card handy for the initial authorization process?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk24"
+  },
+  {
+    "question": "Am I eligible for DIY parts service if I live in a country where there are no Apple Retail Stores or AASPs nearby?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk24"
+  },
+  {
+    "question": "If I visit the GitHub Enterprise Marketing Pages and want to disable non-essential cookies, am I able to do so directly from the page, or do I need to click a separate link?",
+    "source_chunk": "GithubPrivacyStatement_Chunk39"
+  },
+  {
+    "question": "Can I manage non-essential cookies on the GitHub Enterprise Marketing Pages through a cookie consent banner, and if so, what specific actions can I take regarding these cookies?",
+    "source_chunk": "GithubPrivacyStatement_Chunk39"
+  },
+  {
+    "question": "If I contribute code to a repository using GitHub Copilot, am I eligible to receive any generated code that Copilot suggests as Output?",
+    "source_chunk": "GithubTermsOfService_Chunk13"
+  },
+  {
+    "question": "Is my company, which is not listed as a direct or indirect affiliate of GitHub, eligible to use the Beta Previews for testing purposes?",
+    "source_chunk": "GithubTermsOfService_Chunk13"
+  },
+  {
+    "question": "If I create a workshop contribution with my friend, am I required to get their permission to submit it to the platform?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk42"
+  },
+  {
+    "question": "As an Australian subscriber, can I expect the same disclaimers and limitations on liability as a non-Australian subscriber?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk42"
+  },
+  {
+    "question": "Can I get a replacement for my scratched iPhone screen under this warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk160"
+  },
+  {
+    "question": "Am I eligible for warranty coverage if I used my iPhone with a third-party charger?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk160"
+  },
+  {
+    "question": "Can I get a refund if my headphones stop playing sound after just a week of purchase?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk65"
+  },
+  {
+    "question": "Am I eligible for repairs if my smartwatch's battery stops holding a charge after several years of use?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk65"
+  },
+  {
+    "question": "Can I use my preferred theme on GitHub without allowing them to track my interactions with the site?",
+    "source_chunk": "GithubPrivacyStatement_Chunk34"
+  },
+  {
+    "question": "Am I eligible for targeted advertising from GitHub's partners when I visit resources.github.com?",
+    "source_chunk": "GithubPrivacyStatement_Chunk34"
+  },
+  {
+    "question": "If I cancel my GitHub account, will all my repositories and profile information be deleted within 90 days even if I have contributed code to others' repositories?",
+    "source_chunk": "GithubTermsOfService_Chunk68"
+  },
+  {
+    "question": "Am I eligible to request a copy of my repository contents from GitHub after I cancel my account, and how long do I have to make this request?",
+    "source_chunk": "GithubTermsOfService_Chunk68"
+  },
+  {
+    "question": "If I purchase a Subscription from a Valve-authorized reseller, can I contact them directly with any issues related to the Product Key, or should I contact Steam support instead?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk27"
+  },
+  {
+    "question": "Am I eligible to receive further instructions about activating my Subscription via a Valve-authorized reseller if I buy it from them?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk27"
+  },
+  {
+    "question": "Can I get a warranty replacement for my iPhone's scratched screen if I bought it from a third-party retailer?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk219"
+  },
+  {
+    "question": "Am I eligible for warranty coverage if I used my iPhone to charge another device and now it won't turn on?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk219"
+  },
+  {
+    "question": "If I bought a keyboard in Germany and it stopped working within the first year, am I eligible for warranty service under Apple's Accessory Warranty in the EEA and Switzerland?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk62"
+  },
+  {
+    "question": "I purchased my keyboard in France and it needs repair. Can I use the mail-in service option if Apple determines my product is eligible for it?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk62"
+  },
+  {
+    "question": "If I want to correct my GitHub profile information, am I eligible to do so by submitting a request via email to privacy[at]github[dot]com?",
+    "source_chunk": "GithubPrivacyStatement_Chunk47"
+  },
+  {
+    "question": "Can I use my cousin as an authorized agent to submit a request for deleting my account from GitHub, and what documentation should we provide?",
+    "source_chunk": "GithubPrivacyStatement_Chunk47"
+  },
+  {
+    "question": "If I sign up for a free trial that includes a certain number of commits per month, but then exceed that number, will I have to pay for the extra commits?",
+    "source_chunk": "GithubTermsOfService_Chunk62"
+  },
+  {
+    "question": "Am I eligible to pay for GitHub Actions based on usage if my current plan only includes a limited number of actions for free?",
+    "source_chunk": "GithubTermsOfService_Chunk62"
+  },
+  {
+    "question": "If I sign up for a monthly subscription to play a game on Steam, am I required to keep my credit card details updated with Valve even if I change my billing address?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk19"
+  },
+  {
+    "question": "Can I cancel a recurring payment subscription for a game I no longer want to play without notifying Valve about the change in my payment method?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk19"
+  },
+  {
+    "question": "Can I still get a warranty claim if my iPhone got damaged when I was playing a video game and it overheated?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk117"
+  },
+  {
+    "question": "Am I eligible for warranty service if I upgraded my iPhone's RAM using a non-AASP service provider?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk117"
+  },
+  {
+    "question": "If I bought my Apple earbuds from a third-party retailer, am I still eligible to claim a defect under the Apple One-Year Limited Warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk29"
+  },
+  {
+    "question": "Is my Apple tablet covered under the Apple One-Year Limited Warranty if I purchased it online through a reputable third-party seller within the last year?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk29"
+  },
+  {
+    "question": "Can I expect my payment card information to be disclosed to third parties if I use GitHub?",
+    "source_chunk": "GithubPrivacyStatement_Chunk48"
+  },
+  {
+    "question": "Am I eligible for my geolocation data to be shared with third parties if I only interact with GitHub through their website and not through any mobile applications?",
+    "source_chunk": "GithubPrivacyStatement_Chunk48"
+  },
+  {
+    "question": "Can I use the CSS code from a GitHub project I found for my own website without asking for permission?",
+    "source_chunk": "GithubTermsOfService_Chunk43"
+  },
+  {
+    "question": "Is it allowed to reuse the visual design elements from GitHub's website in my presentation without getting written permission?",
+    "source_chunk": "GithubTermsOfService_Chunk43"
+  },
+  {
+    "question": "If I find and report a bug in the beta version of a game, am I guaranteed to receive a reward or recognition from Valve?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk11"
+  },
+  {
+    "question": "Can I install and use the beta software on my gaming laptop even though it doesn't meet the minimum system requirements listed by Valve?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk11"
+  },
+  {
+    "question": "If my iPhone breaks while I'm on vacation in Europe, am I eligible for carry-in service at an Apple store there? What if the nearest Apple store is closed on weekends?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk225"
+  },
+  {
+    "question": "Is my iPhone eligible for mail-in service if Apple determines it needs a camera repair, and I currently live in a remote area with no nearby Apple service provider?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk225"
+  },
+  {
+    "question": "If I purchased my Apple accessory in the USA and it's still within the one-year period since purchase, am I eligible for the Apple One-Year Limited Warranty even though I accidentally spilled coffee on it?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk78"
+  },
+  {
+    "question": "If I bought my Apple accessory in the UK and it's been over a year since purchase, am I eligible for the Apple One-Year Limited Warranty if it stops working due to normal wear and tear?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk78"
+  },
+  {
+    "question": "Can I request my personal data be deleted from GitHub's systems if I no longer use their services?",
+    "source_chunk": "GithubPrivacyStatement_Chunk11"
+  },
+  {
+    "question": "Am I eligible for personalized experience and recommendations on GitHub if I only occasionally use their platform for specific projects?",
+    "source_chunk": "GithubPrivacyStatement_Chunk11"
+  },
+  {
+    "question": "If I contribute to an open-source project hosted on GitHub, am I considered a user of GitHub's services for the purposes of these terms?",
+    "source_chunk": "GithubTermsOfService_Chunk15"
+  },
+  {
+    "question": "Can I use GitHub's educational resources, like those found on education.github.com, while being off-campus, given that these terms cover websites owned by GitHub?",
+    "source_chunk": "GithubTermsOfService_Chunk15"
+  },
+  {
+    "question": "If I upload a lot of User Generated Content to Steam, am I giving Valve unlimited rights to use and store it without needing to ask me again?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk37"
+  },
+  {
+    "question": "Can I expect to be compensated by Valve for the exposure my User Generated Content receives when I upload it through the Steam interfaces and tools?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk37"
+  },
+  {
+    "question": "If I accidentally erase my iPhone's backup before taking it to Apple for warranty service, am I still eligible to have the warranty service performed without any loss of data?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk181"
+  },
+  {
+    "question": "I recently bought a new iPhone and installed some third-party apps. After the warranty service, will these apps still work properly, or will I need to reinstall them?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk181"
+  },
+  {
+    "question": "If I purchase an Apple accessory in Germany and need to get it repaired, can I take it to an Apple store in France for service under the warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk6"
+  },
+  {
+    "question": "Am I eligible for do-it-yourself (DIY) parts service if I want to repair my Apple product myself, given that I'm located in Switzerland?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk6"
+  },
+  {
+    "question": "Can I expect personalized support based on my usage patterns if I only use GitHub for private projects and not publicly?",
+    "source_chunk": "GithubPrivacyStatement_Chunk46"
+  },
+  {
+    "question": "Am I eligible to receive targeted support from GitHub's accessibility team if I provide them with my contact information during a job interview but don't interact with their services otherwise?",
+    "source_chunk": "GithubPrivacyStatement_Chunk46"
+  },
+  {
+    "question": "Can I cancel my subscription and still keep the services I've already paid for if I fail to pay the next invoice on time?",
+    "source_chunk": "GithubTermsOfService_Chunk63"
+  },
+  {
+    "question": "Am I required to pay taxes on my subscription fees, and if so, which taxes are included?",
+    "source_chunk": "GithubTermsOfService_Chunk63"
+  },
+  {
+    "question": "If I am an Australian subscriber and I encounter issues with my subscription, am I entitled to a refund under the Australian Consumer Law even though Section 7 of the Steam Subscriber Agreement applies to me?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk43"
+  },
+  {
+    "question": "As a New Zealand subscriber, if my subscription software fails and a repair cannot be provided, am I guaranteed a refund according to the New Zealand Consumer Guarantees Act 1993, despite the terms in Section 7 of the Steam Subscriber Agreement?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk43"
+  },
+  {
+    "question": "If I bought an Apple iPhone in Australia, would I be eligible for the warranty through the Apple MEFZCO Dubai Branch?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk153"
+  },
+  {
+    "question": "Is my iPhone purchased in Vanuatu covered under the Apple MEFZCO Dubai Branch warranty program, even though it's not explicitly listed as one of the countries?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk153"
+  },
+  {
+    "question": "If I bought a Beats headphones from a local electronics store and they stopped working after six months, can I still get them repaired under the warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk68"
+  },
+  {
+    "question": "I recently dropped my iPhone case and now the screen isn't working properly. Does this fall under the warranty since the damage was caused by an accident?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk68"
+  },
+  {
+    "question": "If I frequently contribute to open-source projects on GitHub, will the ads I see on social media be related to those projects?",
+    "source_chunk": "GithubPrivacyStatement_Chunk37"
+  },
+  {
+    "question": "Can third parties use my activity on GitHub to improve their own products even though I don't visit their websites directly?",
+    "source_chunk": "GithubPrivacyStatement_Chunk37"
+  },
+  {
+    "question": "If I accidentally delete important files while using GitHub and lose critical data, am I eligible for compensation under the terms of service?",
+    "source_chunk": "GithubTermsOfService_Chunk74"
+  },
+  {
+    "question": "Am I eligible for compensation if the GitHub service is temporarily unavailable due to a third-party attack, given the limitation of liability clause?",
+    "source_chunk": "GithubTermsOfService_Chunk74"
+  },
+  {
+    "question": "If I purchase a subscription through the Steam Marketplace, can I resell it to someone else without Steam's permission?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk25"
+  },
+  {
+    "question": "What happens if I accidentally transfer my subscription to another account due to a Steam glitch, will Valve still consider it valid?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk25"
+  },
+  {
+    "question": "If I accidentally lose my iPhone while it's under warranty and take it to the repair center, will they still delete the contents and reformat the storage media even though I didn't plan to seek warranty service?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk244"
+  },
+  {
+    "question": "If I have a third-party app installed on my iPhone that isn't compatible with the latest system software update during a warranty service, am I responsible for reinstalling the app and all other software programs after the repair?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk244"
+  },
+  {
+    "question": "If I bought an Apple accessory in Australia and it stops working within the first year, am I eligible for a repair or a replacement under this warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk74"
+  },
+  {
+    "question": "If I purchased a product in Ireland and it's now two years old and still has a defect, can I still get it repaired or replaced according to the consumer law protections mentioned here?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk74"
+  },
+  {
+    "question": "If I live in the European Union and use GitHub to store my personal project data, am I eligible for the protections offered by the EU-U.S. Data Privacy Framework?",
+    "source_chunk": "GithubPrivacyStatement_Chunk22"
+  },
+  {
+    "question": "As a user based in Switzerland using GitHub for my open-source contributions, will my personal data be processed according to the Swiss-U.S. Data Privacy Framework Principles?",
+    "source_chunk": "GithubPrivacyStatement_Chunk22"
+  },
+  {
+    "question": "If I post a project on GitHub and later want to license it differently, am I allowed to do that without removing it from GitHub?",
+    "source_chunk": "GithubTermsOfService_Chunk27"
+  },
+  {
+    "question": "Will my personal account be closed if I post content that violates GitHub's terms of service?",
+    "source_chunk": "GithubTermsOfService_Chunk27"
+  },
+  {
+    "question": "If I create a fan art based on a character from a game I purchased on Steam, am I allowed to sell it online without violating Valve's copyright?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk16"
+  },
+  {
+    "question": "If I stream my gameplay of a game I bought on Steam, can I use background music that I have the license for, or do I need to stick to music from the game itself?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk16"
+  },
+  {
+    "question": "If I purchased an Apple iPhone in the United States and my phone has a manufacturing defect, am I eligible for warranty coverage under this policy?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk35"
+  },
+  {
+    "question": "If I bought an Apple iPhone from a third-party reseller and had it serviced by an authorized Apple dealer, can I still claim the limited warranty as described in this passage?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk35"
+  },
+  {
+    "question": "Can I get a warranty replacement for my Apple charger that stopped working after a year due to a manufacturing defect?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk31"
+  },
+  {
+    "question": "Am I eligible for a warranty repair if my Apple earbuds were damaged when I accidentally dropped them in water?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk31"
+  },
+  {
+    "question": "If I moved to a country with specific privacy laws after joining GitHub, am I still eligible to request access to the data collected about me?",
+    "source_chunk": "GithubPrivacyStatement_Chunk19"
+  },
+  {
+    "question": "Is it possible for me to ask GitHub to stop processing my personal data for direct marketing purposes even though they have my consent, given that I no longer want to receive such communications?",
+    "source_chunk": "GithubPrivacyStatement_Chunk19"
+  },
+  {
+    "question": "If I have a GitHub Customer Agreement for my company's account, am I still subject to the general terms regarding AI Features and data use when using the service?",
+    "source_chunk": "GithubTermsOfService_Chunk48"
+  },
+  {
+    "question": "Can I use the training and data-use provisions in Section J.3 for an AI project I'm working on for my university, since we don't have a volume licensing agreement?",
+    "source_chunk": "GithubTermsOfService_Chunk48"
+  },
+  {
+    "question": "If I'm found to be using cheats in an online multiplayer game hosted by another platform, will Valve share my history with that platform even though I only play during weekends?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk34"
+  },
+  {
+    "question": "Am I eligible to keep my Steam account active if I occasionally use automation tools to speed up certain processes in games, as long as I don't use them to gain unfair advantages?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk34"
+  },
+  {
+    "question": "Can I get a warranty claim for my iPhone's screen that got cracked after accidentally dropping it into a puddle, considering the warranty doesn't cover cosmetic damage unless there's a defect in materials or workmanship?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk23"
+  },
+  {
+    "question": "Am I eligible for a warranty repair for my iPhone's battery, which stopped holding a charge after a few months of regular use, given that the warranty only covers defects in materials or workmanship?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk23"
+  },
+  {
+    "question": "If my HT201232 accessory fails and I want a replacement, am I eligible for a new one if the failure is not considered of substantial character?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk47"
+  },
+  {
+    "question": "If my HT201232 accessory needs repair and it gets replaced with a refurbished unit instead, will I still be eligible for a full repair service later?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk47"
+  },
+  {
+    "question": "If my company uses GitHub and commits to implementing the DPF Principles but later fails to do so, am I eligible to report this to the FTC for them to take action against my company?",
+    "source_chunk": "GithubPrivacyStatement_Chunk24"
+  },
+  {
+    "question": "Will the FTC take action against my organization if we use GitHub and it is found that we have not adhered to the DPF Principles, even though we made a commitment to do so?",
+    "source_chunk": "GithubPrivacyStatement_Chunk24"
+  },
+  {
+    "question": "Can I rely on GitHub's support team to fix an issue over the phone?",
+    "source_chunk": "GithubTermsOfService_Chunk73"
+  },
+  {
+    "question": "Am I guaranteed that the software I download from GitHub will be free from any viruses or other harmful components?",
+    "source_chunk": "GithubTermsOfService_Chunk73"
+  },
+  {
+    "question": "If I order multiple packages of Hardware from Steam, will each package be considered a separate contract and can I cancel just one of them?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk9"
+  },
+  {
+    "question": "Does the ownership of the Hardware transfer to me as soon as it's delivered, or do I need to pay in full first?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk9"
+  },
+  {
+    "question": "If I bought an iPhone last month and it has a hidden defect, am I still eligible for warranty coverage given that some states do not allow limitations on how long an implied warranty may last?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk114"
+  },
+  {
+    "question": "Can I get a replacement for my iPhone screen if it was damaged in a way that doesn't meet the specific conditions described in the warranty, even though I bought it within the warranty period?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk114"
+  },
+  {
+    "question": "Can I get a replacement for my Apple earbuds if they stop playing sound after one year, assuming they were bought from a third-party retailer?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk20"
+  },
+  {
+    "question": "Am I eligible for a refund if my Apple charger stops working properly within the first year, given that it was purchased online from an authorized reseller?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk20"
+  },
+  {
+    "question": "Can I be sure my personal information will be protected by GitHub's security measures while my account is inactive?",
+    "source_chunk": "GithubPrivacyStatement_Chunk25"
+  },
+  {
+    "question": "Am I eligible for my personal data to be retained by GitHub after I close my account, considering the company needs to keep some information for legal reasons?",
+    "source_chunk": "GithubPrivacyStatement_Chunk25"
+  },
+  {
+    "question": "Can I share a private repository with a specific group of people outside my organization without losing the confidentiality protection for its contents?",
+    "source_chunk": "GithubTermsOfService_Chunk38"
+  },
+  {
+    "question": "Am I eligible for the same level of confidentiality protection for the contents of my private repositories as GitHub's own confidential information?",
+    "source_chunk": "GithubTermsOfService_Chunk38"
+  },
+  {
+    "question": "Can I use the beta software on my main gaming PC where all my important games and save files are located without creating a backup first?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk12"
+  },
+  {
+    "question": "Am I allowed to use the beta software for daily tasks on my work computer since the software is meant for testing purposes?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk12"
+  },
+  {
+    "question": "If my iPhone's screen is cracked and I want to replace it using DIY parts service, do I need to provide a credit card for the replacement and shipping costs? Can I still use DIY parts service if I cannot provide a credit card?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk13"
+  },
+  {
+    "question": "Am I eligible for DIY parts service if my iPhone needs a battery replacement, but I live in an area where such service is not available according to the instructions provided by Apple?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk13"
+  },
+  {
+    "question": "If I accidentally lost the original box and receipt for my Apple accessory but still have the original credit card used for purchase, can I still get a DIY parts service without having to pay for the replacement part?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk34"
+  },
+  {
+    "question": "Am I eligible for free replacement parts if I have an Apple One membership and need to replace a damaged battery, but don't want to return the old one?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk34"
+  },
+  {
+    "question": "If I'm a 17-year-old registered user on GitHub and I want to remove some content I posted publicly, am I eligible to do so according to California Business and Professions Code Section 22581?",
+    "source_chunk": "GithubPrivacyStatement_Chunk51"
+  },
+  {
+    "question": "I'm an 18-year-old registered user of GitHub and I posted some content publicly. Can I request for it to be removed under California's privacy laws?",
+    "source_chunk": "GithubPrivacyStatement_Chunk51"
+  },
+  {
+    "question": "If I join an organization on GitHub, am I still bound by GitHub's terms of service or do I need to follow the organization's terms as well?",
+    "source_chunk": "GithubTermsOfService_Chunk24"
+  },
+  {
+    "question": "If I use GitHub to authenticate to another service, do I need to agree to that service's terms of service as well, or are only GitHub's terms applicable?",
+    "source_chunk": "GithubTermsOfService_Chunk24"
+  },
+  {
+    "question": "If I purchase a subscription through a third-party seller on Steam, am I still contracting with Valve, and what about if I use a subscription marketplace?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk3"
+  },
+  {
+    "question": "Can I contract directly with other Steam subscribers when making transactions for subscriptions, or is it always with Valve?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk3"
+  },
+  {
+    "question": "Can I still get my iPhone repaired under warranty if I've already lost the original receipt but have the purchase date from the Apple store app on my phone?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk201"
+  },
+  {
+    "question": "Am I eligible for a full warranty service if I've removed all personal data and disabled security passwords before bringing my iPhone for repair, but haven't made a backup of the contents?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk201"
+  },
+  {
+    "question": "If I buy an Apple accessory in the UK and it turns out to be defective, am I eligible for any warranty coverage beyond what's provided by Apple under their standard warranty policy?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk11"
+  },
+  {
+    "question": "I live in Quebec and recently bought an Apple accessory there. Will the standard Apple warranty cover defects, given that Quebec has its own consumer protection laws?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk11"
+  },
+  {
+    "question": "Can I expect personalized features and recommendations even if I rarely use GitHub's mobile app?",
+    "source_chunk": "GithubPrivacyStatement_Chunk10"
+  },
+  {
+    "question": "Am I eligible to receive updates and notifications about new features and offers even though I primarily use GitHub through my web browser?",
+    "source_chunk": "GithubPrivacyStatement_Chunk10"
+  },
+  {
+    "question": "If I find a typo in the GitHub Terms of Service and report it, will my account be notified about future changes to the terms?",
+    "source_chunk": "GithubTermsOfService_Chunk76"
+  },
+  {
+    "question": "If there's a price increase for GitHub services, how much notice will I get before the change takes effect?",
+    "source_chunk": "GithubTermsOfService_Chunk76"
+  },
+  {
+    "question": "Can I use the Valve Dedicated Server Software on my home computer and my gaming laptop simultaneously if they are in different locations?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk15"
+  },
+  {
+    "question": "Am I eligible to host online multiplayer games if I have a slow internet connection and limited bandwidth available?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk15"
+  },
+  {
+    "question": "If I need to submit my Apple iPhone for warranty service due to a hard drive failure, can I keep my backup data on the storage media if I've already backed up to an external drive?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk95"
+  },
+  {
+    "question": "Am I still covered under the warranty if I accidentally delete important files before submitting my Apple Watch for warranty service and the storage media gets reformatted during the repair?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk95"
+  },
+  {
+    "question": "If I bought my Apple accessory in the United States, can I still get warranty service if I moved to Europe and lost my proof of purchase?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk70"
+  },
+  {
+    "question": "If I purchased my Apple accessory outside the U.S., is it possible to still receive mail-in service for a warranty claim, and who should I contact to arrange for the necessary packaging and shipping?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk70"
+  },
+  {
+    "question": "Can I expect an email notification if there are significant changes to my privacy settings on GitHub?",
+    "source_chunk": "GithubPrivacyStatement_Chunk28"
+  },
+  {
+    "question": "If I change my primary email address in my GitHub account settings, will I still receive notifications about updates to the privacy statement?",
+    "source_chunk": "GithubPrivacyStatement_Chunk28"
+  },
+  {
+    "question": "If I create a public repository for my hobby project, am I eligible to use GitHub according to the terms of service?",
+    "source_chunk": "GithubTermsOfService_Chunk1"
+  },
+  {
+    "question": "Is it covered under the terms of service if I want to host a small open-source project on GitHub?",
+    "source_chunk": "GithubTermsOfService_Chunk1"
+  },
+  {
+    "question": "If I decide to stop using my subscription for a particular game in a bundle, will I still lose access to all the other games in the bundle?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk51"
+  },
+  {
+    "question": "Am I eligible for a refund if I cancel my account or terminate my access to a subscription?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk51"
+  },
+  {
+    "question": "If I purchased an iPhone in the United States and had it repaired by an unauthorized reseller, am I still eligible for the warranty coverage provided by Apple?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk127"
+  },
+  {
+    "question": "Is my new iPhone, purchased three months ago, still covered under the limited warranty if I had it replaced by an Apple-certified repair center?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk127"
+  },
+  {
+    "question": "If my credit card authorization isn't working, can I still get a replacement part for my Apple accessory? Will Apple still offer to cancel the charge once I receive the new part?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk54"
+  },
+  {
+    "question": "Can I just receive the replacement part from Apple without having to send back the old one, and what do I need to do with the old part after I get the new one?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk54"
+  },
+  {
+    "question": "If I use my work computer to access GitHub but made my privacy choices on my personal laptop, will my privacy settings still apply when I'm at work?",
+    "source_chunk": "GithubPrivacyStatement_Chunk42"
+  },
+  {
+    "question": "Am I eligible to make privacy choices for data collected on my tablet if I've only set up my privacy settings on my desktop browser?",
+    "source_chunk": "GithubPrivacyStatement_Chunk42"
+  },
+  {
+    "question": "Can I use GitHub to host a project that includes copyrighted music without permission?",
+    "source_chunk": "GithubTermsOfService_Chunk26"
+  },
+  {
+    "question": "Am I allowed to use GitHub to collaborate on a project that involves developing software with export-controlled technologies without first checking local export laws?",
+    "source_chunk": "GithubTermsOfService_Chunk26"
+  },
+  {
+    "question": "Can I share my Steam account with my friend for them to play games with me?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk7"
+  },
+  {
+    "question": "Am I allowed to sell my Steam account and its subscriptions to someone else?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk7"
+  },
+  {
+    "question": "Can I return my iPhone bought in Singapore under the warranty provided by Apple South Asia (Thailand) Limited if I have it purchased in the last month?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk248"
+  },
+  {
+    "question": "Am I eligible for the extended warranty service if I purchased my iPhone from Apple Computer Trading (Shanghai) Co. Ltd. in the past three months?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk248"
+  },
+  {
+    "question": "If I bought an accessory in Germany and it stopped working after a year, am I still eligible for warranty service under Apple's policy in the EEA?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk23"
+  },
+  {
+    "question": "I want to try the DIY parts service for my broken earphones, but I don't have a credit card. Will Apple still offer this service to me?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk23"
+  },
+  {
+    "question": "Can I make a privacy request if I have already made one this year?",
+    "source_chunk": "GithubPrivacyStatement_Chunk45"
+  },
+  {
+    "question": "Am I eligible for a timely response from GitHub if my case is considered complex?",
+    "source_chunk": "GithubPrivacyStatement_Chunk45"
+  },
+  {
+    "question": "Can I create a machine account if I am over 18 and want to perform automated tasks on GitHub?",
+    "source_chunk": "GithubTermsOfService_Chunk19"
+  },
+  {
+    "question": "Am I allowed to have more than one free machine account if I also have a free Personal Account?",
+    "source_chunk": "GithubTermsOfService_Chunk19"
+  },
+  {
+    "question": "If I upload a game mod to the Steam Workshop and Valve decides to modify it to enhance gameplay, will I be compensated for those modifications?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk40"
+  },
+  {
+    "question": "Suppose I remove my Workshop Contribution from the pages after Valve has modified it to be in-game compatible. Will I still be able to claim the modified version if I want to share it elsewhere?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk40"
+  },
+  {
+    "question": "If my Apple iPhone stops charging completely after trying to update the software through the online help resources, am I eligible for warranty service?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk204"
+  },
+  {
+    "question": "If I purchased my Apple iPhone from an authorized Apple retailer three months ago and it now has a screen crack, can I still get it repaired under the warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk204"
+  },
+  {
+    "question": "If I purchased my Apple accessory in Australia and need service outside of an Apple Retail Store or AASP, am I eligible for international service and what should I expect regarding additional costs?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk25"
+  },
+  {
+    "question": "If I bought my Apple earbuds in the United States and they have a crack in the case, but Apple only repairs them with parts sourced from a different country, am I still eligible for a repair under this warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk25"
+  },
+  {
+    "question": "If I am 12 years old and my parent signed up for a GitHub account using my information, am I eligible to use GitHub?",
+    "source_chunk": "GithubPrivacyStatement_Chunk27"
+  },
+  {
+    "question": "I recently turned 13 and started using GitHub. Will I still be able to use the service now that I'm considered a minor according to your privacy statement?",
+    "source_chunk": "GithubPrivacyStatement_Chunk27"
+  },
+  {
+    "question": "If I accidentally create a repository without realizing I'm charged for it, am I still responsible for the payment according to the terms of service?",
+    "source_chunk": "GithubTermsOfService_Chunk65"
+  },
+  {
+    "question": "Am I required to pay taxes on the charges for my GitHub account even though I am based in a country that doesn't typically require them for online services?",
+    "source_chunk": "GithubTermsOfService_Chunk65"
+  },
+  {
+    "question": "If I use Steam Broadcasting to promote a game and receive a free copy of that game as compensation, am I required to disclose this to my viewers according to the Steam Subscriber Agreement?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk41"
+  },
+  {
+    "question": "Can I use the Steam Curators' Lists feature to promote a book and get a free e-reader as an endorsement without disclosing the source of this free e-reader to the readers of the lists?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk41"
+  },
+  {
+    "question": "If I bought an iPhone last month and it has a hidden defect, am I still eligible for a warranty repair under this policy?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk21"
+  },
+  {
+    "question": "Is my iPhone, which I purchased in California, still covered under the implied warranty if it's been more than a year since I bought it?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk21"
+  },
+  {
+    "question": "If I bought an Apple accessory in Ireland last month and it's not working properly, am I eligible for a warranty under the Sale of Goods Act, 1893 or the European Communities Regulations?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk66"
+  },
+  {
+    "question": "I purchased an Apple accessory in the UK two weeks ago, and now it has stopped working. Is it covered under the Supply of Goods and Services Act 1982?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk66"
+  },
+  {
+    "question": "Can my personal data be used for improving the security of GitHub's Professional Services if I sign up for their support plan?",
+    "source_chunk": "GithubPrivacyStatement_Chunk12"
+  },
+  {
+    "question": "Am I eligible for data minimization when GitHub provides me with technical support for my software deployment project?",
+    "source_chunk": "GithubPrivacyStatement_Chunk12"
+  },
+  {
+    "question": "If I create a Personal Account to manage my open-source project, am I eligible to join any number of Organizations?",
+    "source_chunk": "GithubTermsOfService_Chunk12"
+  },
+  {
+    "question": "Can I use the AI Feature, like Copilot, in my Personal Account if I am under the free plan?",
+    "source_chunk": "GithubTermsOfService_Chunk12"
+  },
+  {
+    "question": "Can I use my Steam account to host a multiplayer game server for friends if I don't have permission from Valve?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk17"
+  },
+  {
+    "question": "Am I allowed to share my Steam games with someone else if I don't have their permission?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk17"
+  },
+  {
+    "question": "Can I get a replacement screen for my iPhone X if it's still within the warranty period and I'm located in a country where this service is available, but I need to have it shipped from another country where I originally purchased it?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk187"
+  },
+  {
+    "question": "Am I eligible for a free replacement if I attempt to install a DIY part myself and then experience issues with my iPhone, given that Apple isn't responsible for labor costs related to DIY services?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk187"
+  },
+  {
+    "question": "If I purchased an Apple accessory in Australia and it has a defect that causes me to lose all my photos, am I eligible for a replacement or refund?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk26"
+  },
+  {
+    "question": "As a New Zealand consumer, if I bought an Apple accessory and it stopped working within one month, would I be able to get it fixed without having to pay anything extra?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk26"
+  },
+  {
+    "question": "If I join an organization's GitHub account, am I eligible to have my personal data shared with that organization?",
+    "source_chunk": "GithubPrivacyStatement_Chunk13"
+  },
+  {
+    "question": "Can my personal data be shared with an affiliate of GitHub for the purpose of improving artificial intelligence technologies without my explicit consent?",
+    "source_chunk": "GithubPrivacyStatement_Chunk13"
+  },
+  {
+    "question": "If I'm from Iran and want to use GitHub, am I eligible for accessing its services under the current U.S. government authorizations?",
+    "source_chunk": "GithubTermsOfService_Chunk21"
+  },
+  {
+    "question": "I'm located in Crimea and want to use GitHub. Is it covered by the U.S. government authorizations that allow persons in certain sanctioned countries to access certain GitHub services?",
+    "source_chunk": "GithubTermsOfService_Chunk21"
+  },
+  {
+    "question": "If I live in a country where encryption exports are restricted, can I still use Steam to download games even though I am not from one of those countries?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk55"
+  },
+  {
+    "question": "Am I allowed to share my Steam account with someone who is from a country where the export of encryption is restricted?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk55"
+  },
+  {
+    "question": "If my iPhone breaks while I'm traveling in Japan, can I get a replacement part shipped to me for free under the warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk32"
+  },
+  {
+    "question": "What if I lost the part that was replaced during the warranty period; do I still have to pay for a new one?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk32"
+  },
+  {
+    "question": "If I purchased my Apple device in Australia and need service outside of an Apple Retail Store or AASP, am I still covered under this warranty? Can I expect the same repair parts as in Australia?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk8"
+  },
+  {
+    "question": "I bought my Apple Watch in the USA and it needs service in Brazil. Will Apple use parts sourced from the USA or can they use parts from Brazil for the repair?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk8"
+  },
+  {
+    "question": "If I use a browser extension to block tracking, will GitHub still track me with essential cookies?",
+    "source_chunk": "GithubPrivacyStatement_Chunk40"
+  },
+  {
+    "question": "If I have my browser settings configured to block non-essential cookies, will GitHub still be able to set essential cookies for its functionality?",
+    "source_chunk": "GithubPrivacyStatement_Chunk40"
+  },
+  {
+    "question": "Can I cancel my GitHub account via email or phone request if I'm unable to access my account settings?",
+    "source_chunk": "GithubTermsOfService_Chunk67"
+  },
+  {
+    "question": "Am I eligible to cancel my GitHub account immediately if I've already gone through the process of disabling two-factor authentication on my account?",
+    "source_chunk": "GithubTermsOfService_Chunk67"
+  },
+  {
+    "question": "If I want to use an application software I bought from Steam for my small business, am I eligible to do so according to Valve's policy?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk35"
+  },
+  {
+    "question": "Can I download and install third-party games from Steam on multiple devices for personal use without facing any issues based on Valve's terms?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk35"
+  },
+  {
+    "question": "If my iPhone gets damaged while under warranty and I lose some important files stored on it, am I still covered for data recovery under this warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk103"
+  },
+  {
+    "question": "Am I eligible for a replacement of my iPhone if it stops working due to a manufacturing defect, considering the limitation on liability for incidental damages like loss of use or revenue?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk103"
+  },
+  {
+    "question": "If I bought an Apple accessory in Australia and need service outside of an Apple Retail Store or AASP, am I eligible for service there?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk73"
+  },
+  {
+    "question": "Is it covered if my Apple accessory needs to be repaired in a country where only non-comparable parts are available?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk73"
+  },
+  {
+    "question": "If I submit a request to remove some private information from a public repository, can I be completely sure that all instances of that information will be removed from GitHub?",
+    "source_chunk": "GithubPrivacyStatement_Chunk52"
+  },
+  {
+    "question": "As a California resident, if I want to know more about how my personal information is handled, would sending an email to privacy@github.com be sufficient to get the information I need?",
+    "source_chunk": "GithubPrivacyStatement_Chunk52"
+  },
+  {
+    "question": "If I currently have a free plan and decide to upgrade to the Basic plan, will I be charged immediately?",
+    "source_chunk": "GithubTermsOfService_Chunk60"
+  },
+  {
+    "question": "If I have a monthly billing plan and want to switch to a yearly plan, will I be billed for the entire year at my next monthly bill date?",
+    "source_chunk": "GithubTermsOfService_Chunk60"
+  },
+  {
+    "question": "If I purchase a game through a third-party vendor on Steam, am I guaranteed to receive updates and support for that game?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk29"
+  },
+  {
+    "question": "If I visit a third-party site linked from Steam, do I need to worry about Valve's warranty covering any issues I might encounter there?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk29"
+  },
+  {
+    "question": "If my iPhone gets water damage and I try to repair it myself, can I still get a replacement under this warranty without risking loss of data?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk169"
+  },
+  {
+    "question": "Am I eligible for compensation if my iPhone's data is compromised due to a software bug, considering the limitation on liability for data loss?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk169"
+  },
+  {
+    "question": "If I bought my Apple earbuds from a local electronics store and they stopped working after 6 months, am I still eligible for a free repair under the warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk59"
+  },
+  {
+    "question": "I accidentally dropped my Apple smartwatch into a pool, and now it won't turn on. Is it covered under the warranty, given that it was damaged by water?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk59"
+  },
+  {
+    "question": "If I visit the resources.github.com website on my mobile device, can I be tracked for sales and marketing purposes?",
+    "source_chunk": "GithubPrivacyStatement_Chunk33"
+  },
+  {
+    "question": "Can flash cookies be used to collect information about my use of GitHub Services if I access them through a video player?",
+    "source_chunk": "GithubPrivacyStatement_Chunk33"
+  },
+  {
+    "question": "If I decide to cancel my paid account, will I still be able to access all my repositories and projects?",
+    "source_chunk": "GithubTermsOfService_Chunk66"
+  },
+  {
+    "question": "Am I required to provide payment information even after I have already canceled my free account?",
+    "source_chunk": "GithubTermsOfService_Chunk66"
+  },
+  {
+    "question": "If I pre-order a game through Steam, can I immediately download it or do I need to wait for a Dispatch Confirmation?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk8"
+  },
+  {
+    "question": "If I order a piece of hardware from Steam, under what conditions will the agreement be considered accepted and the sale concluded?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk8"
+  },
+  {
+    "question": "If I bought my iPhone in the USA and now want to have it repaired in Germany, am I responsible for paying any customs duties or taxes on getting it shipped back to the USA after repairs?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk125"
+  },
+  {
+    "question": "Is it possible for Apple to replace my iPhone screen with a newer model screen if the repair is available internationally, even though the original screen was from an older model iPhone?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk125"
+  },
+  {
+    "question": "Is my damaged battery still covered under the warranty if it's due to normal usage rather than a defect in materials or workmanship?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk60"
+  },
+  {
+    "question": "Am I eligible for a replacement if my Apple accessory was damaged by an accident, considering the warranty only covers defects?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk60"
+  },
+  {
+    "question": "If I moved from California to Texas last year and now live in Texas, am I still eligible for the privacy rights under the California Consumer Privacy Act (CCPA)?",
+    "source_chunk": "GithubPrivacyStatement_Chunk43"
+  },
+  {
+    "question": "Is my personal information protected under the Virginia Consumer Data Protection Act (CDPA) if I only use a service occasionally and don't provide much personal data?",
+    "source_chunk": "GithubPrivacyStatement_Chunk43"
+  },
+  {
+    "question": "If I am using a beta version of GitHub to work on a project, am I still protected by the usual security measures?",
+    "source_chunk": "GithubTermsOfService_Chunk54"
+  },
+  {
+    "question": "Can I expect the features in the beta preview of GitHub to remain stable if they are working well for me currently?",
+    "source_chunk": "GithubTermsOfService_Chunk54"
+  },
+  {
+    "question": "If I cancel my subscription and request a refund within the first 14 days, am I eligible for a full refund according to the Steam Refund Policy?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk5"
+  },
+  {
+    "question": "Is it covered under the Steam Subscriber Agreement if I accidentally purchase a game and then change my mind before installation?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk5"
+  },
+  {
+    "question": "If I purchased an Apple iPhone in China and it has a defect within the warranty period, am I eligible for a repair or replacement under this warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk149"
+  },
+  {
+    "question": "I bought an Apple iPhone from a local reseller in the United States, can they extend the warranty for me or make any modifications to it?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk149"
+  },
+  {
+    "question": "Can I get a DIY parts service for my keyboard if I live in Switzerland and need to replace a broken key?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk53"
+  },
+  {
+    "question": "Am I eligible for mail-in service if my Apple keyboard broke in the EEA but I currently reside in Switzerland?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk53"
+  },
+  {
+    "question": "Can I request to correct my personal information if I believe it's inaccurate and how can I do that?",
+    "source_chunk": "GithubPrivacyStatement_Chunk44"
+  },
+  {
+    "question": "Am I eligible to request the deletion of my data if I want to close my account permanently, considering the exceptions provided in the policy?",
+    "source_chunk": "GithubPrivacyStatement_Chunk44"
+  },
+  {
+    "question": "If I set my repository to be viewed publicly on GitHub, am I eligible to allow others to fork my code without explicitly granting them permission through a license?",
+    "source_chunk": "GithubTermsOfService_Chunk32"
+  },
+  {
+    "question": "Can I post content on GitHub that I do not create or own, and if so, what conditions must I meet regarding its licensing?",
+    "source_chunk": "GithubTermsOfService_Chunk32"
+  },
+  {
+    "question": "If I create a Workshop Contribution for a game that allows in-app purchases, will I get compensated if someone buys it through the app's marketplace? The App-Specific Terms haven't been updated yet, so is there a way to know if I'll get paid based on this agreement?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk38"
+  },
+  {
+    "question": "Can I upload a Workshop Contribution to multiple Steam Workshop web pages if the app I'm working on has no specific terms?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk38"
+  },
+  {
+    "question": "If I try to fix my iPhone by following the online help resources and it still doesn't work, can I then take it to an Apple Retail store for warranty service?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk11"
+  },
+  {
+    "question": "Am I eligible for warranty service if I bought my iPhone from an authorized reseller in the United States and it's still under the one-year warranty period?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk11"
+  },
+  {
+    "question": "If I purchased my Apple accessory in Australia and need service outside of an Apple Retail Store or AASP, am I eligible for the service described in this warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk64"
+  },
+  {
+    "question": "If I live in a country not listed in http://support.apple.com/kb/HT1434 and need to send my Apple accessory for repair, will I be charged additional shipping and handling fees?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk64"
+  },
+  {
+    "question": "If I'm a European user and my personal data is transferred to the United States, am I eligible to complain to my local Data Protection Authority about this transfer?",
+    "source_chunk": "GithubPrivacyStatement_Chunk20"
+  },
+  {
+    "question": "Am I eligible to complain to the Information Commissioner's Office if my personal data is processed by GitHub's UK subsidiary and then transferred to another country outside the EU/UK that hasn't been recognized as having adequate data protection?",
+    "source_chunk": "GithubPrivacyStatement_Chunk20"
+  },
+  {
+    "question": "If I enable a third-party service that requires additional access to my private repository content, am I still considered to have control over the confidentiality of that content?",
+    "source_chunk": "GithubTermsOfService_Chunk39"
+  },
+  {
+    "question": "Can I opt out of having my private repository content used for developing and improving AI features when I provide it as input, even if the service documentation doesn't explicitly state how to do so?",
+    "source_chunk": "GithubTermsOfService_Chunk39"
+  },
+  {
+    "question": "If I join a game hosted by a third party through Steam, do I need to follow both the Steam Online Conduct Rules and any additional rules set by the game's host?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk31"
+  },
+  {
+    "question": "Am I required to comply with the Steam Online Conduct Rules when interacting with other players in a game that I'm playing through my subscription, even if I've only recently signed up for Steam?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk31"
+  },
+  {
+    "question": "If my iPhone's screen is cracked due to accidental damage during the warranty period, can I get a new screen installed or do I need to replace the whole phone?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk164"
+  },
+  {
+    "question": "If I have my iPhone's battery replaced under the warranty, will the new battery be covered under the remaining warranty period or for another 90 days?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk164"
+  },
+  {
+    "question": "If I bought an Apple accessory outside the USA, am I still eligible for the warranty coverage under this policy?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk81"
+  },
+  {
+    "question": "Is my Apple accessory, which was purchased three years ago, still covered under this warranty, given that the warranty duration might be limited based on the passage?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk81"
+  },
+  {
+    "question": "Can I use my preferred browser to track my activity on GitHub without being shown personalized ads based on my usage?",
+    "source_chunk": "GithubPrivacyStatement_Chunk36"
+  },
+  {
+    "question": "Am I eligible for personalized ads if I only occasionally visit the GitHub website?",
+    "source_chunk": "GithubPrivacyStatement_Chunk36"
+  },
+  {
+    "question": "If I contribute code to an open-source project and the repository specifies a particular license, am I required to license my contribution under the same license even if I have previously contributed under a different agreement?",
+    "source_chunk": "GithubTermsOfService_Chunk33"
+  },
+  {
+    "question": "Is it possible for me to contribute code to a project that has a contributor license agreement while still maintaining control over the license of my original contribution?",
+    "source_chunk": "GithubTermsOfService_Chunk33"
+  },
+  {
+    "question": "If I live in the European Union and buy content on Steam, am I eligible to have the VAT included in the total price without having to pay additional taxes?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk20"
+  },
+  {
+    "question": "If I decide to use an IP proxy to make it appear as if I'm from a country with lower prices for a specific game, would I still be able to purchase that game at the higher price, or would Valve terminate my account?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk20"
+  },
+  {
+    "question": "If I need to repair my iPhone and it's still under warranty, can I just drop it off at any Apple Store for them to fix it, or do they have to send it to an Apple Repair Service?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk144"
+  },
+  {
+    "question": "I have an iPhone that's under warranty and needs repair, but I'm out of the country. Can I use the mail-in service to send my phone back to the U.S. for repairs, even though I don't have the original packaging anymore?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk144"
+  },
+  {
+    "question": "If I bought an Apple accessory in Japan and need repairs in Russia, am I eligible for service under this warranty? Given that there's no Apple Retail Store or AASP in Russia, would I have to pay extra for shipping and handling?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk18"
+  },
+  {
+    "question": "If my Apple earbuds, purchased in Australia, need replacing due to a manufacturing defect while I'm traveling in Canada, is it covered under this warranty? Would Apple use parts sourced from a different country for the repair?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk18"
+  },
+  {
+    "question": "If I click on an ad for a software tool and then purchase it from a third-party website, will my clicks be tracked to show me similar products in the future?",
+    "source_chunk": "GithubPrivacyStatement_Chunk38"
+  },
+  {
+    "question": "Can I opt out of having my social media interests and website browsing history used to show me targeted ads on GitHub?",
+    "source_chunk": "GithubPrivacyStatement_Chunk38"
+  },
+  {
+    "question": "Can I get a refund if I cancel my monthly subscription halfway through the month?",
+    "source_chunk": "GithubTermsOfService_Chunk61"
+  },
+  {
+    "question": "Am I eligible for a credit if I switch from a yearly to a monthly plan mid-year?",
+    "source_chunk": "GithubTermsOfService_Chunk61"
+  },
+  {
+    "question": "If I upload a mod for a game on Steam, can Valve use it for their promotional materials even if I don't want them to?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk36"
+  },
+  {
+    "question": "Am I allowed to delete my User Generated Content from Steam if Valve hasn't renewed the license within 14 days after I gave them permission to use it?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk36"
+  },
+  {
+    "question": "Can I get a warranty claim for my iPhone if it got damaged after I installed a non-Apple third-party charger that doesn't match the iPhone's specifications?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk24"
+  },
+  {
+    "question": "Am I still eligible for a warranty if my iPhone was used outside of Apple's published guidelines for battery charging, even though I bought it less than a year ago?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk24"
+  },
+  {
+    "question": "If I bought my keyboard in Germany and then moved to Switzerland a year later, would I still be able to get warranty service under Apple's terms?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk61"
+  },
+  {
+    "question": "Can I get a replacement for my damaged keyboard even though I didn't keep the original receipt, but have the box and original packaging from when I bought it?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk61"
+  },
+  {
+    "question": "Can I include my gender in my profile information if I want to share it with others?",
+    "source_chunk": "GithubPrivacyStatement_Chunk6"
+  },
+  {
+    "question": "Am I eligible to submit feedback through surveys if I just opened my GitHub account today?",
+    "source_chunk": "GithubPrivacyStatement_Chunk6"
+  },
+  {
+    "question": "Can I still access my repository if I forget my password and don't have two-factor authentication enabled?",
+    "source_chunk": "GithubTermsOfService_Chunk22"
+  },
+  {
+    "question": "Am I responsible for any unauthorized activity that occurs under my account even if I haven't logged in for several months?",
+    "source_chunk": "GithubTermsOfService_Chunk22"
+  },
+  {
+    "question": "If I purchased a game through Steam in the EU and then decided I no longer want it, am I eligible to request a refund based on my statutory right to withdraw?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk30"
+  },
+  {
+    "question": "I bought a game digitally from Steam in the UK and downloaded it last week. Can I still use my right to withdraw and get a refund, even though it has already been installed on my computer?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk30"
+  },
+  {
+    "question": "If I accidentally damage my iPhone screen while traveling in a different country, am I still eligible for a free replacement under the warranty if I don't return the damaged screen?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk124"
+  },
+  {
+    "question": "Can I request a replacement iPhone from Apple without having to pay labor costs if I choose to install the new part myself?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk124"
+  },
+  {
+    "question": "If I bought an Apple accessory in Ireland and it's faulty, am I eligible for a warranty repair under consumer law even though my receipt says the warranty expires in 6 months?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk75"
+  },
+  {
+    "question": "Can I get a refund or replacement for a defective Apple accessory I purchased in the UK if it doesn't meet the quality standards as per the Sale of Goods Act 1979?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk75"
+  },
+  {
+    "question": "If my university provides me with a GitHub account, am I still able to manage my own privacy settings on GitHub?",
+    "source_chunk": "GithubPrivacyStatement_Chunk2"
+  },
+  {
+    "question": "Will my company be able to access my GitHub repository contents if they provide me with an account?",
+    "source_chunk": "GithubPrivacyStatement_Chunk2"
+  },
+  {
+    "question": "Can I share feedback from a private beta preview with my team during a scheduled meeting if the feedback was discussed in a GitHub-organized group discussion?",
+    "source_chunk": "GithubTermsOfService_Chunk55"
+  },
+  {
+    "question": "Am I allowed to use confidential information from a beta preview for testing purposes after it has been made public but before I have officially completed the testing phase?",
+    "source_chunk": "GithubTermsOfService_Chunk55"
+  },
+  {
+    "question": "If my computer crashes while trying to download a game through Steam, can Valve be held responsible for the loss of the game progress I made before the crash?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk45"
+  },
+  {
+    "question": "Am I eligible for any compensation from Valve if I miss out on a game release due to an error in the subscription service?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk45"
+  },
+  {
+    "question": "If I bought an Apple iPhone 12 last month and now one of the buttons isn't working properly, am I still eligible for a free repair under the warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk235"
+  },
+  {
+    "question": "If I purchased an Apple iPhone 8 last year and recently had to return it because it was water-damaged, will I be able to get a refund or exchange under the warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk235"
+  },
+  {
+    "question": "Can I get a refund for my Apple earbuds if they stop working after 9 months? Am I still eligible for the warranty under these circumstances?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk50"
+  },
+  {
+    "question": "Is my Apple wireless charger covered under the warranty if I bought it from a third-party store and it has a crack in it after 6 months of use?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk50"
+  },
+  {
+    "question": "Can I use GitHub's services if my country isn't listed as having adequate protection for personal data according to the European Commission?",
+    "source_chunk": "GithubPrivacyStatement_Chunk21"
+  },
+  {
+    "question": "Am I eligible for the protections mentioned in the Privacy Statement if my data is processed in a country that has been ruled to have adequate protection by the European Commission?",
+    "source_chunk": "GithubPrivacyStatement_Chunk21"
+  },
+  {
+    "question": "If I upload a project report and later want to ensure my name appears every time it's displayed or used, am I still eligible to assert my right to attribution under this policy?",
+    "source_chunk": "GithubTermsOfService_Chunk34"
+  },
+  {
+    "question": "Am I eligible to request that my content not be adapted in ways that might alter its meaning or impact, when GitHub decides to make such changes for their service improvements?",
+    "source_chunk": "GithubTermsOfService_Chunk34"
+  },
+  {
+    "question": "If my account was created in California but I live outside the European Union and the UK, am I still covered by the terms of the Survival of Terms section?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk53"
+  },
+  {
+    "question": "I've had an issue with a game purchase on Steam and tried using the support site, but my concern wasn't resolved. Can I bring a dispute against Valve to a court in Washington State?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk53"
+  },
+  {
+    "question": "If I accidentally scratched off the serial number of my iPhone while cleaning it, would my warranty still cover repairs?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk25"
+  },
+  {
+    "question": "If my friend was able to buy an iPhone from Apple in Canada but I'm currently using it in the US, can I still get warranty service if something goes wrong?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk25"
+  },
+  {
+    "question": "If I lose my credit card and can't provide authorization, am I still eligible for DIY parts service?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk44"
+  },
+  {
+    "question": "If I return the replaced part without following the instructions, am I eligible for a refund and will my credit card be charged?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk44"
+  },
+  {
+    "question": "If I use a browser extension like uBlock Origin to block unwanted content, will my non-essential cookies still be saved when visiting GitHub?",
+    "source_chunk": "GithubPrivacyStatement_Chunk41"
+  },
+  {
+    "question": "Am I eligible to use the Global Privacy Control signal to prevent GitHub from sharing my data?",
+    "source_chunk": "GithubPrivacyStatement_Chunk41"
+  },
+  {
+    "question": "Can I provide feedback on a new feature request without giving GitHub permission to use it in their products and services?",
+    "source_chunk": "GithubTermsOfService_Chunk57"
+  },
+  {
+    "question": "Am I eligible to receive a response or acknowledgement from GitHub regarding my feedback on a specific suggestion for improving GitHub's services?",
+    "source_chunk": "GithubTermsOfService_Chunk57"
+  },
+  {
+    "question": "If I'm currently on a free trial period for a game through Steam, will I still be charged for my internet connection fees?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk28"
+  },
+  {
+    "question": "Is it possible to receive a free subscription for a new game if I've already used up my annual free subscription offer?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk28"
+  },
+  {
+    "question": "If my iPhone receives a system software update during the warranty period, am I responsible for reinstalling all third-party apps and data myself?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk50"
+  },
+  {
+    "question": "Can I take my iPhone to any repair shop if it needs service, or do I have to go to an Apple Authorized Service Provider?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk50"
+  },
+  {
+    "question": "If I bought an Apple accessory in Australia and it stops working within the first year, am I eligible for a replacement or refund according to the warranty policy?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk79"
+  },
+  {
+    "question": "As a resident of Quebec, if I purchase an Apple accessory and it needs repair, am I covered under the warranty policy?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk79"
+  },
+  {
+    "question": "Can I expect my personal information to be shared with advertising networks if I'm 15 years old?",
+    "source_chunk": "GithubPrivacyStatement_Chunk49"
+  },
+  {
+    "question": "Am I eligible for any marketing assistance if I provide my internet activity information to your platform?",
+    "source_chunk": "GithubPrivacyStatement_Chunk49"
+  },
+  {
+    "question": "If I sign up for the GitHub Pro plan today, will my price stay the same for a year?",
+    "source_chunk": "GithubTermsOfService_Chunk59"
+  },
+  {
+    "question": "Is it possible for the price of my GitHub subscription to change after my current billing cycle ends?",
+    "source_chunk": "GithubTermsOfService_Chunk59"
+  },
+  {
+    "question": "If I buy a retail copy of a Valve game at a local store, will I be able to activate a Subscription using the CD-Key that comes with it?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk26"
+  },
+  {
+    "question": "Am I eligible to use the Subscription service if I purchase an OEM version of a Valve product online?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk26"
+  },
+  {
+    "question": "Can I claim warranty for my Apple iPhone bought in the Philippines through an Apple store in Malaysia?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk110"
+  },
+  {
+    "question": "Am I eligible for the limited warranty if I purchased my iPhone online from Apple South Asia Pte. Ltd. in Singapore, and it's been more than one year since the purchase?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk110"
+  },
+  {
+    "question": "If I bought my Apple accessory in the United States and it's faulty, am I eligible for warranty service if I try to get it fixed in another country?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk42"
+  },
+  {
+    "question": "I originally bought my Apple accessory in Germany and it's under warranty, but now I'm traveling in Switzerland. Will I be able to get warranty service there?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk42"
+  },
+  {
+    "question": "If I accidentally send too many requests to the GitHub API, will my account be suspended? The passage mentions that abuse or excessive requests might lead to suspension, but it doesn't specify a threshold. Can I find out more about what counts as excessive usage?",
+    "source_chunk": "GithubTermsOfService_Chunk45"
+  },
+  {
+    "question": "Can I share my API token with a friend who wants to use the GitHub API for a legitimate project, without exceeding rate limits? The passage states that sharing API tokens to exceed rate limits is not allowed, but it doesn't clarify if sharing within legal limits is acceptable.",
+    "source_chunk": "GithubTermsOfService_Chunk45"
+  },
+  {
+    "question": "Can I use my Steam Wallet funds to buy in-game items in a game that doesn't support Steam Wallet payments?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk23"
+  },
+  {
+    "question": "Am I eligible for the six-month expiration period for unused Steam Wallet funds as a Japanese subscriber if I haven't been playing for a while?",
+    "source_chunk": "SteamSubscriberAgreement_Chunk23"
+  },
+  {
+    "question": "If I purchased my iPhone 8 last month and it has a cracked screen, can I take it to an Apple Retail store for carry-in service even though it's already past the initial warranty period?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk30"
+  },
+  {
+    "question": "If I bought an iPhone 13 a year ago and now the water-resistant seal is compromised due to liquid damage, am I eligible for mail-in service under Apple's warranty policy?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk30"
+  },
+  {
+    "question": "If I accidentally dropped my Apple accessory and it stopped working, would it still be covered under the warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk21"
+  },
+  {
+    "question": "Am I eligible for a replacement if I bought an Apple accessory online but it doesn't work because its battery completely died after a few months of regular use?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk21"
+  },
+  {
+    "question": "If I upload a photo I took from my vacation to my GitHub account, am I allowed to keep the copyright and just grant GitHub a non-exclusive license to use it?",
+    "source_chunk": "GithubTermsOfService_Chunk30"
+  },
+  {
+    "question": "What happens to the license granted to GitHub if I delete my project that includes someone else's song lyrics that I uploaded without permission?",
+    "source_chunk": "GithubTermsOfService_Chunk30"
+  },
+  {
+    "question": "If my iPhone stops charging and I submitted a claim within the warranty period, can I get a replacement device if the original one cannot be fixed?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk183"
+  },
+  {
+    "question": "I recently had to install a user-installable part on my iPhone following Apple's instructions, and now the warranty is expiring. Will the remaining warranty period of the replaced part be extended by 90 days from the repair date?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk183"
+  },
+  {
+    "question": "If I bought an Apple accessory last month and now it's broken, am I eligible for a replacement under the Apple One-Year Limited Warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk77"
+  },
+  {
+    "question": "Is my friend's situation covered under the Apple One-Year Limited Warranty if they purchased their accessory two years ago and it's now malfunctioning?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk77"
+  },
+  {
+    "question": "If I create an organization account, am I automatically its owner and responsible for all actions taken within it?",
+    "source_chunk": "GithubTermsOfService_Chunk17"
+  },
+  {
+    "question": "Can I designate another user as the sole owner of an organization I created, or do I always retain ultimate administrative control?",
+    "source_chunk": "GithubTermsOfService_Chunk17"
+  },
+  {
+    "question": "If I replace my iPhone screen and then decide to keep the old screen, will Apple charge me for it?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk146"
+  },
+  {
+    "question": "If I live in Canada and need to get my iPhone repaired, will Apple ship me a replacement part for free or do I need to pay for shipping?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk146"
+  },
+  {
+    "question": "If I purchase an accessory in Germany and need repair, can I take it to an Apple store in the UK for service under the warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk33"
+  },
+  {
+    "question": "Am I eligible for DIY parts service if I live in Norway and want to fix my own device?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk33"
+  },
+  {
+    "question": "If I opt out of the data usage for developing AI models, will my contributions to GitHub repositories still be considered Inputs and Outputs under the terms of service?",
+    "source_chunk": "GithubTermsOfService_Chunk50"
+  },
+  {
+    "question": "Am I eligible to have my Contributions used for training AI models if I am a GitHub Enterprise customer with a specific volume licensing agreement?",
+    "source_chunk": "GithubTermsOfService_Chunk50"
+  },
+  {
+    "question": "If I purchased an Apple iPhone in Singapore last month, am I eligible for the limited warranty provided by Apple South Asia (Thailand) Limited at their office in Bangkok?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk156"
+  },
+  {
+    "question": "Is my new Apple iPhone, bought from a retailer in China and used in Shanghai, covered under the limited warranty offered by Apple Computer Trading (Shanghai) Co. Ltd.?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk156"
+  },
+  {
+    "question": "If I lose my credit card and can't authorize the charge, can I still get a DIY repair kit for my Apple device? Will Apple still ship me the replacement part for free?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk7"
+  },
+  {
+    "question": "Am I eligible for the free replacement part if I need to replace a battery on my iPhone in a country where there's no Apple Retail Store or AASP nearby?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk7"
+  },
+  {
+    "question": "If I create a mobile app that uses GitHub's AI Features and includes some of their Output, am I eligible for the indemnity protection mentioned in this section even if I haven't signed a specific agreement with GitHub?",
+    "source_chunk": "GithubTermsOfService_Chunk52"
+  },
+  {
+    "question": "Can I rely on the indemnity obligation if I integrate GitHub's Output into my online service without explicitly stating that I'm using GitHub's features?",
+    "source_chunk": "GithubTermsOfService_Chunk52"
+  },
+  {
+    "question": "If my iPhone 13 needs a screen replacement, can I get a new one under the warranty even if I already bought it over a year ago?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk10"
+  },
+  {
+    "question": "Am I eligible for a refund of my iPhone X's purchase price if it is exchanged for a newer model under the warranty?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk10"
+  },
+  {
+    "question": "If I bought an Apple-branded laptop last month and now there's a defect in the battery, am I eligible for a repair under this warranty?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk80"
+  },
+  {
+    "question": "Is my Apple-branded smartwatch, which I purchased six months ago, covered under this one-year limited warranty for a defect in materials and workmanship?",
+    "source_chunk": "AppleAccessoryWarranty_Chunk80"
+  },
+  {
+    "question": "If I upload a video to GitHub, can GitHub use parts of it to train their AI models without my explicit permission each time they do so?",
+    "source_chunk": "GithubTermsOfService_Chunk31"
+  },
+  {
+    "question": "Can GitHub share my code with other users even though it contains sensitive information, given that it's stored in their system?",
+    "source_chunk": "GithubTermsOfService_Chunk31"
+  },
+  {
+    "question": "Can I get a warranty replacement for my iPhone if I accidentally dropped it into a swimming pool?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk48"
+  },
+  {
+    "question": "Am I eligible for warranty repair if I had my iPhone serviced by a non-Apple technician after the warranty period?",
+    "source_chunk": "AppleIphoneLimitedWarranty_Chunk48"
+  }
+]

@@ -1,0 +1,8 @@
+,ms_per_token,tokens_per_answer
+4-bit base (adapter off),80.64,51.25
+4-bit + r4 (unmerged),135.14,75.88
+4-bit + r8 (unmerged),132.53,76.38
+4-bit + r16 (unmerged),133.46,80.38
+4-bit + r16_attn (unmerged),115.97,76.75
+fp16 base,59.86,94.0
+fp16 + r8 merged,58.44,85.38

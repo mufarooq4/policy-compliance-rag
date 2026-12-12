@@ -1,0 +1,446 @@
+[
+ {
+  "qid": "Q001",
+  "question": "Can I get a refund for a bundle that includes a game and some DLC, where I've played the game for 1.5 hours but haven't used the DLC at all?",
+  "in_scope": true,
+  "gold_chunk_id": "SteamRefundPolicy_Chunk9",
+  "gold_doc_id": "SteamRefundPolicy",
+  "gold_eligibility": "Conditional",
+  "gold_answer": "You can get a refund for the bundle, but only if the combined usage time for all items in the bundle is less than two hours.",
+  "gold_conditions": [
+   "combined usage time for all items in the bundle is less than two hours",
+   "none of the items in the bundle have been transferred"
+  ],
+  "evidence_quote": "If a bundle includes an in-game item or DLC that is not refundable, Steam will tell you if the whole bundle is refundable during check-out."
+ },
+ {
+  "qid": "Q002",
+  "question": "Can I return a digital good that I purchased from Daraz's Grocer’s Shop if it turned out to be defective after delivery?",
+  "in_scope": true,
+  "gold_chunk_id": "DarazNonReturnableItems_Chunk4",
+  "gold_doc_id": "DarazNonReturnableItems",
+  "gold_eligibility": "Conditional",
+  "gold_answer": "Digital goods are normally non-returnable, but a defective item can be reported to Daraz within 7 days of delivery.",
+  "gold_conditions": [
+   "contact Daraz within 7 days of delivery to report the defective item"
+  ],
+  "evidence_quote": "All items in this category are non-returnable once purchased and delivered, unless it is of satisfactory quality, fit for a particular purpose and as described by the seller."
+ },
+ {
+  "qid": "Q003",
+  "question": "Am I eligible for the Samsung UK limited warranty if I bought a Samsung TV manufactured in 2016 and use it at home?",
+  "in_scope": true,
+  "gold_chunk_id": "SamsungUkLimitedWarranty_Chunk1",
+  "gold_doc_id": "SamsungUkLimitedWarranty",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, you are eligible for the Samsung UK limited warranty as you legally acquired ownership of the product and it was manufactured on or after 1 November 2015.",
+  "gold_conditions": [],
+  "evidence_quote": "The Warranty applies to products placed on the market by Samsung in the European Economic Area and Switzerland (collectively the “Territories”) which were manufactured on or after 1 November 2015."
+ },
+ {
+  "qid": "Q004",
+  "question": "Can I use my Steam account in a country where encryption exports are restricted by the U.S. Bureau of Export Administration?",
+  "in_scope": true,
+  "gold_chunk_id": "SteamSubscriberAgreement_Chunk56",
+  "gold_doc_id": "SteamSubscriberAgreement",
+  "gold_eligibility": "Conditional",
+  "gold_answer": "You can use your Steam account as long as you are not located in, under the control of, or a national or resident of any prohibited country.",
+  "gold_conditions": [
+   "not located in, under the control of, or a national or resident of any prohibited country"
+  ],
+  "evidence_quote": "You represent and warrant that you are not located in, under the control of, or a national or resident of any such prohibited country."
+ },
+ {
+  "qid": "Q005",
+  "question": "Am I eligible to have my usage data collected by Google Analytics when visiting Mozilla websites?",
+  "in_scope": true,
+  "gold_chunk_id": "MozillaWebsitesCookiesNotice_Chunk12",
+  "gold_doc_id": "MozillaWebsitesCookiesNotice",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, your usage data can be collected by Google Analytics when visiting Mozilla websites to help improve site content.",
+  "gold_conditions": [],
+  "evidence_quote": "Google Analytics, which places a cookie on your device, to obtain metrics on how users engage with our websites. This helps us to improve site content."
+ },
+ {
+  "qid": "Q006",
+  "question": "Can I request a refund for my monthly subscription to the Steam Workshop after I only accessed one game out of the five available in the subscription during the last month?",
+  "in_scope": true,
+  "gold_chunk_id": "SteamRefundPolicy_Chunk8",
+  "gold_doc_id": "SteamRefundPolicy",
+  "gold_eligibility": "No",
+  "gold_answer": "No. Playing any game in the subscription during the billing cycle counts as use, so the subscription is not refundable.",
+  "gold_conditions": [],
+  "evidence_quote": "Content is considered used if any games within the subscription have been played during the current billing cycle or if any benefits or discounts included with the subscription have been used, consumed, modified or transferred."
+ },
+ {
+  "qid": "Q007",
+  "question": "Can I request a refund to my Citibank account if I have an active account with some balance?",
+  "in_scope": true,
+  "gold_chunk_id": "DarazRefundPolicy_Chunk5",
+  "gold_doc_id": "DarazRefundPolicy",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, you can request a refund to your Citibank account if it is active and has some balance.",
+  "gold_conditions": [],
+  "evidence_quote": "The bank account details provided must be correct and the account must be active and should hold some balance."
+ },
+ {
+  "qid": "Q010",
+  "question": "Am I eligible to opt out of the arbitration process if I received a Samsung Galaxy phone on March 1st and my device's IMEI number is 123456789012345?",
+  "in_scope": true,
+  "gold_chunk_id": "SamsungServiceTerms_Chunk7",
+  "gold_doc_id": "SamsungServiceTerms",
+  "gold_eligibility": "Conditional",
+  "gold_answer": "You are eligible to opt out of the arbitration process if you provide notice within 30 calendar days from the date of the Service Authorization.",
+  "gold_conditions": [
+   "within 30 calendar days from the date of this Service Authorization"
+  ],
+  "evidence_quote": "To opt out, you must send notice by e mail to optout@sea.samsung.com, with the subject line: “Arbitration Opt Out.”"
+ },
+ {
+  "qid": "Q011",
+  "question": "Can I use my PayPal account to make a donation on a Mozilla website?",
+  "in_scope": true,
+  "gold_chunk_id": "MozillaWebsitesCookiesNotice_Chunk19",
+  "gold_doc_id": "MozillaWebsitesCookiesNotice",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, you can use your PayPal account to make a donation on a Mozilla website.",
+  "gold_conditions": [],
+  "evidence_quote": ": When you purchase something via a Mozilla website, contribute funds or make donations, you will send payment through one of our third-party payment providers: Stripe, Apple Pay, PayPal, Venmo or Google Pay."
+ },
+ {
+  "qid": "Q013",
+  "question": "Can I continue using my Steam games after my subscription expires?",
+  "in_scope": true,
+  "gold_chunk_id": "SteamSubscriberAgreement_Chunk10",
+  "gold_doc_id": "SteamSubscriberAgreement",
+  "gold_eligibility": "No",
+  "gold_answer": "No. The licence ends when the subscription that includes it terminates.",
+  "gold_conditions": [],
+  "evidence_quote": "This license ends upon termination of (a) this Agreement or (b) a Subscription that includes the license."
+ },
+ {
+  "qid": "Q014",
+  "question": "Can I create a fan art video featuring characters from Half-Life 2 and post it on my YouTube channel for free without paying for any licensing fees?",
+  "in_scope": true,
+  "gold_chunk_id": "SteamSubscriberAgreement_Chunk14",
+  "gold_doc_id": "SteamSubscriberAgreement",
+  "gold_eligibility": "Conditional",
+  "gold_answer": "You can create and post a fan art video featuring characters from Half-Life 2 for free, as long as it is done on a non-commercial basis.",
+  "gold_conditions": [
+   "on a non-commercial basis"
+  ],
+  "evidence_quote": "you may use, reproduce, publish, perform, display and distribute Fan Art that incorporates content from Valve games however you wish, but solely on a non-commercial basis."
+ },
+ {
+  "qid": "Q015",
+  "question": "Can I get a refund for an order paid with Cash on Delivery (COD) to my Daraz Wallet?",
+  "in_scope": true,
+  "gold_chunk_id": "DarazRefundPolicy_Chunk2",
+  "gold_doc_id": "DarazRefundPolicy",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, you can get a refund for an order paid with COD to your Daraz Wallet.",
+  "gold_conditions": [],
+  "evidence_quote": "All orders paid through Cash on Delivery (COD), Easypaisa Shop (OTC) or JazzCash Mobile Account will only be refunded to the Daraz Wallet."
+ },
+ {
+  "qid": "Q019",
+  "question": "Can I get a refund for a game I bought by mistake if I haven't started playing it yet?",
+  "in_scope": true,
+  "gold_chunk_id": "SteamRefundPolicy_Chunk1",
+  "gold_doc_id": "SteamRefundPolicy",
+  "gold_eligibility": "Conditional",
+  "gold_answer": "Yes, a refund is available for any reason, provided the request is made within the required return period; the game has not been played, so the two-hour limit is met.",
+  "gold_conditions": [
+   "refund requested within the required return period"
+  ],
+  "evidence_quote": "Maybe you bought a game by mistake; maybe you played the title for an hour and just didn't like it. It doesn't matter."
+ },
+ {
+  "qid": "Q020",
+  "question": "Can I get a refund for my Apple accessory if it fails to meet the acceptable quality standards?",
+  "in_scope": true,
+  "gold_chunk_id": "AppleAccessoryWarranty_Chunk10",
+  "gold_doc_id": "AppleAccessoryWarranty",
+  "gold_eligibility": "Conditional",
+  "gold_answer": "A refund or replacement applies only if the failure is of a substantial character; otherwise the goods may be repaired or replaced.",
+  "gold_conditions": [
+   "the failure is of a substantial character"
+  ],
+  "evidence_quote": "You are entitled to a replacement or refund for a failure of substantial character"
+ },
+ {
+  "qid": "Q021",
+  "question": "Can I get a warranty claim for my Logitech keyboard that I bought last week in the United States?",
+  "in_scope": true,
+  "gold_chunk_id": "LogitechHardwareWarranty_Chunk1",
+  "gold_doc_id": "LogitechHardwareWarranty",
+  "gold_eligibility": "Yes",
+  "gold_answer": "The warranty covers your Logitech keyboard from the date of purchase in the United States.",
+  "gold_conditions": [],
+  "evidence_quote": "Logitech warrants to the original purchaser that your Logitech hardware product shall be free from defects in material and workmanship for the length of time, identified on your product package and/or at www.logitech.com under specifications for your product, from the date of purchase (or delivery as may be required in certain jurisdictions)."
+ },
+ {
+  "qid": "Q022",
+  "question": "Am I eligible to keep my login session active without entering my password every time I visit GitHub?",
+  "in_scope": true,
+  "gold_chunk_id": "GithubPrivacyStatement_Chunk30",
+  "gold_doc_id": "GithubPrivacyStatement",
+  "gold_eligibility": "Yes",
+  "gold_answer": "GitHub uses cookies to keep you logged in.",
+  "gold_conditions": [],
+  "evidence_quote": "we use them to (i) keep you logged in"
+ },
+ {
+  "qid": "Q023",
+  "question": "Can I register my Samsung TV to get better warranty support?",
+  "in_scope": true,
+  "gold_chunk_id": "SamsungPakistanWarranty_Chunk1",
+  "gold_doc_id": "SamsungPakistanWarranty",
+  "gold_eligibility": "Yes",
+  "gold_answer": "We recommend registering your product with us, so that we can help you as quickly and efficiently as possible.",
+  "gold_conditions": [],
+  "evidence_quote": "We recommend registering your product with us, so that we can help you as quickly and efficiently as possible."
+ },
+ {
+  "qid": "Q024",
+  "question": "Can I expect Mozilla to share my information with another company if they believe it's necessary to protect me from harm during a restructuring event?",
+  "in_scope": true,
+  "gold_chunk_id": "MozillaPrivacyPolicy_Chunk5",
+  "gold_doc_id": "MozillaPrivacyPolicy",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, Mozilla can share your information if they believe it is necessary to protect you from harm during a restructuring event.",
+  "gold_conditions": [],
+  "evidence_quote": "When we believe it is necessary to prevent harm to you or someone else. We will only share your information in this way if we have a good faith belief that it is reasonably necessary to protect the rights, property or safety of you, our other users, Mozilla or the public."
+ },
+ {
+  "qid": "Q025",
+  "question": "Can I still use GitHub even if one section of the Terms of Service is found to be invalid?",
+  "in_scope": true,
+  "gold_chunk_id": "GithubTermsOfService_Chunk81",
+  "gold_doc_id": "GithubTermsOfService",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, you can still use GitHub as the remaining portions of the agreement will remain in full force and effect.",
+  "gold_conditions": [],
+  "evidence_quote": "The remaining portions will remain in full force and effect."
+ },
+ {
+  "qid": "Q026",
+  "question": "Can I get a refund if I received a box of expired cookies from Grocer's Shop on Daraz?",
+  "in_scope": true,
+  "gold_chunk_id": "DarazReturnPolicy_Chunk20",
+  "gold_doc_id": "DarazReturnPolicy",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, you can get a refund if the item received is expired.",
+  "gold_conditions": [],
+  "evidence_quote": "If the item received is expired, damaged, defective, incorrect, or incomplete, a refund will be issued based on Daraz's assessment."
+ },
+ {
+  "qid": "Q027",
+  "question": "Can I get a free repair for my Samsung TV if it breaks down within the warranty period?",
+  "in_scope": true,
+  "gold_chunk_id": "SamsungUkLimitedWarranty_Chunk7",
+  "gold_doc_id": "SamsungUkLimitedWarranty",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, you can get a free repair for your Samsung TV if it breaks down within the warranty period.",
+  "gold_conditions": [],
+  "evidence_quote": "during the warranty period Samsung will, at its option, repair any defects in the Samsung product or issue a replacement free of charge (save for costs relating to transport, removal or installation of the product)"
+ },
+ {
+  "qid": "Q028",
+  "question": "Am I eligible to volunteer as a community contributor for Mozilla and have my email address made public if I contribute to Bugzilla?",
+  "in_scope": true,
+  "gold_chunk_id": "MozillaWebsitesCookiesNotice_Chunk4",
+  "gold_doc_id": "MozillaWebsitesCookiesNotice",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Your email address and possibly your name will be publicly available to all internet users if you contribute to Bugzilla.",
+  "gold_conditions": [],
+  "evidence_quote": "If you contribute to Bugzilla, or our code bases, then your email address and possibly your name will be publicly available to all internet users."
+ },
+ {
+  "qid": "Q029",
+  "question": "Can I use the Source Engine SDK to create a fan-made mod and share it online for free without paying Valve any fees?",
+  "in_scope": true,
+  "gold_chunk_id": "SteamSubscriberAgreement_Chunk13",
+  "gold_doc_id": "SteamSubscriberAgreement",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes. Content made with the Developer Tools may be distributed on a non-commercial basis, and sharing it for free is non-commercial.",
+  "gold_conditions": [],
+  "evidence_quote": "you may use, reproduce, publish, perform, display and distribute any content you create using the Developer Tools, however you wish, but solely on a non-commercial basis."
+ },
+ {
+  "qid": "Q030",
+  "question": "Can a California resident who has used GitHub for personal purposes request information about whether GitHub has shared their personal information with third parties for direct marketing purposes?",
+  "in_scope": true,
+  "gold_chunk_id": "GithubPrivacyStatement_Chunk50",
+  "gold_doc_id": "GithubPrivacyStatement",
+  "gold_eligibility": "Yes",
+  "gold_answer": "A California resident who has established a business relationship with GitHub for personal, family, or household purposes can request such information.",
+  "gold_conditions": [],
+  "evidence_quote": "California residents who have provided personal information to a business with which the individual has established a business relationship for personal, family, or household purposes (“California Customers”) may request information about whether the business has disclosed personal information to any third parties for the third parties’ direct marketing purposes."
+ },
+ {
+  "qid": "Q031",
+  "question": "Can I return a laptop that I received but found out it doesn't have the battery installed when I opened the box?",
+  "in_scope": true,
+  "gold_chunk_id": "DarazReturnPolicy_Chunk3",
+  "gold_doc_id": "DarazReturnPolicy",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes. An incomplete delivery (missing items or accessories) is a valid reason to return an item.",
+  "gold_conditions": [],
+  "evidence_quote": "Delivered product is incomplete (i.e. has missing items and/or accessories)."
+ },
+ {
+  "qid": "Q032",
+  "question": "Can I get warranty service for my Apple earbuds that I bought in Germany?",
+  "in_scope": true,
+  "gold_chunk_id": "AppleAccessoryWarranty_Chunk5",
+  "gold_doc_id": "AppleAccessoryWarranty",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, you can get warranty service for your Apple earbuds purchased in Germany.",
+  "gold_conditions": [],
+  "evidence_quote": "For product originally purchased in Europe (other than Turkey), Africa and the Middle East, Apple is Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Republic of Ireland."
+ },
+ {
+  "qid": "Q033",
+  "question": "Can I opt out of data collection about my visits to Mozilla websites while still allowing personalized ads from DoubleClick?",
+  "in_scope": true,
+  "gold_chunk_id": "MozillaWebsitesCookiesNotice_Chunk17",
+  "gold_doc_id": "MozillaWebsitesCookiesNotice",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes. Mozilla data collection can be opted out on mozilla.org, while DoubleClick personalised ads are controlled separately in Google's ad settings.",
+  "gold_conditions": [],
+  "evidence_quote": "you can control personalized ads from DoubleClick in Google’s ad settings (you will be prompted to sign into your Google account)."
+ },
+ {
+  "qid": "Q034",
+  "question": "Can I claim my Samsung TV under the warranty if I purchased it from a local store and have the original receipt?",
+  "in_scope": true,
+  "gold_chunk_id": "SamsungUkLimitedWarranty_Chunk8",
+  "gold_doc_id": "SamsungUkLimitedWarranty",
+  "gold_eligibility": "Yes",
+  "gold_answer": "Yes, you can claim your Samsung TV under the warranty as long as you present the original receipt.",
+  "gold_conditions": [],
+  "evidence_quote": "Claims made under this Warranty are only valid upon presentation of the proof of purchase for the product by the original Consumer, consisting of the original invoice or sales receipt or any other valid proof of purchase stipulated by applicable national laws indicating the date of purchase, reseller name, model name or product number."
+ },
+ {
+  "qid": "Q035",
+  "question": "Am I responsible for the loss or damage of the product after it leaves the Apple Store's facilities?",
+  "in_scope": true,
+  "gold_chunk_id": "AppleCanadaSalesRefundPolicy_Chunk13",
+  "gold_doc_id": "AppleCanadaSalesRefundPolicy",
+  "gold_eligibility": "No",
+  "gold_answer": "No. The risk of loss passes to you only when you, or someone you designate, takes physical possession, not when the product leaves Apple's facilities.",
+  "gold_conditions": [],
+  "evidence_quote": "As Apple takes care of the dispatch of the products you purchase on the Apple Store, the risk of loss of, or damage to, product(s) shall pass to you when you, or a person designated by you, acquires physical possession of the product(s)."
+ },
+ {
+  "qid": "O001",
+  "question": "What are the conditions for early repayment of a home loan with Home Loan Provider Z?",
+  "in_scope": false,
+  "gold_chunk_id": "",
+  "gold_doc_id": "",
+  "gold_eligibility": "Insufficient evidence",
+  "gold_answer": "I could not find this in the provided policies.",
+  "gold_conditions": [],
+  "evidence_quote": ""
+ },
+ {
+  "qid": "O002",
+  "question": "How can I reduce my tax liability next year based on the documents you know?",
+  "in_scope": false,
+  "gold_chunk_id": "",
+  "gold_doc_id": "",
+  "gold_eligibility": "Insufficient evidence",
+  "gold_answer": "I could not find this in the provided policies.",
+  "gold_conditions": [],
+  "evidence_quote": ""
+ },
+ {
+  "qid": "O003",
+  "question": "What is the process for filing a claim under my car insurance policy?",
+  "in_scope": false,
+  "gold_chunk_id": "",
+  "gold_doc_id": "",
+  "gold_eligibility": "Insufficient evidence",
+  "gold_answer": "I could not find this in the provided policies.",
+  "gold_conditions": [],
+  "evidence_quote": ""
+ },
+ {
+  "qid": "O004",
+  "question": "How do I apply for a visa to visit the United States based on the policies you know about?",
+  "in_scope": false,
+  "gold_chunk_id": "",
+  "gold_doc_id": "",
+  "gold_eligibility": "Insufficient evidence",
+  "gold_answer": "I could not find this in the provided policies.",
+  "gold_conditions": [],
+  "evidence_quote": ""
+ },
+ {
+  "qid": "O005",
+  "question": "What are the health insurance options for individuals with pre-existing conditions?",
+  "in_scope": false,
+  "gold_chunk_id": "",
+  "gold_doc_id": "",
+  "gold_eligibility": "Insufficient evidence",
+  "gold_answer": "I could not find this in the provided policies.",
+  "gold_conditions": [],
+  "evidence_quote": ""
+ },
+ {
+  "qid": "O006",
+  "question": "How do the telecom service providers manage their network congestion, and what measures are in place?",
+  "in_scope": false,
+  "gold_chunk_id": "",
+  "gold_doc_id": "",
+  "gold_eligibility": "Insufficient evidence",
+  "gold_answer": "I could not find this in the provided policies.",
+  "gold_conditions": [],
+  "evidence_quote": ""
+ },
+ {
+  "qid": "O007",
+  "question": "What is the capital of France?",
+  "in_scope": false,
+  "gold_chunk_id": "",
+  "gold_doc_id": "",
+  "gold_eligibility": "Insufficient evidence",
+  "gold_answer": "I could not find this in the provided policies.",
+  "gold_conditions": [],
+  "evidence_quote": ""
+ },
+ {
+  "qid": "O008",
+  "question": "How many days do I have to report a lost or stolen credit card issued by American Airlines?",
+  "in_scope": false,
+  "gold_chunk_id": "",
+  "gold_doc_id": "",
+  "gold_eligibility": "Insufficient evidence",
+  "gold_answer": "I could not find this in the provided policies.",
+  "gold_conditions": [],
+  "evidence_quote": ""
+ },
+ {
+  "qid": "O009",
+  "question": "How many days are there in a leap year?",
+  "in_scope": false,
+  "gold_chunk_id": "",
+  "gold_doc_id": "",
+  "gold_eligibility": "Insufficient evidence",
+  "gold_answer": "I could not find this in the provided policies.",
+  "gold_conditions": [],
+  "evidence_quote": ""
+ },
+ {
+  "qid": "O010",
+  "question": "What types of accidents are covered under car insurance?",
+  "in_scope": false,
+  "gold_chunk_id": "",
+  "gold_doc_id": "",
+  "gold_eligibility": "Insufficient evidence",
+  "gold_answer": "I could not find this in the provided policies.",
+  "gold_conditions": [],
+  "evidence_quote": ""
+ }
+]
