@@ -12,7 +12,7 @@ guardrails (Phase 2), and a QLoRA rank study on Qwen/Qwen2.5-1.5B-Instruct (Phas
 
 ## Trained adapters and report
 - The four LoRA adapters (`rank_r4`, `rank_r8`, `rank_r16`, `rank_r16_attn`; 17-74 MB each) are too large for the repository.
-  Download `ds462_submission.zip` from this repository's **Releases** page; it contains the complete project with
+  Download the project zip attached to release **v1.0** on this repository's **Releases** page; it contains the complete project with
   `phase3_peft/rank_*/adapter/adapter_model.safetensors`. The deployed adapter is `rank_r8`.
   The adapter configs and training logs are kept here in `phase3_peft/rank_*/`.
 - The raw policy pages (`data/raw_docs/`) are not committed; the notebook downloads them again from their public URLs.
@@ -22,6 +22,9 @@ guardrails (Phase 2), and a QLoRA rank study on Qwen/Qwen2.5-1.5B-Instruct (Phas
 ## Reproduce
 Run `ds462_policy_assistant.ipynb` (included, with outputs) on Kaggle (GPU T4 x2, internet on), or train one rank:
 `CUDA_VISIBLE_DEVICES=0 python phase3_peft/train_qlora.py --r 8 --alpha 16 --target attn_mlp --train data/sft_train.jsonl --val data/sft_val.jsonl --out phase3_peft/rank_r8`
+
+## Live demo
+`python demo_app.py` (from this folder) starts a local Gradio app: hybrid RAG + the r8 QLoRA adapter on a 4-bit Qwen2.5-1.5B, with a switch to compare against the base model. It needs about 2 GB of GPU memory (or `--cpu`). The page styling (animated pixel-horizon and aurora background, glass panels) lives in `demo_ui/`; keep that folder next to `demo_app.py`. Before the first run, copy `phase3_peft/rank_r8/adapter/adapter_model.safetensors` from the v1.0 release zip into the same path here; the repository holds the adapter config but not its weights.
 
 ## Corpus
 17 policy documents, 671 chunks (220 words, 40 overlap). Similarity threshold 0.71 (tuned on a dev split).
